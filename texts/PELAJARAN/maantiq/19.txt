@@ -1,0 +1,1036 @@
+# BENTUK-BENTUK SILOGISME (الأشكال المنطقية) DAN POLA-POLA SILOGISME (ضروب القياس)
+
+## 1. Pengantar: Kedudukan Pembahasan Bentuk-Bentuk Silogisme
+
+Pada pertemuan ini, dosen membuka pembahasan dengan menjelaskan salah satu tema terpenting dalam ilmu manṭiq, yaitu bentuk-bentuk silogisme (الأشكال المنطقية). Dosen menyebut pembahasan ini sebagai salah satu materi yang paling penting, paling mulia, dan paling tinggi kedudukannya di antara persoalan-persoalan manṭiq. Oleh karena itu, mahasiswa diminta memperhatikan penjelasan dengan sungguh-sungguh karena materi ini akan menjadi dasar untuk memahami berbagai pembahasan berikutnya, khususnya mengenai hukum-hukum dan ketentuan-ketentuan dalam silogisme.
+
+Sebelum masuk ke materi, dosen mengingatkan kembali bahwa pembahasan tentang susunan silogisme telah dipelajari dalam pertemuan-pertemuan sebelumnya. Setiap silogisme (القياس) harus tersusun atas dua premis (مقدمتان), yaitu premis minor (المقدمة الصغرى) dan premis mayor (المقدمة الكبرى). Kedua premis tersebut kemudian menghasilkan suatu kesimpulan (النتيجة).
+
+Setiap premis terdiri atas dua term (حدّان). Dengan demikian, suatu silogisme secara keseluruhan melibatkan tiga term yang saling berhubungan, yaitu term minor (الحد الأصغر), term mayor (الحد الأكبر), dan term tengah (الحد الأوسط).
+
+Keberadaan term tengah merupakan keharusan dalam susunan silogisme karena term inilah yang menghubungkan term minor dengan term mayor. Tanpa adanya term tengah yang menghubungkan kedua term tersebut, kedua premis tidak akan membentuk susunan penalaran yang dapat menghasilkan kesimpulan.
+
+Setelah mengingatkan kembali struktur dasar tersebut, dosen kemudian mengajukan pertanyaan penting: apabila term tengah dapat ditempatkan dalam berbagai posisi terhadap term minor dan term mayor, berapa kemungkinan susunan yang dapat terbentuk? Pertanyaan inilah yang mengantarkan pembahasan kepada definisi bentuk-bentuk silogisme.
+
+## 2. Pengertian Bentuk Silogisme (تعريف الشكل)
+
+Dosen mendefinisikan bentuk silogisme sebagai berikut:
+
+الشكل هو الهيئة الحاصلة من وضع الحد الأوسط بين الحد الأصغر والأكبر في القياس.
+
+Artinya, bentuk silogisme adalah konfigurasi atau susunan yang dihasilkan dari penempatan term tengah di antara term minor dan term mayor dalam suatu silogisme.
+
+Maksud definisi tersebut adalah bahwa yang menentukan bentuk suatu silogisme bukan semata-mata isi atau materi kedua premis, melainkan posisi term tengah terhadap term minor dan term mayor.
+
+Sebagaimana telah dijelaskan, term tengah berfungsi menghubungkan kedua premis. Akan tetapi, hubungan tersebut dapat tersusun melalui beberapa kemungkinan posisi. Term tengah bisa menjadi predikat dalam suatu premis dan subjek dalam premis lainnya. Bisa pula menjadi predikat dalam kedua premis, menjadi subjek dalam kedua premis, atau menjadi subjek dalam satu premis dan predikat dalam premis lainnya dengan susunan yang berbeda.
+
+Dengan demikian, ketika membicarakan bentuk-bentuk silogisme, yang diperhatikan adalah posisi term tengah dalam kedua premis.
+
+Dosen kemudian menjelaskan bahwa berdasarkan kemungkinan penempatan term tengah tersebut, terdapat empat susunan yang mungkin. Keempat susunan inilah yang disebut empat bentuk silogisme (الأشكال الأربعة).
+
+## 3. Empat Bentuk Silogisme dan Alasan Pembagiannya
+
+### A. Bentuk Pertama (الشكل الأول)
+
+Bentuk pertama didefinisikan sebagai:
+
+ما كان الحد الأوسط فيه محمولاً في الصغرى موضوعاً في الكبرى.
+
+Artinya, bentuk pertama adalah silogisme yang term tengahnya menjadi predikat dalam premis minor dan menjadi subjek dalam premis mayor.
+
+Dengan kata lain, pada bentuk pertama, term tengah berada sebagai predikat dalam premis minor (المقدمة الصغرى), kemudian menjadi subjek dalam premis mayor (المقدمة الكبرى).
+
+Dosen menjelaskan bahwa susunan ini merupakan susunan yang paling alami dalam proses penghubungan kedua premis. Sebab, term tengah menghubungkan kedua premis secara langsung: ia menjadi predikat pada premis pertama dan subjek pada premis kedua.
+
+Karena posisi tersebut, hubungan antara term minor, term tengah, dan term mayor menjadi tersusun secara berurutan. Inilah salah satu alasan bentuk pertama dianggap memiliki keistimewaan dibandingkan bentuk-bentuk lainnya.
+
+Secara sederhana, pola posisi term tengah dalam bentuk pertama adalah:
+
+- Dalam premis minor: term tengah menjadi predikat.
+- Dalam premis mayor: term tengah menjadi subjek.
+
+Dosen meminta mahasiswa benar-benar mengingat definisi ini karena pembahasan berikutnya akan terus menggunakan posisi term tengah untuk menentukan termasuk bentuk apakah suatu silogisme.
+
+### B. Bentuk Kedua (الشكل الثاني)
+
+Bentuk kedua merupakan susunan ketika term tengah menjadi predikat dalam kedua premis, baik premis minor maupun premis mayor.
+
+Dengan demikian, definisinya adalah bahwa term tengah merupakan predikat dalam premis minor sekaligus predikat dalam premis mayor.
+
+Dosen menjelaskan alasan mengapa bentuk ini ditempatkan sebagai bentuk kedua. Menurut penjelasannya, premis minor merupakan premis yang paling mulia di antara kedua premis. Dosen menyebutnya sebagai أشرف المقدمات, yaitu premis yang paling utama atau paling mulia, dan menyebutnya sebagai مقدمة استدلالية.
+
+Karena premis minor memiliki kedudukan tersebut, bentuk kedua ditempatkan setelah bentuk pertama karena keduanya memiliki kesamaan dalam posisi term tengah pada premis minor.
+
+Bentuk pertama memiliki term tengah sebagai predikat dalam premis minor. Bentuk kedua juga memiliki term tengah sebagai predikat dalam premis minor. Oleh sebab itu, bentuk kedua dianggap mengambil urutan yang wajar setelah bentuk pertama karena memiliki kesamaan dengan bentuk pertama pada premis minor.
+
+Perlu diperhatikan bahwa dosen sedang menjelaskan alasan pengurutan keempat bentuk berdasarkan kesamaan posisi term tengah pada salah satu premis dengan bentuk pertama.
+
+### C. Bentuk Ketiga (الشكل الثالث)
+
+Bentuk ketiga adalah silogisme yang term tengahnya menjadi subjek dalam kedua premis.
+
+Definisinya adalah bahwa term tengah merupakan subjek dalam premis minor sekaligus subjek dalam premis mayor.
+
+Dengan demikian, pada bentuk ketiga, posisi term tengah berbeda dari bentuk pertama dan kedua. Ia tidak menjadi predikat dalam salah satu premis, melainkan menjadi subjek dalam kedua premis.
+
+Dosen menjelaskan bahwa bentuk ketiga ditempatkan setelah bentuk kedua karena mempunyai kesamaan dengan bentuk pertama pada premis mayor.
+
+Pada bentuk pertama, term tengah menjadi subjek dalam premis mayor. Bentuk ketiga juga menempatkan term tengah sebagai subjek dalam premis mayor.
+
+Karena kesamaan tersebut, bentuk ketiga mengambil urutan ketiga setelah bentuk pertama dan kedua.
+
+Jadi, apabila bentuk kedua memiliki kesamaan dengan bentuk pertama dalam premis minor, bentuk ketiga memiliki kesamaan dengannya dalam premis mayor.
+
+### D. Bentuk Keempat (الشكل الرابع)
+
+Bentuk keempat adalah susunan ketika term tengah menjadi subjek dalam premis minor dan menjadi predikat dalam premis mayor.
+
+Definisinya adalah:
+
+ما كان الحد الأوسط فيه موضوعاً في الصغرى محمولاً في الكبرى.
+
+Artinya, term tengah menjadi subjek dalam premis minor dan predikat dalam premis mayor.
+
+Dosen menyebut bentuk keempat sebagai bentuk yang paling jauh atau paling tidak alami di antara keempat bentuk silogisme. Istilah yang digunakannya adalah أبعد الأشكال, yaitu bentuk yang paling jauh.
+
+Hal ini berkaitan dengan posisi term tengah yang tidak memiliki kedekatan susunan seperti bentuk pertama, kedua, dan ketiga dalam urutan yang diterangkan dosen.
+
+Dosen kemudian menyebut bahwa sebagian ahli manṭiq tidak mengakui atau tidak mempertimbangkan bentuk keempat. Ia menyebut Imam al-Ghazali dan banyak ahli manṭiq lainnya dalam konteks ini. Terdapat pula satu nama tokoh yang terdengar dalam rekaman seperti "Syakrat" atau sejenisnya, tetapi pengucapannya tidak cukup jelas untuk dipastikan. Kata kerja yang digunakan dosen ketika menjelaskan sikap mereka terhadap bentuk keempat juga tidak terdengar dengan cukup jelas. Karena itu, tidak dapat dipastikan lebih jauh apakah yang dimaksud adalah tidak mengakui keberadaannya, tidak menggunakannya, atau tidak menganggapnya sebagai bentuk yang layak digunakan dalam pembahasan tertentu.
+
+Hal yang dapat dipastikan dari penjelasan dosen adalah bahwa bentuk keempat dianggap sebagai bentuk yang paling jauh di antara keempat bentuk tersebut.
+
+### E. Mengapa Bentuk Silogisme Hanya Ada Empat?
+
+Setelah menjelaskan keempat bentuk, dosen kembali kepada pertanyaan mendasar: mengapa bentuk silogisme hanya berjumlah empat? Mengapa bukan tiga atau lima?
+
+Jawabannya adalah karena penempatan term tengah di antara term minor dan term mayor hanya memungkinkan empat konfigurasi.
+
+Keempat kemungkinan tersebut adalah:
+
+Pertama, term tengah menjadi predikat dalam premis minor dan subjek dalam premis mayor.
+
+Kedua, term tengah menjadi predikat dalam kedua premis.
+
+Ketiga, term tengah menjadi subjek dalam kedua premis.
+
+Keempat, term tengah menjadi subjek dalam premis minor dan predikat dalam premis mayor.
+
+Dosen menegaskan bahwa pembagian ini merupakan pembagian rasional yang bersifat menyeluruh (قسمة عقلية حاصرة).
+
+Maksudnya, akal dapat membatasi seluruh kemungkinan penempatan term tengah hanya pada empat konfigurasi tersebut. Tidak ada kemungkinan kelima yang dapat ditambahkan di luar keempat susunan tersebut, dan tidak mungkin pula mengurangi salah satunya sehingga hanya tersisa tiga.
+
+Apabila hanya ditetapkan tiga bentuk, pembagian tersebut belum mencakup seluruh kemungkinan. Sebaliknya, apabila ditetapkan lima bentuk, berarti terdapat bentuk tambahan yang sebenarnya tidak termasuk dalam kemungkinan penempatan term tengah.
+
+Jadi, alasan pembatasan bentuk silogisme menjadi empat bukanlah semata-mata kebiasaan para ahli manṭiq, melainkan karena seluruh kemungkinan penempatan term tengah memang terbatas pada empat posisi tersebut.
+
+Dosen mengulangi kembali definisinya:
+
+الشكل هو الهيئة الحاصلة من وضع الحد الأوسط بين الحد الأصغر والأكبر في القياس.
+
+Setiap kemungkinan penempatan term tengah menghasilkan satu bentuk. Karena terdapat empat kemungkinan, terdapat empat bentuk silogisme.
+
+Dosen juga menjelaskan bahwa bentuk silogisme merupakan salah satu jalan yang mengantarkan seseorang kepada proses istidlāl atau penarikan kesimpulan dalam persoalan-persoalan logis.
+
+## 4. Perbedaan Term Tengah, Term Minor, dan Term Mayor
+
+Pada bagian ini, seorang mahasiswa mengajukan pertanyaan tentang cara membedakan term tengah, term minor, dan term mayor.
+
+Dosen kemudian meminta mahasiswa lain menjawab pertanyaan tersebut.
+
+Jawaban yang diberikan adalah bahwa term tengah merupakan term yang diulang dalam kedua premis.
+
+Dosen membenarkan jawaban tersebut dan menjelaskan bahwa term tengah dinamakan demikian karena menjadi penghubung antara kedua premis. Ia merupakan term yang muncul dalam premis minor dan premis mayor.
+
+Ketika terdapat dua premis yang hendak dihubungkan, harus terdapat suatu term yang mempertemukan term yang satu dengan term lainnya. Term yang memiliki fungsi penghubung inilah yang disebut term tengah (الحد الأوسط).
+
+Adapun term minor dan term mayor merupakan dua term lainnya dalam susunan silogisme. Jadi, ketiga term tersebut tidak boleh dicampuradukkan.
+
+Dosen menekankan bahwa term tengah adalah term yang berulang dalam kedua premis, sedangkan dua term lainnya merupakan term yang dihubungkan melalui term tengah.
+
+Dalam notasi yang digunakan dosen:
+
+- Term minor (الحد الأصغر) dilambangkan dengan huruf alif (أ).
+- Term tengah (الحد الأوسط) dilambangkan dengan huruf ba (ب).
+- Term mayor (الحد الأكبر) dilambangkan dengan huruf jim (ج).
+
+Dengan demikian, huruf ba selalu digunakan untuk menunjukkan term tengah yang menjadi penghubung kedua premis.
+
+Dosen kemudian memperlihatkan suatu susunan simbol di papan tulis. Mahasiswa diminta menentukan termasuk bentuk apakah susunan tersebut.
+
+Pada kesempatan itu, muncul kebingungan mahasiswa mengenai penggunaan simbol dan posisi term tengah. Dosen kembali menegaskan bahwa penentuan bentuk silogisme harus didasarkan pada posisi term tengah, bukan sekadar melihat urutan huruf secara sembarangan.
+
+Dalam skema yang digunakan di kelas, term tengah harus dikenali sebagai huruf ba, term minor sebagai alif, dan term mayor sebagai jim. Susunan simbol yang tidak menempatkan ketiga term sesuai fungsi masing-masing tidak dapat langsung dianggap sebagai silogisme yang benar.
+
+Dosen juga mengingatkan bahwa suatu silogisme harus memiliki tiga term. Term tengah muncul dalam kedua premis sebagai penghubung, sedangkan dalam kesimpulan term tengah tidak lagi diperlukan. Kesimpulan menghubungkan term minor dengan term mayor secara langsung.
+
+## 5. Pengertian Pola Silogisme (الضرب)
+
+Setelah menyelesaikan pembahasan tentang bentuk silogisme, dosen berpindah kepada materi berikutnya, yaitu pola-pola silogisme atau الضروب.
+
+Dosen menyebutkan bahwa apabila bentuk silogisme (الشكل) ditentukan berdasarkan posisi term tengah, maka pola silogisme (الضرب) ditentukan berdasarkan aspek lain, yaitu kuantitas dan kualitas kedua premis.
+
+Definisi pola silogisme yang disampaikan adalah:
+
+الضرب هو الهيئة الحاصلة من وضع الكم والكيف في القياس.
+
+Artinya, pola silogisme adalah konfigurasi yang dihasilkan dari penempatan kuantitas (الكم) dan kualitas (الكيف) dalam suatu silogisme.
+
+Dosen menjelaskan bahwa kuantitas berkaitan dengan universalitas dan partikularitas suatu proposisi, sedangkan kualitas berkaitan dengan afirmasi dan negasi.
+
+Dengan demikian, terdapat dua aspek yang harus diperhatikan dalam setiap proposisi:
+
+Pertama, kuantitas (الكم), yaitu apakah proposisi bersifat universal atau partikular.
+
+Kedua, kualitas (الكيف), yaitu apakah proposisi bersifat afirmatif atau negatif.
+
+### A. Kuantitas (الكم)
+
+Kuantitas berkaitan dengan cakupan subjek dalam suatu proposisi. Dalam pembahasan ini terdapat dua kemungkinan, yaitu:
+
+- كلية: universal atau menyeluruh.
+- جزئية: partikular atau sebagian.
+
+Proposisi universal menyatakan suatu hukum yang mencakup keseluruhan subjek yang dibicarakan, sedangkan proposisi partikular menyatakan hukum yang hanya berlaku bagi sebagian subjek.
+
+### B. Kualitas (الكيف)
+
+Kualitas berkaitan dengan apakah proposisi menetapkan atau meniadakan suatu hubungan.
+
+Terdapat dua kemungkinan:
+
+- موجبة: afirmatif atau positif.
+- سالبة: negatif atau meniadakan.
+
+Dengan menggabungkan kedua aspek tersebut, yaitu kuantitas dan kualitas, diperoleh empat jenis proposisi kategoris.
+
+Pertama, كلية موجبة, yaitu proposisi universal afirmatif.
+
+Kedua, كلية سالبة, yaitu proposisi universal negatif.
+
+Ketiga, جزئية موجبة, yaitu proposisi partikular afirmatif.
+
+Keempat, جزئية سالبة, yaitu proposisi partikular negatif.
+
+Dosen mengingatkan bahwa setiap proposisi logis harus memiliki kuantitas dan kualitas. Oleh karena itu, sebuah proposisi harus dapat dikategorikan berdasarkan dua aspek tersebut.
+
+Empat jenis proposisi inilah yang kemudian menjadi dasar untuk menghitung jumlah pola silogisme.
+
+## 6. Mengapa Terdapat Enam Belas Pola Silogisme?
+
+Dosen kemudian meminta mahasiswa memperhatikan bagaimana empat jenis proposisi tersebut dapat disusun menjadi dua premis.
+
+Sebuah silogisme memiliki dua premis, yaitu premis minor dan premis mayor. Masing-masing premis dapat memiliki salah satu dari empat jenis proposisi yang telah dijelaskan.
+
+Artinya, premis minor dapat berupa:
+
+- كلية موجبة.
+- كلية سالبة.
+- جزئية موجبة.
+- جزئية سالبة.
+
+Premis mayor juga dapat berupa empat kemungkinan yang sama.
+
+Dengan demikian, setiap jenis premis minor dapat dipasangkan dengan empat kemungkinan jenis premis mayor.
+
+Dosen menjelaskan proses penghitungan tersebut satu per satu.
+
+Apabila premis minor berbentuk كلية موجبة, premis mayor dapat berbentuk كلية موجبة, كلية سالبة, جزئية موجبة, atau جزئية سالبة. Jadi, terdapat empat kemungkinan.
+
+Apabila premis minor berbentuk كلية سالبة, premis mayor juga dapat berbentuk كلية موجبة, كلية سالبة, جزئية موجبة, atau جزئية سالبة. Kembali terdapat empat kemungkinan.
+
+Apabila premis minor berbentuk جزئية موجبة, premis mayor dapat berbentuk كلية موجبة, كلية سالبة, جزئية موجبة, atau جزئية سالبة. Jumlahnya juga empat kemungkinan.
+
+Terakhir, apabila premis minor berbentuk جزئية سالبة, premis mayor dapat berbentuk كلية موجبة, كلية سالبة, جزئية موجبة, atau جزئية سالبة. Jumlahnya tetap empat kemungkinan.
+
+Dengan demikian, penghitungan keseluruhannya adalah empat jenis premis minor dikalikan empat jenis premis mayor:
+
+4 × 4 = 16.
+
+Jadi, terdapat enam belas pola silogisme (ستة عشر ضرباً).
+
+Dosen menegaskan bahwa sebagaimana empat bentuk silogisme merupakan hasil pembatasan kemungkinan penempatan term tengah, enam belas pola silogisme merupakan hasil pembatasan kemungkinan penempatan kuantitas dan kualitas dalam kedua premis.
+
+Dengan kata lain, empat bentuk ditentukan berdasarkan posisi term tengah, sedangkan enam belas pola ditentukan berdasarkan kombinasi kuantitas dan kualitas premis.
+
+Keduanya merupakan dua klasifikasi berbeda yang harus dipahami secara terpisah.
+
+## 7. Susunan Enam Belas Pola dan Hubungannya dengan Kesimpulan
+
+Setelah menjelaskan mengapa terdapat enam belas pola, dosen meminta mahasiswa menyusun seluruh kemungkinan tersebut secara sistematis.
+
+Susunannya dimulai dari empat kemungkinan premis minor, kemudian setiap kemungkinan dipasangkan dengan empat kemungkinan premis mayor.
+
+Dengan demikian, enam belas kombinasi tersebut tersusun sebagai berikut.
+
+### A. Premis Minor كلية موجبة
+
+Ketika premis minor berbentuk كلية موجبة, terdapat empat kemungkinan pasangan.
+
+Pertama, premis minor كلية موجبة dipasangkan dengan premis mayor كلية موجبة.
+
+Kedua, premis minor كلية موجبة dipasangkan dengan premis mayor كلية سالبة.
+
+Ketiga, premis minor كلية موجبة dipasangkan dengan premis mayor جزئية موجبة.
+
+Keempat, premis minor كلية موجبة dipasangkan dengan premis mayor جزئية سالبة.
+
+### B. Premis Minor كلية سالبة
+
+Ketika premis minor berbentuk كلية سالبة, terdapat empat kemungkinan berikutnya.
+
+Pertama, كلية سالبة dipasangkan dengan كلية موجبة.
+
+Kedua, كلية سالبة dipasangkan dengan كلية سالبة.
+
+Ketiga, كلية سالبة dipasangkan dengan جزئية موجبة.
+
+Keempat, كلية سالبة dipasangkan dengan جزئية سالبة.
+
+### C. Premis Minor جزئية موجبة
+
+Ketika premis minor berbentuk جزئية موجبة, terdapat empat kemungkinan berikutnya.
+
+Pertama, جزئية موجبة dipasangkan dengan كلية موجبة.
+
+Kedua, جزئية موجبة dipasangkan dengan كلية سالبة.
+
+Ketiga, جزئية موجبة dipasangkan dengan جزئية موجبة.
+
+Keempat, جزئية موجبة dipasangkan dengan جزئية سالبة.
+
+### D. Premis Minor جزئية سالبة
+
+Ketika premis minor berbentuk جزئية سالبة, terdapat empat kemungkinan terakhir.
+
+Pertama, جزئية سالبة dipasangkan dengan كلية موجبة.
+
+Kedua, جزئية سالبة dipasangkan dengan كلية سالبة.
+
+Ketiga, جزئية سالبة dipasangkan dengan جزئية موجبة.
+
+Keempat, جزئية سالبة dipasangkan dengan جزئية سالبة.
+
+Dari susunan tersebut, keseluruhan kemungkinan berjumlah enam belas.
+
+Selanjutnya dosen menjelaskan hubungan antara kualitas dan kuantitas premis dengan kualitas dan kuantitas kesimpulan.
+
+Ia mengingatkan dua prinsip umum yang digunakan dalam penjelasannya.
+
+Pertama, apabila terdapat premis negatif, kesimpulan yang diperoleh harus negatif.
+
+Kedua, apabila terdapat premis partikular, kesimpulan yang diperoleh harus partikular.
+
+Dengan demikian, sifat negatif pada premis berpengaruh terhadap sifat kesimpulan, demikian pula sifat partikular pada premis berpengaruh terhadap kuantitas kesimpulan.
+
+Dosen kemudian mempraktikkan penentuan jenis kesimpulan dengan mengikuti enam belas kombinasi yang telah disusun.
+
+Dalam urutan kombinasi yang dituliskan, pola كلية موجبة dengan كلية موجبة diarahkan kepada kesimpulan كلية موجبة. Kombinasi كلية موجبة dengan كلية سالبة diarahkan kepada kesimpulan كلية سالبة. Kombinasi كلية موجبة dengan جزئية موجبة diarahkan kepada kesimpulan جزئية موجبة, sedangkan kombinasi كلية موجبة dengan جزئية سالبة diarahkan kepada kesimpulan جزئية سالبة.
+
+Pada kelompok premis minor كلية سالبة, dosen tetap memperhatikan bahwa adanya premis negatif mengarahkan kesimpulan kepada bentuk negatif. Ketika terdapat premis partikular, kesimpulan juga diarahkan kepada bentuk partikular.
+
+Pada kelompok premis minor جزئية موجبة, kesimpulan mengikuti prinsip yang sama: jika kedua premis afirmatif, kesimpulan afirmatif; apabila salah satu premis negatif, kesimpulan negatif; dan apabila terdapat premis partikular, kesimpulan bersifat partikular.
+
+Pada kelompok premis minor جزئية سالبة, kesimpulan diarahkan kepada bentuk partikular negatif.
+
+Perlu diperhatikan bahwa bagian rekaman ketika dosen menuliskan seluruh hasil enam belas kombinasi tidak terdengar sepenuhnya jelas. Beberapa jenis kesimpulan disebut secara berulang dan terdapat bagian yang terpotong. Karena itu, rincian penentuan hasil untuk setiap pasangan tidak seluruhnya dapat dipastikan dari rekaman.
+
+Hal yang ditegaskan dosen dalam bagian ini adalah prinsip bahwa sifat negatif dan partikular pada premis harus diperhatikan ketika menentukan sifat kesimpulan, serta bahwa keenam belas pola tersebut belum tentu semuanya menghasilkan kesimpulan yang benar.
+
+Inilah perbedaan penting antara kemungkinan kombinasi premis dan pola silogisme yang benar-benar produktif.
+
+Enam belas kombinasi merupakan keseluruhan kemungkinan susunan kuantitas dan kualitas, tetapi tidak berarti keenam belasnya pasti menghasilkan kesimpulan dalam setiap bentuk silogisme.
+
+Untuk mengetahui apakah suatu pola menghasilkan kesimpulan atau tidak, seseorang harus memperhatikan definisi bentuk dan syarat-syarat produksinya.
+
+Dosen kemudian mengingatkan kembali bahwa keenam belas pola tersebut terdapat sebagai kemungkinan dalam setiap bentuk silogisme. Akan tetapi, pola yang produktif dalam satu bentuk belum tentu produktif dalam bentuk lainnya.
+
+Dengan demikian, produktivitas pola bergantung pada bentuk silogisme dan syarat-syarat yang berlaku pada bentuk tersebut.
+
+## 8. Perbedaan antara Bentuk Silogisme dan Pola Silogisme
+
+Setelah menjelaskan kedua klasifikasi tersebut, hubungan antara الشكل dan الضرب harus benar-benar dipahami.
+
+Bentuk silogisme (الشكل) berhubungan dengan posisi term tengah dalam kedua premis. Dari aspek ini diperoleh empat bentuk.
+
+Sementara itu, pola silogisme (الضرب) berhubungan dengan kuantitas dan kualitas kedua premis. Dari aspek ini diperoleh enam belas kombinasi.
+
+Dengan demikian, keduanya tidak boleh dicampuradukkan.
+
+Ketika seseorang ditanya tentang bentuk suatu silogisme, ia harus melihat apakah term tengah menjadi subjek atau predikat dalam masing-masing premis.
+
+Sebaliknya, ketika seseorang ditanya tentang pola suatu silogisme, ia harus melihat apakah premis minor dan premis mayor berbentuk universal afirmatif, universal negatif, partikular afirmatif, atau partikular negatif.
+
+Setiap bentuk silogisme memiliki kemungkinan enam belas pola. Akan tetapi, tidak semua pola tersebut dapat menghasilkan kesimpulan dalam setiap bentuk.
+
+Oleh karena itu, ketika hendak menentukan apakah suatu silogisme produktif, terdapat dua hal yang wajib diperhatikan:
+
+Pertama, definisi bentuk silogisme (تعريف الشكل).
+
+Kedua, syarat-syarat produksi (شروط الإنتاج).
+
+Kedua hal tersebut menjadi dasar untuk memeriksa apakah suatu kombinasi premis dapat menghasilkan kesimpulan yang benar.
+
+## 9. Pola-Pola Produktif dan Tidak Produktif
+
+Dosen kemudian memperkenalkan dua istilah penting, yaitu ضرب منتج dan ضرب عقيم.
+
+Pola produktif disebut ضرب منتج, yaitu pola silogisme yang dapat menghasilkan kesimpulan.
+
+Sebaliknya, pola yang tidak produktif disebut ضرب عقيم, yaitu pola yang tidak menghasilkan kesimpulan.
+
+Dosen menjelaskan bahwa suatu pola dapat produktif dalam satu bentuk silogisme, tetapi tidak produktif dalam bentuk silogisme lainnya.
+
+Hal ini disebabkan oleh perbedaan posisi term tengah dan perbedaan syarat produksi pada masing-masing bentuk.
+
+Bahkan, ada pola yang dapat produktif dalam beberapa bentuk, tetapi tidak produktif dalam bentuk yang lain. Ada pula pola yang dapat menghasilkan kesimpulan dalam seluruh bentuk tertentu.
+
+Karena itu, seseorang tidak boleh langsung menyimpulkan bahwa suatu kombinasi premis pasti produktif hanya karena kombinasi tersebut dapat menghasilkan kesimpulan dalam salah satu bentuk silogisme.
+
+Setiap kali memeriksa suatu pola, ia harus kembali kepada definisi bentuk dan syarat produksi bentuk tersebut.
+
+Dosen kemudian memutuskan untuk mempraktikkan penerapan prinsip ini dengan mengambil bentuk pertama sebagai materi latihan.
+
+## 10. Bentuk Pertama sebagai Objek Penerapan
+
+Dosen meminta mahasiswa mengingat kembali definisi bentuk pertama.
+
+Bentuk pertama adalah:
+
+ما كان الحد الأوسط فيه محمولاً في الصغرى موضوعاً في الكبرى.
+
+Artinya, term tengah menjadi predikat dalam premis minor dan menjadi subjek dalam premis mayor.
+
+Setelah mahasiswa mengingat definisi tersebut, dosen menjelaskan bahwa setiap bentuk silogisme memiliki syarat tertentu agar dapat menghasilkan kesimpulan.
+
+Untuk bentuk pertama, terdapat dua syarat yang harus dipenuhi.
+
+Pertama, afirmatifnya premis minor (إيجاب الصغرى).
+
+Kedua, universalitas premis mayor (كلية الكبرى).
+
+Dengan demikian, syarat produksi bentuk pertama adalah:
+
+إيجاب الصغرى وكلية الكبرى.
+
+Artinya, premis minor harus afirmatif, sedangkan premis mayor harus universal.
+
+Dosen menegaskan bahwa ketika memeriksa suatu silogisme, seseorang tidak cukup hanya mengetahui bentuknya. Ia juga harus memeriksa apakah kedua syarat produksi tersebut terpenuhi.
+
+Sebagai contoh, apabila suatu susunan memiliki term tengah yang menjadi predikat dalam premis minor dan subjek dalam premis mayor, susunan itu termasuk bentuk pertama.
+
+Akan tetapi, untuk menjadi silogisme produktif dalam bentuk pertama, premis minornya harus afirmatif dan premis mayornya harus universal.
+
+Apabila syarat-syarat tersebut tidak terpenuhi, pola tersebut tidak dapat menghasilkan kesimpulan melalui bentuk pertama.
+
+## 11. Penerapan Syarat Produksi pada Enam Belas Pola Bentuk Pertama
+
+Dosen kemudian meminta mahasiswa menerapkan dua syarat bentuk pertama terhadap seluruh enam belas kombinasi yang sudah dipelajari.
+
+Tujuannya adalah menentukan pola mana saja yang produktif dalam bentuk pertama.
+
+Sebagaimana telah dijelaskan, syarat pertama adalah afirmatifnya premis minor. Syarat kedua adalah universalnya premis mayor.
+
+Kita dapat memeriksa empat kelompok kemungkinan premis minor.
+
+### A. Premis Minor كلية موجبة
+
+Apabila premis minor berbentuk كلية موجبة, syarat pertama sudah terpenuhi karena premis minor bersifat afirmatif.
+
+Selanjutnya, harus diperiksa apakah premis mayor bersifat universal.
+
+Apabila premis mayor كلية موجبة, syarat kedua terpenuhi. Dengan demikian, pola ini produktif.
+
+Kesimpulannya adalah كلية موجبة.
+
+Apabila premis mayor كلية سالبة, syarat kedua juga terpenuhi karena proposisi tersebut bersifat universal. Premis minor afirmatif dan premis mayor universal. Dengan demikian, pola ini produktif.
+
+Kesimpulannya adalah كلية سالبة.
+
+Namun, apabila premis mayor جزئية موجبة, syarat kedua tidak terpenuhi karena premis mayor partikular. Karena itu, pola ini tidak produktif dalam bentuk pertama.
+
+Apabila premis mayor جزئية سالبة, syarat kedua juga tidak terpenuhi. Oleh sebab itu, pola ini tidak produktif dalam bentuk pertama.
+
+Jadi, dari empat kemungkinan ketika premis minor berbentuk كلية موجبة, hanya dua pola yang produktif, yaitu pasangan كلية موجبة dengan كلية موجبة dan pasangan كلية موجبة dengan كلية سالبة.
+
+### B. Premis Minor كلية سالبة
+
+Apabila premis minor berbentuk كلية سالبة, syarat pertama tidak terpenuhi karena premis minor negatif.
+
+Padahal, bentuk pertama mensyaratkan agar premis minor bersifat afirmatif.
+
+Karena syarat pertama tidak terpenuhi, seluruh pasangan yang menggunakan premis minor كلية سالبة menjadi tidak produktif dalam bentuk pertama.
+
+Dengan demikian, sekalipun premis mayornya universal, pola tersebut tetap tidak memenuhi syarat produksi bentuk pertama.
+
+### C. Premis Minor جزئية موجبة
+
+Apabila premis minor berbentuk جزئية موجبة, syarat pertama terpenuhi karena premis minor bersifat afirmatif.
+
+Selanjutnya, harus diperiksa universalitas premis mayor.
+
+Apabila premis mayor كلية موجبة, kedua syarat bentuk pertama terpenuhi. Premis minor afirmatif dan premis mayor universal. Dengan demikian, pola tersebut produktif.
+
+Kesimpulannya adalah جزئية موجبة.
+
+Apabila premis mayor كلية سالبة, kedua syarat juga terpenuhi karena premis minor afirmatif dan premis mayor universal. Oleh sebab itu, pola tersebut produktif.
+
+Kesimpulannya adalah جزئية سالبة.
+
+Namun, apabila premis mayor جزئية موجبة, syarat kedua tidak terpenuhi karena premis mayor partikular. Dengan demikian, pola ini tidak produktif.
+
+Apabila premis mayor جزئية سالبة, syarat kedua juga tidak terpenuhi. Karena itu, pola tersebut tidak produktif dalam bentuk pertama.
+
+Jadi, dari empat kemungkinan yang menggunakan premis minor جزئية موجبة, hanya dua yang produktif.
+
+### D. Premis Minor جزئية سالبة
+
+Apabila premis minor berbentuk جزئية سالبة, syarat pertama tidak terpenuhi karena premis minor bersifat negatif.
+
+Karena bentuk pertama mensyaratkan premis minor afirmatif, seluruh pasangan yang menggunakan premis minor جزئية سالبة tidak produktif dalam bentuk pertama.
+
+### E. Empat Pola Produktif Bentuk Pertama
+
+Berdasarkan pemeriksaan terhadap seluruh enam belas kombinasi, dosen menyimpulkan bahwa terdapat empat pola produktif dalam bentuk pertama.
+
+Keempatnya adalah:
+
+Pertama, كلية موجبة dengan كلية موجبة, yang menghasilkan كلية موجبة.
+
+Kedua, كلية موجبة dengan كلية سالبة, yang menghasilkan كلية سالبة.
+
+Ketiga, جزئية موجبة dengan كلية موجبة, yang menghasilkan جزئية موجبة.
+
+Keempat, جزئية موجبة dengan كلية سالبة, yang menghasilkan جزئية سالبة.
+
+Dengan demikian, dari enam belas kemungkinan kombinasi kuantitas dan kualitas premis, hanya empat yang produktif dalam bentuk pertama.
+
+Adapun dua belas kombinasi lainnya merupakan pola عقيم dalam bentuk pertama karena tidak memenuhi syarat produksi yang telah ditetapkan.
+
+Dosen meminta mahasiswa mengingat hasil ini karena akan menjadi dasar untuk membandingkan bentuk pertama dengan bentuk-bentuk silogisme lainnya.
+
+## 12. Keistimewaan Bentuk Pertama Dibandingkan Bentuk Lainnya
+
+Setelah menjelaskan empat pola produktif bentuk pertama, dosen menerangkan bahwa bentuk pertama mempunyai beberapa keistimewaan yang tidak dimiliki semua bentuk silogisme lainnya.
+
+### A. Bentuk Pertama Merupakan Satu-Satunya Bentuk yang Menghasilkan Kesimpulan Universal Afirmatif
+
+Keistimewaan pertama adalah bahwa bentuk pertama merupakan satu-satunya bentuk yang dapat menghasilkan kesimpulan universal afirmatif (كلية موجبة).
+
+Dosen menekankan bahwa tidak ada bentuk lain di antara keempat bentuk silogisme yang menghasilkan kesimpulan universal afirmatif sebagaimana bentuk pertama.
+
+Hal ini dapat dilihat pada pola pertama yang telah dibahas:
+
+Premis minor كلية موجبة.
+
+Premis mayor كلية موجبة.
+
+Kesimpulan كلية موجبة.
+
+Dosen menganggap kemampuan menghasilkan kesimpulan universal afirmatif sebagai salah satu ciri utama yang membedakan bentuk pertama dari bentuk lainnya.
+
+### B. Bentuk Pertama Dapat Menghasilkan Keempat Jenis Kesimpulan
+
+Keistimewaan kedua adalah bahwa bentuk pertama merupakan satu-satunya bentuk yang dalam pembahasan dosen dapat menghasilkan kesimpulan dari keempat jenis proposisi.
+
+Keempat jenis proposisi itu adalah:
+
+كلية موجبة, yaitu universal afirmatif.
+
+كلية سالبة, yaitu universal negatif.
+
+جزئية موجبة, yaitu partikular afirmatif.
+
+جزئية سالبة, yaitu partikular negatif.
+
+Dengan demikian, bentuk pertama mempunyai cakupan hasil yang lengkap terhadap keempat jenis proposisi tersebut.
+
+Hal ini tampak dari empat pola produktif yang telah dijelaskan sebelumnya. Masing-masing pola menghasilkan salah satu jenis kesimpulan.
+
+Dosen menjadikan karakteristik ini sebagai alasan tambahan untuk menunjukkan keunggulan bentuk pertama.
+
+### C. Bentuk Pertama Merupakan Bentuk yang Paling Kuat dan Paling Alami
+
+Dosen kemudian menjelaskan mengapa bentuk pertama dianggap sebagai bentuk yang paling benar atau paling utama di antara keempat bentuk silogisme.
+
+Ia menerangkan bahwa dalam bentuk pertama terjadi hubungan yang alami antara ketiga term.
+
+Term minor masuk ke dalam term tengah, sedangkan term tengah masuk ke dalam term mayor.
+
+Dengan kata lain, terdapat proses اندراج atau masuknya suatu cakupan ke dalam cakupan yang lebih luas.
+
+Hubungannya dapat digambarkan sebagai berikut:
+
+Term minor termasuk dalam term tengah.
+
+Term tengah termasuk dalam term mayor.
+
+Karena hubungan tersebut tersusun secara berurutan, maka term minor dengan sendirinya dapat dihubungkan kepada term mayor.
+
+Dosen menyebut susunan ini sebagai hubungan yang alami (طبيعي) dalam proses menghasilkan kesimpulan.
+
+Itulah sebabnya bentuk pertama dianggap sebagai bentuk yang paling kuat dan paling jelas dari sisi proses produksinya.
+
+### D. Penggunaan Bentuk Pertama dalam Argumentasi Akidah
+
+Dosen kemudian menghubungkan keistimewaan bentuk pertama dengan argumentasi rasional dalam pembahasan akidah.
+
+Ia menyatakan bahwa persoalan-persoalan akidah dalam Al-Qur'an disampaikan melalui bentuk-bentuk argumentasi rasional atau silogisme logis, dan sebagian besarnya menggunakan bentuk pertama.
+
+Bagian rekaman ini tidak menyebutkan nama surah tertentu secara jelas. Yang dapat dipastikan adalah bahwa dosen sedang menjelaskan penggunaan susunan silogisme dalam argumentasi mengenai persoalan akidah di dalam Al-Qur'an.
+
+Menurut penjelasan dosen, dominasi bentuk pertama dalam argumentasi tersebut berkaitan dengan sifat produksinya yang jelas dan alami. Term minor masuk ke dalam term tengah, dan term tengah masuk ke dalam term mayor, sehingga kesimpulan dapat ditarik secara langsung melalui hubungan tersebut.
+
+### E. Bentuk Pertama Menjadi Tolok Ukur bagi Bentuk-Bentuk Lainnya
+
+Keistimewaan berikutnya adalah bahwa bentuk pertama dijadikan sebagai ukuran atau standar untuk menilai kebenaran bentuk kedua, ketiga, dan keempat.
+
+Dosen menjelaskan bahwa ketika seseorang hendak mengetahui apakah bentuk kedua, ketiga, atau keempat benar-benar dapat menghasilkan kesimpulan secara logis, ia dapat mengembalikan bentuk-bentuk tersebut kepada bentuk pertama.
+
+Dengan demikian, bentuk pertama berfungsi sebagai معيار atau standar pengukuran bagi bentuk-bentuk lainnya.
+
+Pertanyaannya adalah: bagaimana kita mengetahui apakah bentuk kedua, ketiga, atau keempat benar atau tidak?
+
+Menurut penjelasan dosen, salah satu caranya adalah dengan mengembalikan susunan tersebut kepada bentuk pertama.
+
+Hal ini kembali menunjukkan kedudukan istimewa bentuk pertama dalam pembahasan silogisme.
+
+## 13. Contoh Penerapan Pola Pertama: Universal Afirmatif dengan Universal Afirmatif
+
+Setelah menjelaskan teori, dosen mulai meminta mahasiswa memberikan contoh konkret terhadap empat pola produktif bentuk pertama.
+
+Pola pertama adalah كلية موجبة dengan كلية موجبة, yang menghasilkan كلية موجبة.
+
+Dosen menggunakan contoh mengenai besi dan logam.
+
+Susunannya adalah:
+
+كل حديد معدن.
+
+كل معدن يتمدد بالحرارة.
+
+النتيجة: كل حديد يتمدد بالحرارة.
+
+Artinya:
+
+Setiap besi adalah logam.
+
+Setiap logam memuai karena panas.
+
+Kesimpulannya, setiap besi memuai karena panas.
+
+Dosen menjelaskan bahwa susunan tersebut merupakan contoh bentuk pertama karena term tengahnya, yaitu معدن (logam), menjadi predikat dalam premis minor dan menjadi subjek dalam premis mayor.
+
+Premis minor adalah hubungan antara besi dan logam. Premis mayor adalah hubungan antara logam dan sesuatu yang memuai karena panas.
+
+Istilah معدن menjadi penghubung antara kedua premis.
+
+Dalam kesimpulan, term tengah tidak perlu disebutkan lagi karena fungsi penghubungnya sudah selesai.
+
+Kesimpulan hanya menghubungkan besi dengan sifat memuai karena panas.
+
+Dosen kembali menegaskan bahwa pola ini memenuhi kedua syarat bentuk pertama: premis minor afirmatif dan premis mayor universal.
+
+## 14. Contoh Penerapan Pola Kedua: Universal Afirmatif dengan Universal Negatif
+
+Pola kedua adalah كلية موجبة dengan كلية سالبة, yang menghasilkan كلية سالبة.
+
+Seorang mahasiswa diminta memberikan contoh.
+
+Contoh yang disampaikan adalah:
+
+كل حديد معدن.
+
+كل معدن ليس بخشب.
+
+النتيجة: كل حديد ليس بخشب.
+
+Artinya:
+
+Setiap besi adalah logam.
+
+Tidak satu pun logam merupakan kayu.
+
+Kesimpulannya, tidak satu pun besi merupakan kayu.
+
+Dosen juga menyebut bahwa proposisi negatif universal dapat diungkapkan menggunakan ungkapan seperti لا واحد, yaitu tidak satu pun.
+
+Dengan demikian, ungkapan كل ... ليس dan لا واحد ... dapat digunakan untuk menggambarkan penyangkalan universal sebagaimana diterangkan dalam contoh.
+
+Pola ini tetap memenuhi syarat bentuk pertama karena premis minor afirmatif dan premis mayor universal. Akan tetapi, karena salah satu premis bersifat negatif, kesimpulannya juga negatif.
+
+## 15. Contoh Penerapan Pola Ketiga: Partikular Afirmatif dengan Universal Afirmatif
+
+Pola ketiga adalah جزئية موجبة dengan كلية موجبة, yang menghasilkan جزئية موجبة.
+
+Dosen meminta mahasiswa memberikan contoh terhadap pola ini.
+
+Dalam diskusi, terdapat beberapa contoh yang diajukan mahasiswa. Dosen kemudian menjelaskan bahwa tidak semua contoh yang terdengar benar secara bahasa dapat langsung diterima sebagai silogisme.
+
+Salah satu contoh yang digunakan dalam pembahasan adalah:
+
+بعض المعدن حديد.
+
+كل حديد يتمدد بالحرارة.
+
+النتيجة: بعض المعدن يتمدد بالحرارة.
+
+Artinya:
+
+Sebagian logam adalah besi.
+
+Setiap besi memuai karena panas.
+
+Kesimpulannya, sebagian logam memuai karena panas.
+
+Dalam susunan ini, premis minor bersifat partikular afirmatif, sedangkan premis mayor bersifat universal afirmatif. Oleh karena itu, kesimpulannya partikular afirmatif.
+
+Dosen mengingatkan bahwa ketika membuat contoh, mahasiswa harus menjaga agar ketiga term tetap ada dan memiliki fungsi yang jelas.
+
+Ia beberapa kali mengoreksi jawaban mahasiswa yang tidak memenuhi susunan tersebut.
+
+### A. Kesalahan karena Tidak Memiliki Tiga Term yang Jelas
+
+Dalam salah satu contoh, mahasiswa memberikan susunan yang setelah diperiksa ternyata hanya memiliki dua term.
+
+Dosen langsung mengingatkan bahwa silogisme harus mempunyai tiga term, bukan dua.
+
+Term tengah harus berfungsi sebagai penghubung antara term minor dan term mayor. Apabila term tengah tidak dapat ditemukan sebagai term yang menghubungkan kedua premis, susunan tersebut tidak dapat dianggap sebagai silogisme yang benar.
+
+Dosen kemudian kembali menanyakan kepada mahasiswa: berapa jumlah term yang wajib ada dalam silogisme?
+
+Mahasiswa menjawab tiga.
+
+Dosen menggunakan pertanyaan tersebut untuk mengingatkan bahwa seseorang tidak boleh hanya memperhatikan bunyi proposisi, tetapi harus memeriksa struktur term di dalamnya.
+
+### B. Kesalahan karena Contoh Bukan Bentuk Pertama
+
+Dalam contoh lain, mahasiswa mengajukan susunan:
+
+كل حديد معدن.
+
+كل حديد يتمدد بالحرارة.
+
+Kesimpulan yang diajukan adalah:
+
+كل معدن يتمدد بالحرارة.
+
+Dosen menjelaskan bahwa susunan ini bukan bentuk pertama, melainkan bentuk ketiga.
+
+Sebab, term tengahnya adalah حديد (besi), dan term tersebut menjadi subjek dalam kedua premis.
+
+Dengan demikian, pola penempatan term tengahnya adalah:
+
+- Term tengah menjadi subjek dalam premis minor.
+- Term tengah menjadi subjek dalam premis mayor.
+
+Itulah karakteristik bentuk ketiga.
+
+Dosen menegaskan bahwa meskipun kedua premis menggunakan proposisi universal afirmatif, susunan tersebut tetap tidak dapat diperlakukan sebagai bentuk pertama.
+
+Ia juga menunjukkan bahwa dari pernyataan bahwa semua besi merupakan logam dan semua besi memuai karena panas, tidak otomatis dapat disimpulkan bahwa semua logam memuai karena panas.
+
+Hal ini memperlihatkan pentingnya membedakan bentuk silogisme berdasarkan posisi term tengah, bukan berdasarkan kemiripan kuantitas dan kualitas premis.
+
+### C. Kesalahan karena Hubungan Materi Tidak Tepat
+
+Pada bagian lain, dosen mengingatkan bahwa seseorang mungkin telah menggunakan bentuk silogisme yang benar dari sisi susunannya, tetapi tetap menghasilkan kesimpulan yang tidak benar karena materi atau isi premisnya bermasalah.
+
+Dalam contoh-contoh yang dibahas, terdapat mahasiswa yang memberikan susunan dengan istilah-istilah yang tidak tersusun secara tepat atau tidak menunjukkan hubungan yang dapat dipertanggungjawabkan antara ketiga term.
+
+Dosen menjelaskan bahwa kesalahan tersebut tidak selalu berasal dari bentuk silogismenya. Ada kalanya bentuknya benar, tetapi materinya salah.
+
+Karena itu, pemeriksaan suatu silogisme harus mencakup dua hal:
+
+Pertama, kebenaran bentuk atau susunan logisnya.
+
+Kedua, kebenaran materi atau isi proposisinya.
+
+Keduanya tidak boleh dicampuradukkan.
+
+## 16. Contoh Partikular Afirmatif Menggunakan Mahasiswa yang Hadir dan Rajin
+
+Untuk memperjelas pola partikular afirmatif, dosen juga membahas contoh mengenai mahasiswa yang hadir dan memiliki sifat rajin.
+
+Contoh yang diarahkan dalam pembahasan adalah:
+
+بعض الطلاب حاضرون.
+
+كل الحاضرين مجتهدون.
+
+النتيجة: بعض الطلاب مجتهدون.
+
+Artinya:
+
+Sebagian mahasiswa hadir.
+
+Semua orang yang hadir adalah orang-orang yang rajin.
+
+Kesimpulannya, sebagian mahasiswa adalah orang-orang yang rajin.
+
+Dalam contoh ini terdapat tiga term:
+
+Term minor adalah الطلاب (mahasiswa).
+
+Term tengah adalah الحاضرون (orang-orang yang hadir).
+
+Term mayor adalah المجتهدون (orang-orang yang rajin).
+
+Term tengah menjadi predikat dalam premis minor dan subjek dalam premis mayor. Karena itu, susunan tersebut merupakan bentuk pertama.
+
+Dosen meminta mahasiswa memperhatikan bahwa istilah yang digunakan harus benar-benar memiliki fungsi sebagai term yang berbeda.
+
+Apabila terdapat dua ungkapan yang sebenarnya merujuk kepada istilah yang sama tetapi digunakan secara tidak jelas, susunan silogisme dapat kehilangan tiga term yang diperlukan.
+
+Dalam salah satu jawaban mahasiswa, penggunaan istilah yang berulang dan tidak jelas menyebabkan dosen kembali mengingatkan pentingnya membedakan ketiga term.
+
+## 17. Contoh Penerapan Pola Keempat: Partikular Afirmatif dengan Universal Negatif
+
+Pola produktif keempat adalah جزئية موجبة dengan كلية سالبة, yang menghasilkan جزئية سالبة.
+
+Dosen meminta mahasiswa memberikan contoh.
+
+Dalam percakapan, salah satu contoh yang diajukan berkaitan dengan manusia, hewan, dan suatu sifat yang dinafikan dari manusia.
+
+Rekaman menyebutkan susunan awal berupa:
+
+بعض الحيوان إنسان.
+
+ولا واحد من الإنسان ...
+
+Kemudian diarahkan kepada kesimpulan:
+
+بعض الحيوان ليس ...
+
+Namun, kata atau predikat terakhir dalam contoh ini tidak terdengar secara cukup jelas dalam rekaman. Karena itu, contoh tersebut tidak dapat direkonstruksi secara lengkap tanpa menebak istilah yang dimaksud.
+
+Dosen kemudian membahas apakah susunan yang diberikan benar atau tidak. Ia membedakan antara kebenaran bentuk dan kebenaran materi.
+
+Dalam salah satu penilaiannya, dosen menerangkan bahwa suatu susunan mungkin benar dari sisi bentuk, tetapi tetap bermasalah dari sisi materi.
+
+Ia kemudian menghubungkan persoalan tersebut dengan kaidah-kaidah umum silogisme yang telah dipelajari sebelumnya.
+
+## 18. Pentingnya Memperhatikan Kaidah Distribusi Term
+
+Dalam pembahasan mengenai contoh yang dipersoalkan, dosen mengingatkan mahasiswa kepada kaidah umum tentang cakupan atau distribusi term dalam silogisme.
+
+Ia menyampaikan kaidah yang berbunyi:
+
+لا يستغرق حد في النتيجة ما لم يكن مستغرقاً في المقدمة التي ورد فيها.
+
+Maksudnya, suatu term tidak boleh memiliki cakupan universal dalam kesimpulan apabila term tersebut tidak memiliki cakupan universal dalam premis tempat ia muncul.
+
+Dengan kata lain, apabila suatu term dianggap mencakup seluruh anggota cakupannya dalam kesimpulan, cakupan universal tersebut harus sudah memiliki dasar dalam premis yang memuat term itu.
+
+Dosen meminta mahasiswa memperhatikan aturan ini karena kesalahan dalam menentukan cakupan term dapat menyebabkan suatu silogisme menjadi tidak benar.
+
+Dalam pembahasan contoh mengenai sebagian hewan yang merupakan manusia dan penyangkalan suatu sifat terhadap manusia, dosen membahas apakah hubungan antara term-term tersebut sudah memenuhi kaidah distribusi.
+
+Ia menerangkan bahwa tidak cukup hanya menyusun dua premis dan menghasilkan suatu kesimpulan yang tampaknya sesuai secara bahasa. Hubungan antara cakupan setiap term dalam premis dan kesimpulan juga harus diperiksa.
+
+Terdapat bagian percakapan ketika dosen menjelaskan bahwa dua term berada dalam keadaan terpisah atau tidak saling mencakup sebagaimana diasumsikan oleh mahasiswa. Ungkapan yang digunakan dalam rekaman antara lain menunjukkan adanya pemisahan atau pemutusan hubungan antara cakupan term-term tersebut.
+
+Akan tetapi, rincian istilah dan isi contoh pada bagian ini tidak sepenuhnya jelas karena kualitas transkripsi tidak memungkinkan seluruh kalimat dipastikan.
+
+Hal yang jelas dari penjelasan dosen adalah bahwa ia meminta mahasiswa kembali kepada kaidah umum tentang distribusi term, sebab kesimpulan tidak boleh memberikan cakupan kepada suatu term yang tidak didukung oleh premisnya.
+
+## 19. Contoh Lain Mengenai Sebagian Logam dan Penyangkalan Suatu Sifat
+
+Dosen kemudian mengemukakan contoh lain yang dalam rekaman terdengar berkaitan dengan proposisi:
+
+بعض المعدن ...
+
+ولا واحد من ...
+
+النتيجة: بعض المعدن ليس ...
+
+Sebagian logam merupakan sesuatu yang disebut dalam premis pertama, kemudian terdapat proposisi universal negatif pada premis kedua, dan kesimpulan yang diajukan berbentuk partikular negatif.
+
+Akan tetapi, kata yang menghubungkan term-term dalam contoh tersebut tidak terdengar secara utuh. Karena itu, isi material contoh tidak dapat dipastikan.
+
+Dosen menilai contoh yang diajukan mahasiswa tidak benar, meskipun susunan bentuknya dianggap benar dalam bagian pembicaraan tersebut.
+
+Ia kemudian mengingatkan kembali bahwa suatu silogisme dapat mengalami dua jenis masalah yang berbeda.
+
+Masalah pertama adalah kesalahan bentuk, yaitu ketidaksesuaian posisi term tengah atau ketidakterpenuhinya syarat produksi.
+
+Masalah kedua adalah kesalahan materi, yaitu tidak benarnya atau tidak tepatnya hubungan isi yang digunakan dalam kedua premis.
+
+Dalam contoh yang dipersoalkan, dosen menekankan bahwa kebenaran bentuk tidak otomatis menjamin kebenaran materi.
+
+Karena itu, pemeriksaan terhadap silogisme harus dilakukan secara menyeluruh.
+
+## 20. Perbedaan antara Kebenaran Bentuk dan Kebenaran Materi Silogisme
+
+Dosen kemudian mempertegas prinsip yang menjadi inti dari seluruh latihan contoh sebelumnya.
+
+Setiap silogisme harus diperiksa dari dua sisi, yaitu bentuk (الشكل) dan materi (المادة).
+
+Kebenaran bentuk berarti bahwa susunan ketiga term dan posisi term tengah telah sesuai dengan salah satu bentuk silogisme serta memenuhi syarat produksinya.
+
+Sementara itu, kebenaran materi berarti bahwa isi kedua premis memiliki hubungan yang benar sehingga kesimpulan yang dihasilkan dapat diterima berdasarkan isi tersebut.
+
+Dengan demikian, terdapat kemungkinan bahwa suatu susunan benar secara bentuk tetapi salah secara materi.
+
+Sebaliknya, suatu contoh juga dapat mengandung hubungan materi yang tampaknya benar, tetapi cara penyusunan premisnya tidak memenuhi bentuk silogisme yang dimaksud.
+
+Dosen beberapa kali mengingatkan agar mahasiswa tidak hanya memberikan contoh yang terdengar bagus secara bahasa.
+
+Contoh harus memiliki tiga term, posisi term tengah yang benar, syarat produksi yang terpenuhi, dan hubungan materi yang dapat dipertanggungjawabkan.
+
+Karena itu, dalam setiap contoh, mahasiswa harus terlebih dahulu mengidentifikasi bentuk silogismenya, kemudian memeriksa syarat produksi, dan akhirnya memeriksa kebenaran materi.
+
+Dosen menyatakan bahwa contoh silogisme sebenarnya dapat dibuat dengan istilah apa pun. Tidak ada keharusan menggunakan contoh tertentu. Namun, apa pun istilah yang digunakan, susunan logis dan materi harus benar.
+
+## 21. Dua Pemeriksaan yang Wajib Dilakukan pada Setiap Silogisme
+
+Pada penghujung pembahasan latihan, dosen mengulang kembali dua persoalan yang wajib diperhatikan ketika seseorang hendak menilai suatu silogisme.
+
+Pertama, ia harus memastikan bahwa bentuk dan materi silogisme benar.
+
+Kedua, ketika memeriksa bentuk tertentu, ia harus memperhatikan definisi bentuk tersebut dan syarat-syarat produksinya.
+
+Kedua pemeriksaan ini saling berkaitan, tetapi tidak sama.
+
+Sebagai contoh, dalam bentuk pertama, seseorang harus memastikan bahwa term tengah menjadi predikat dalam premis minor dan subjek dalam premis mayor. Setelah itu, ia harus memeriksa bahwa premis minor afirmatif dan premis mayor universal.
+
+Barulah setelah kedua hal tersebut terpenuhi, ia dapat menetapkan bahwa pola tersebut produktif dalam bentuk pertama.
+
+Selanjutnya, ia tetap harus memeriksa apakah isi premisnya benar.
+
+Jadi, untuk mendapatkan silogisme yang benar, tidak cukup hanya mengetahui bentuk dan pola produktif. Kebenaran materi juga harus diperhatikan.
+
+## 22. Permintaan Dosen agar Mahasiswa Menjelaskan Kembali Materi
+
+Setelah menyelesaikan penjelasan, dosen tidak langsung mengakhiri pelajaran. Ia meminta seorang mahasiswa maju ke depan untuk menjelaskan kembali materi yang telah dipelajari.
+
+Mahasiswa diminta menerangkan definisi bentuk silogisme dan definisi pola silogisme.
+
+Seorang mahasiswa kemudian maju dan memberikan penjelasan dalam bahasa Arab.
+
+Ia memulai dengan salam dan menjelaskan bahwa materi pertemuan tersebut adalah أشكال القياس, yaitu bentuk-bentuk silogisme.
+
+### A. Penjelasan Mahasiswa tentang Definisi Bentuk Silogisme
+
+Mahasiswa tersebut menjelaskan kembali bahwa definisi bentuk adalah:
+
+الهيئة الحاصلة من وضع الحد الأوسط بين الحد الأصغر والأكبر.
+
+Artinya, bentuk merupakan konfigurasi yang dihasilkan dari penempatan term tengah di antara term minor dan term mayor.
+
+Ia kemudian menerangkan bahwa pemahaman terhadap definisi ini sangat penting karena seseorang harus terlebih dahulu memahami apa yang dimaksud dengan term tengah, term minor, dan term mayor sebelum dapat membedakan bentuk-bentuk silogisme.
+
+Ia menjelaskan bahwa term tengah merupakan term yang terdapat dalam kedua proposisi atau kedua premis. Keberadaannya menjadi penghubung antara premis minor dan premis mayor.
+
+### B. Penjelasan Mahasiswa tentang Empat Bentuk
+
+Mahasiswa tersebut kemudian menjelaskan bahwa term tengah dapat ditempatkan dalam empat kemungkinan.
+
+Pada bentuk pertama, term tengah menjadi predikat dalam premis minor dan subjek dalam premis mayor.
+
+Pada bentuk kedua, term tengah menjadi predikat dalam premis minor dan predikat dalam premis mayor.
+
+Pada bentuk ketiga, term tengah menjadi subjek dalam premis minor dan subjek dalam premis mayor.
+
+Pada bentuk keempat, term tengah menjadi subjek dalam premis minor dan predikat dalam premis mayor.
+
+Mahasiswa tersebut menyimpulkan bahwa keempat bentuk itu tidak dapat ditambah atau dikurangi karena seluruh kemungkinan penempatan term tengah telah tercakup dalam empat konfigurasi tersebut.
+
+Dalam rekaman, terdapat bagian ketika mahasiswa keliru atau kurang jelas dalam menyebut nomor bentuk kedua. Ia terdengar menyebut istilah yang menyerupai الشكل السادس. Namun, berdasarkan urutan penjelasan dan uraian posisi term tengahnya, pembahasan yang dimaksud tetap merupakan bentuk kedua.
+
+### C. Penjelasan Mahasiswa tentang Enam Belas Pola
+
+Setelah menjelaskan empat bentuk, mahasiswa tersebut berpindah kepada الضرب.
+
+Ia menerangkan bahwa pola silogisme ditentukan melalui kuantitas (الكم) dan kualitas (الكيف).
+
+Kuantitas berkaitan dengan universal dan partikular, sedangkan kualitas berkaitan dengan afirmasi dan negasi.
+
+Dari kombinasi keduanya terdapat empat jenis proposisi:
+
+كلية موجبة.
+
+كلية سالبة.
+
+جزئية موجبة.
+
+جزئية سالبة.
+
+Karena terdapat empat kemungkinan pada premis minor dan empat kemungkinan pada premis mayor, jumlah seluruh kombinasi adalah enam belas.
+
+Mahasiswa tersebut kemudian mencoba mengulangi susunan enam belas pola serta jenis-jenis kesimpulan yang mengikuti kombinasi tersebut.
+
+Akan tetapi, pada bagian ini, penyebutan mahasiswa tidak seluruhnya terdengar jelas. Beberapa jenis proposisi dan kesimpulan disebut secara berulang atau tidak tersusun secara konsisten dalam transkripsi.
+
+Hal yang dapat dipastikan adalah bahwa mahasiswa memahami hubungan dasar antara empat jenis proposisi dan enam belas kombinasi yang dihasilkan dari pemasangan premis minor dengan premis mayor.
+
+## 23. Penegasan Kembali oleh Dosen: Definisi Bentuk dan Syarat Produksi
+
+Setelah mahasiswa menyelesaikan penjelasannya, dosen kembali menegaskan bahwa dalam mempelajari setiap bentuk silogisme, mahasiswa harus memperhatikan dua hal.
+
+Pertama, definisi bentuk (تعريف الشكل).
+
+Kedua, syarat-syarat produksi (شروط الإنتاج).
+
+Dosen mengulangi pertanyaan kepada mahasiswa tentang apa yang harus diperhatikan ketika hendak memeriksa suatu bentuk silogisme.
+
+Ia menolak jawaban yang belum menyebutkan kedua unsur tersebut secara lengkap.
+
+Dosen kemudian membenarkan bahwa seseorang harus terlebih dahulu memahami definisi bentuk, lalu memahami syarat produksinya.
+
+Sebagai contoh, dalam bentuk pertama, seseorang harus mengetahui bahwa term tengah menjadi predikat dalam premis minor dan subjek dalam premis mayor.
+
+Setelah itu, ia harus mengetahui bahwa bentuk pertama mensyaratkan premis minor afirmatif dan premis mayor universal.
+
+Tanpa memahami dua hal ini, mahasiswa tidak akan mampu menentukan pola mana yang produktif dan mana yang tidak produktif.
+
+Dosen juga kembali mengingatkan bahwa pemeriksaan tersebut tidak menggantikan kewajiban memeriksa kebenaran materi silogisme.
+
+Dengan demikian, mahasiswa harus memahami hubungan antara tiga pembahasan berikut:
+
+Pertama, bentuk silogisme yang ditentukan oleh posisi term tengah.
+
+Kedua, pola silogisme yang ditentukan oleh kuantitas dan kualitas kedua premis.
+
+Ketiga, syarat produksi yang menentukan apakah suatu pola dapat menghasilkan kesimpulan dalam bentuk tertentu.
+
+Ketiga pembahasan ini menjadi rangkaian yang saling berhubungan dalam mempelajari silogisme.
+
+## 24. Kesimpulan Keseluruhan Materi Pertemuan
+
+Materi pertemuan ini berpusat pada dua klasifikasi utama dalam silogisme, yaitu أشكال القياس dan ضروب القياس.
+
+Bentuk silogisme (الشكل) adalah konfigurasi yang dihasilkan dari penempatan term tengah di antara term minor dan term mayor. Karena posisi term tengah hanya memungkinkan empat susunan, bentuk silogisme juga hanya berjumlah empat.
+
+Bentuk pertama menempatkan term tengah sebagai predikat dalam premis minor dan subjek dalam premis mayor.
+
+Bentuk kedua menempatkan term tengah sebagai predikat dalam kedua premis.
+
+Bentuk ketiga menempatkan term tengah sebagai subjek dalam kedua premis.
+
+Bentuk keempat menempatkan term tengah sebagai subjek dalam premis minor dan predikat dalam premis mayor.
+
+Adapun pola silogisme (الضرب) adalah konfigurasi yang dihasilkan dari penempatan kuantitas dan kualitas dalam kedua premis. Karena setiap premis memiliki empat kemungkinan bentuk proposisi, jumlah keseluruhan kombinasinya adalah enam belas.
+
+Empat jenis proposisi yang menjadi dasar penghitungan tersebut adalah universal afirmatif, universal negatif, partikular afirmatif, dan partikular negatif.
+
+Akan tetapi, keenam belas pola itu tidak semuanya produktif dalam setiap bentuk silogisme. Untuk mengetahui produktivitasnya, harus diperhatikan definisi bentuk dan syarat produksi masing-masing bentuk.
+
+Dalam pertemuan ini, dosen secara khusus menerapkan pembahasan tersebut pada bentuk pertama.
+
+Bentuk pertama memiliki dua syarat produksi, yaitu premis minor harus afirmatif (إيجاب الصغرى) dan premis mayor harus universal (كلية الكبرى).
+
+Berdasarkan kedua syarat tersebut, dari enam belas kemungkinan kombinasi hanya terdapat empat pola produktif dalam bentuk pertama:
+
+Pertama, universal afirmatif dengan universal afirmatif menghasilkan universal afirmatif.
+
+Kedua, universal afirmatif dengan universal negatif menghasilkan universal negatif.
+
+Ketiga, partikular afirmatif dengan universal afirmatif menghasilkan partikular afirmatif.
+
+Keempat, partikular afirmatif dengan universal negatif menghasilkan partikular negatif.
+
+Bentuk pertama mempunyai beberapa keistimewaan. Ia merupakan satu-satunya bentuk yang dapat menghasilkan kesimpulan universal afirmatif serta dapat menghasilkan keempat jenis kesimpulan yang telah dibahas. Karena hubungan term minor, term tengah, dan term mayor tersusun secara alami, bentuk ini dianggap sebagai bentuk yang paling utama dan dijadikan standar untuk mengukur kebenaran bentuk-bentuk lainnya.
+
+Akhirnya, dosen menegaskan bahwa pemeriksaan suatu silogisme harus mencakup kebenaran bentuk dan materi sekaligus. Dari sisi bentuk, seseorang harus memperhatikan definisi bentuk dan syarat produksinya. Dari sisi materi, ia harus memastikan bahwa isi premis dan hubungan antarterm memang dapat mendukung kesimpulan.
+
+Pertemuan diakhiri dengan kesempatan bagi mahasiswa untuk mengulang kembali definisi الشكل dan الضرب. Dosen meminta mahasiswa memastikan bahwa kedua definisi tersebut benar-benar dipahami, bukan sekadar dihafal. Ia juga mengapresiasi mahasiswa yang hadir dan mengikuti pembelajaran, kemudian mengakhiri kegiatan dengan beberapa pengumuman teknis mengenai perangkat dan perlengkapan kelas.

@@ -1,0 +1,1087 @@
+# AL-‘AKS AL-MUSTAWĪ (العكس المستوي): PENGERTIAN, SYARAT, DAN HUKUM PEMBALIKAN PROPOSISI
+
+## 1. Kedudukan al-‘Aks al-Mustawī dalam Pembahasan Hukum-Hukum Proposisi
+
+Pada pertemuan ini, pembahasan beralih kepada hukum kedua dari hukum-hukum proposisi (أحكام القضايا), yaitu al-‘aks al-mustawī (العكس المستوي). Sebelumnya telah dijelaskan bahwa hukum-hukum proposisi yang dibahas dalam pelajaran ini terbagi menjadi dua, yaitu al-tanāquḍ (التناقض) dan al-‘aks (العكس). Adapun al-‘aks sendiri memiliki beberapa bentuk, tetapi tidak semuanya digunakan dalam proses istidlal atau penalaran.
+
+Dalam pembahasan ilmu manṭiq terdapat al-‘aks al-mustawī, ‘aks al-naqīḍ al-muwāfiq (عكس النقيض الموافق), dan ‘aks al-naqīḍ al-mukhālif (عكس النقيض المخالف). Namun, bentuk pembalikan yang digunakan dalam ilmu pengetahuan dan proses istidlal secara khusus adalah al-‘aks al-mustawī. Karena itu, dosen menegaskan bahwa pembahasan utama yang menjadi bagian dari materi pelajaran dan tuntutan ujian hanyalah al-‘aks al-mustawī. Adapun ‘aks al-naqīḍ al-muwāfiq dan ‘aks al-naqīḍ al-mukhālif hanya akan disinggung secara singkat untuk menambah pengetahuan, bukan untuk dipelajari sebagai materi wajib ujian.
+
+Al-‘aks al-mustawī merupakan salah satu cara melakukan istidlal secara langsung. Maksudnya, seseorang dapat berpindah dari suatu proposisi kepada proposisi lain melalui pembalikan kedua طرف atau unsur proposisi tersebut. Nilai utama pembalikan ini adalah membantu memastikan atau menegaskan kebenaran proposisi asal melalui kebenaran proposisi hasil pembalikannya.
+
+Untuk menjelaskan hal tersebut, dosen memberikan analogi seseorang yang berdiri di hadapan cermin. Ketika seseorang melihat dirinya di cermin, gambar yang muncul merupakan gambaran dirinya sendiri. Jika orang tersebut berpenampilan rapi, gambar di cermin juga memperlihatkan dirinya dalam keadaan rapi. Jika penampilannya tidak rapi, gambar yang muncul pun demikian. Dengan kata lain, gambar di cermin tidak datang dari sesuatu yang asing, melainkan berasal dari orang yang berdiri di hadapannya.
+
+Dosen juga menyinggung orang yang tidak menyukai hasil fotonya karena merasa gambar tersebut tidak bagus. Padahal, gambar tersebut berasal dari dirinya sendiri. Ketika ditanya, dari mana gambar itu berasal, jawabannya adalah dari orang yang difoto itu sendiri.
+
+Analogi cermin ini digunakan untuk menjelaskan hubungan antara proposisi asal dan proposisi hasil pembalikan. Jika suatu proposisi benar, kemudian dilakukan pembalikan yang sah, proposisi hasil pembalikan tersebut juga harus benar. Dengan demikian, kebenaran hasil pembalikan menjadi penegasan terhadap kebenaran proposisi asal.
+
+Misalnya, terdapat proposisi:
+
+“Setiap manusia adalah hewan” (كل إنسان حيوان).
+
+Proposisi ini benar. Karena merupakan proposisi universal afirmatif (كلية موجبة), pembalikannya adalah:
+
+“Sebagian hewan adalah manusia” (بعض الحيوان إنسان).
+
+Proposisi hasil pembalikan tersebut juga benar.
+
+Contoh lain adalah:
+
+“Tidak satu pun manusia merupakan batu” (لا شيء من الإنسان بحجر).
+
+Proposisi ini benar. Setelah kedua طرف atau unsur proposisi dibalik, hasilnya menjadi:
+
+“Tidak satu pun batu merupakan manusia” (لا شيء من الحجر بإنسان).
+
+Proposisi hasil pembalikan tersebut juga benar.
+
+Jadi, sebagaimana seseorang melihat gambaran dirinya di cermin, pembalikan yang sah memperlihatkan hubungan yang tetap benar antara proposisi asal dan proposisi hasil pembalikan.
+
+Dosen juga memberikan contoh:
+
+“Tidak satu pun makhluk yang baru atau bersifat hadis merupakan Tuhan” (لا حادث إله).
+
+Pembalikannya adalah:
+
+“Tidak satu pun Tuhan merupakan sesuatu yang hadis” (لا إله حادث).
+
+Contoh ini digunakan untuk menggambarkan bagaimana suatu proposisi dapat dibalik dengan menukar kedua طرف-nya tanpa mengubah sifat kebenaran yang dipersyaratkan dalam pembalikan.
+
+Pada contoh mengenai kata *ilāh*, dosen kemudian menyinggung pembahasan tentang konsep Tuhan dan *wājib al-wujūd* (واجب الوجود). Ia menjelaskan bahwa jika konsep tersebut dilihat dengan mempertimbangkan burhan tauhid, pembahasannya berkaitan dengan keberadaan satu wujud yang tidak mungkin memiliki tandingan. Akan tetapi, jika pembahasan burhan tauhid tidak diperhatikan, konsep yang dimaksud dapat dilihat dari sisi konsep universal. Dosen menghubungkannya dengan materi tentang pembagian kullī yang pernah dipelajari pada tingkat sebelumnya. Bagian penjelasan mengenai hubungan antara konsep *ilāh*, *wājib al-wujūd*, dan pembagian kullī dalam rekaman tidak sepenuhnya jelas, sehingga rincian klasifikasi yang dimaksud tidak dapat dipastikan.
+
+Dari seluruh contoh tersebut, dosen menegaskan bahwa nilai al-‘aks al-mustawī dalam istidlal adalah membantu memastikan kebenaran proposisi asal. Namun, pembalikan ini tidak berlaku secara sembarangan untuk semua jenis proposisi. Ada syarat-syarat tertentu yang harus dipenuhi agar pembalikan benar-benar sah.
+
+Sebelum masuk ke pembahasan tersebut, dosen menyusun materi menjadi empat bagian utama: pertama, pengertian al-‘aks al-mustawī dan alasan penamaannya; kedua, syarat-syarat pembalikan; ketiga, hukum masing-masing jenis proposisi dalam al-‘aks al-mustawī; dan keempat, pembuktian kebenaran hukum-hukum pembalikan tersebut.
+
+Pada pertemuan ini, pembahasan berpusat pada pengertian, syarat, serta hukum pembalikan untuk berbagai jenis proposisi. Pembuktian secara lebih terperinci akan dilanjutkan dalam pertemuan berikutnya.
+
+## 2. Pengertian al-‘Aks dan Makna Istilah al-‘Aks al-Mustawī
+
+Sebelum menjelaskan definisi al-‘aks al-mustawī, dosen terlebih dahulu menjelaskan bahwa kata al-‘aks (العكس) digunakan secara *musytarak* (مشترك), yaitu mempunyai dua makna.
+
+Makna pertama adalah makna maṣdarī (المعنى المصدري), yaitu tindakan atau proses membalikkan kedua unsur proposisi. Dalam pengertian ini, al-‘aks berarti kegiatan menukar posisi kedua طرف suatu proposisi.
+
+Makna kedua adalah proposisi yang dihasilkan setelah proses pembalikan dilakukan. Jadi, kata al-‘aks tidak hanya digunakan untuk menyebut tindakan membalik, tetapi juga digunakan untuk menyebut proposisi baru yang lahir dari tindakan pembalikan tersebut.
+
+Untuk memahami perbedaan keduanya, perhatikan proposisi:
+
+“Sebagian tumbuhan adalah buah” (بعض النبات فاكهة).
+
+Ketika seseorang melakukan pembalikan, ia menukar kedua طرف proposisi sehingga terbentuk:
+
+“Sebagian buah adalah tumbuhan” (بعض الفاكهة نبات).
+
+Dalam contoh ini, tindakan menukar posisi *al-nabāt* dan *fākihah* merupakan al-‘aks dalam makna maṣdarī. Sementara itu, proposisi yang muncul setelah pembalikan, yaitu “Sebagian buah adalah tumbuhan”, juga disebut al-‘aks.
+
+Dengan demikian, kata al-‘aks digunakan untuk dua hal sekaligus: proses pembalikan dan hasil pembalikan. Dosen menegaskan bahwa hubungan dua makna ini merupakan isytirāk, bukan hubungan antara makna hakiki dan makna majazi. Jadi, keduanya merupakan dua makna yang memang digunakan untuk kata yang sama.
+
+Dalam kitab yang dipelajari, pembahasan al-‘aks al-mustawī diarahkan kepada makna pertama, yaitu tindakan membalikkan kedua طرف proposisi. Karena itu, definisi yang disampaikan adalah:
+
+“Al-‘aks al-mustawī adalah menukar kedua طرف proposisi dengan tetap mempertahankan kebenaran dan kualitas proposisi.”
+
+Dalam bahasa Arab:
+
+تبديل طرفي القضية مع بقاء الصدق والكيف.
+
+Definisi tersebut terdiri atas beberapa unsur yang harus dipahami secara terperinci.
+
+### A. Makna tabdīl: menukar kedua طرف proposisi
+
+Kata *tabdīl* (تبديل) berarti menukar posisi kedua unsur proposisi. Namun, yang dimaksud bukan sekadar memindahkan suatu kata ke tempat kata lainnya secara mekanis. Maksudnya adalah menjadikan subjek sebagai predikat dan predikat sebagai subjek. Dalam proposisi kondisional, maksudnya adalah menjadikan muqaddam sebagai tālī dan tālī sebagai muqaddam.
+
+Dalam proposisi kategoris atau *qaḍiyyah ḥamliyyah* (القضية الحملية), terdapat dua unsur utama, yaitu:
+
+- Al-mawḍū‘ (الموضوع), yakni subjek.
+- Al-maḥmūl (المحمول), yakni predikat.
+
+Misalnya:
+
+“Setiap manusia adalah hewan” (كل إنسان حيوان).
+
+Dalam proposisi ini, *insān* merupakan mawḍū‘, sedangkan *ḥayawān* merupakan maḥmūl.
+
+Setelah dibalik, bentuknya menjadi:
+
+“Sebagian hewan adalah manusia” (بعض الحيوان إنسان).
+
+Sekarang, kata *ḥayawān* menempati posisi mawḍū‘, sedangkan kata *insān* menempati posisi maḥmūl.
+
+Jadi, subjek dan predikat bertukar posisi. Akan tetapi, pembalikan tidak selalu mempertahankan kuantitas proposisi sebagaimana akan dijelaskan kemudian. Dalam contoh tersebut, proposisi asalnya universal afirmatif, sedangkan hasil pembalikannya partikular afirmatif.
+
+Hal yang sama berlaku dalam proposisi kondisional atau *qaḍiyyah syarṭiyyah* (القضية الشرطية), khususnya proposisi kondisional terhubung (*al-syarṭiyyah al-muttaṣilah*).
+
+Dalam proposisi kondisional, kedua unsur yang dibalik bukan mawḍū‘ dan maḥmūl, melainkan:
+
+- Al-muqaddam (المقدم), yaitu bagian pertama atau anteseden.
+- Al-tālī (التالي), yaitu bagian kedua atau konsekuen.
+
+Misalnya:
+
+“Setiap kali matahari terbit, siang menjadi ada.”
+
+Dalam bahasa Arab:
+
+كلما كانت الشمس طالعة كان النهار موجودا.
+
+Ketika dibalik, bentuknya menjadi:
+
+“Boleh jadi, jika siang ada, matahari sedang terbit.”
+
+Dalam bahasa Arab sebagaimana disampaikan dalam pelajaran:
+
+قد يكون إن كان النهار موجودا كانت الشمس طالعة.
+
+Dengan pembalikan tersebut, muqaddam yang semula berupa keadaan matahari terbit menjadi tālī, sedangkan tālī yang semula berupa keberadaan siang menjadi muqaddam.
+
+Dosen menekankan bahwa pembalikan pada proposisi kondisional bukan hanya berlaku pada proposisi kategoris. Kedua jenis proposisi tersebut memiliki unsur yang dapat dibalik: mawḍū‘ dan maḥmūl dalam proposisi ḥamliyyah, serta muqaddam dan tālī dalam proposisi syarṭiyyah.
+
+Inilah alasan penggunaan ungkapan *ṭarafay al-qaḍiyyah* (طرفي القضية), yaitu kedua طرف proposisi. Ungkapan tersebut lebih luas daripada sekadar mengatakan “mengubah subjek menjadi predikat dan predikat menjadi subjek”, karena ungkapan yang terakhir tidak mencakup proposisi kondisional.
+
+Dosen menyebut bahwa beberapa definisi hanya menjelaskan pembalikan dengan menggunakan istilah mawḍū‘ dan maḥmūl. Definisi semacam itu dianggap kurang lengkap karena hanya mencakup proposisi kategoris dan tidak memasukkan proposisi kondisional. Karena itu, istilah طرفي القضية dipilih agar kedua jenis proposisi tersebut tercakup.
+
+### B. Apa yang dimaksud dengan menukar posisi?
+
+Dosen kemudian menjelaskan bahwa pembalikan ini merupakan perubahan posisi, bukan perubahan hakikat atau pengertian unsur-unsurnya.
+
+Untuk menjelaskannya, ia kembali menggunakan contoh:
+
+“Setiap manusia adalah hewan.”
+
+Dalam pembahasan sebelumnya, telah dijelaskan bahwa yang dimaksud dengan mawḍū‘ adalah individu-individunya, sedangkan maḥmūl merupakan konsep atau pengertian yang dikenakan kepada individu tersebut.
+
+Pada proposisi “Setiap manusia adalah hewan”, konsep kehewanan dikenakan kepada individu-individu manusia, seperti Muhammad, Ahmad, Zaid, dan Ali.
+
+Dengan kata lain, hukum dalam proposisi tersebut adalah bahwa konsep *ḥayawāniyyah* berlaku bagi individu-individu manusia.
+
+Setelah dibalik menjadi “Sebagian hewan adalah manusia”, konsep kemanusiaan dikenakan kepada sebagian individu yang termasuk dalam cakupan hewan.
+
+Dosen menekankan bahwa manusia sebagai suatu jenis tidak berarti seluruh jenis hewan berubah menjadi manusia. Yang dimaksud adalah sebagian individu yang termasuk dalam cakupan hewan merupakan individu manusia.
+
+Jadi, pembalikan tidak berarti bahwa konsep manusia dikenakan kepada seluruh konsep hewan secara mutlak. Pembalikan hanya memindahkan posisi kedua طرف dalam proposisi dengan tetap memperhatikan bentuk proposisi yang benar.
+
+Karena itu, para ahli manṭiq menjelaskan bahwa pembalikan ini merupakan *qalb makānī* (قلب مكاني), yaitu pertukaran tempat atau posisi. Mawḍū‘ mengambil posisi maḥmūl, sedangkan maḥmūl mengambil posisi mawḍū‘. Keduanya hanya bertukar tempat.
+
+Dosen membandingkannya dengan pembahasan dalam ilmu nahwu. Dalam nahwu terdapat pembahasan tentang unsur yang didahulukan dan diakhirkan, seperti mubtada’ yang didahulukan atau khabar yang didahulukan. Akan tetapi, dalam al-‘aks al-mustawī, yang dimaksud adalah pertukaran posisi kedua unsur proposisi, bukan pembahasan tentang susunan kalimat dalam nahwu.
+
+Karena itulah, inti pembalikan ini adalah bahwa masing-masing طرف menempati posisi طرف lainnya.
+
+### C. Mengapa yang dimaksud adalah proposisi dengan susunan alami?
+
+Dalam definisi tersebut terdapat kata *al-qaḍiyyah* (القضية), yaitu proposisi. Dosen menjelaskan bahwa yang dimaksud di sini adalah proposisi dengan susunan alami atau *al-qaḍiyyah dhāt al-tartīb al-ṭabī‘ī* (القضية ذات الترتيب الطبيعي).
+
+Yang dimaksud dengan proposisi bersusunan alami adalah proposisi yang memiliki susunan dua unsur yang jelas dan mempunyai hubungan terarah, seperti proposisi kategoris dan proposisi kondisional terhubung.
+
+Dalam proposisi kategoris, terdapat subjek dan predikat. Dalam proposisi kondisional terhubung, terdapat muqaddam dan tālī.
+
+Adapun proposisi disjungtif atau *qaḍiyyah syarṭiyyah munfaṣilah* (القضية الشرطية المنفصلة) tidak memiliki susunan dua unsur seperti yang dimaksud dalam pembalikan ini.
+
+Misalnya:
+
+“Bilangan itu mungkin genap atau ganjil.”
+
+Dalam bahasa Arab:
+
+العدد إما زوج أو فرد.
+
+Jika kedua unsurnya ditukar, proposisinya menjadi:
+
+“Bilangan itu mungkin ganjil atau genap.”
+
+Dalam bahasa Arab:
+
+العدد إما فرد أو زوج.
+
+Secara bentuk, kedua proposisi tersebut tidak menunjukkan tambahan manfaat dari pembalikan. Tidak ada urutan yang secara khusus menjadikan salah satu unsur sebagai subjek atau muqaddam dan unsur lainnya sebagai predikat atau tālī dalam pengertian yang menjadi sasaran pembahasan al-‘aks al-mustawī.
+
+Karena itu, pembicaraan al-‘aks dalam pelajaran ini terutama diarahkan kepada proposisi yang mempunyai susunan alami, yaitu proposisi kategoris dan kondisional terhubung.
+
+Dosen sempat menegaskan bahwa proposisi munfaṣilah secara bentuk dapat mengalami pertukaran unsur, tetapi pembalikannya tidak memberikan manfaat sebagaimana pembalikan pada proposisi yang memiliki susunan alami. Karena itu, yang dimaksud dalam definisi al-‘aks al-mustawī di sini adalah proposisi yang pembalikannya memang berguna dalam istidlal.
+
+## 3. Makna Bāqā’ al-Ṣidq dan Bāqā’ al-Kayf dalam Definisi
+
+Setelah menjelaskan kata *tabdīl* dan *ṭarafay al-qaḍiyyah*, dosen beralih kepada dua unsur lain dalam definisi, yaitu *baqā’ al-ṣidq* (بقاء الصدق) dan *baqā’ al-kayf* (بقاء الكيف).
+
+Kedua unsur ini merupakan syarat penting dalam pembalikan.
+
+### A. Bāqā’ al-ṣidq: mempertahankan kebenaran
+
+Yang dimaksud dengan *baqā’ al-ṣidq* adalah bahwa apabila proposisi asal benar, proposisi hasil pembalikan juga harus benar.
+
+Dengan kata lain, kebenaran harus tetap terjaga antara proposisi asal dan hasil pembalikannya.
+
+Dosen menegaskan bahwa apabila suatu proposisi asal benar, tetapi hasil pembalikannya ternyata salah, pembalikan tersebut tidak sah.
+
+Hal ini berkaitan dengan hubungan *lāzim* (لازم) dan *malzūm* (ملزوم). Proposisi hasil pembalikan yang sah merupakan konsekuensi yang mengikuti proposisi asal. Jika proposisi asal benar, konsekuensinya juga harus benar.
+
+Dosen menjelaskan:
+
+Jika kita mengandaikan proposisi asal benar, sedangkan hasil pembalikannya salah, berarti kita menerima kebenaran sesuatu yang menjadi dasar atau *malzūm*, tetapi menolak sesuatu yang menjadi konsekuensinya atau *lāzim*. Padahal, hal tersebut tidak dapat terjadi dalam hubungan yang dimaksud.
+
+Dengan demikian, *baqā’ al-ṣidq* menunjukkan keharusan bahwa kebenaran proposisi asal tetap diikuti oleh kebenaran hasil pembalikan.
+
+Untuk memperjelasnya, dosen menggunakan analogi tanaman dan buah. Jika seseorang menanam sesuatu, hasilnya mengikuti jenis yang ditanam. Apa yang menjadi konsekuensi dari sesuatu tidak mungkin dipisahkan dari dasar yang mengharuskannya dalam hubungan yang dimaksud. Demikian pula, jika proposisi asal benar, hasil pembalikan yang sah harus benar.
+
+Akan tetapi, dosen memberikan penekanan penting: definisi menyebut *baqā’ al-ṣidq*, bukan *baqā’ al-ṣidq wa al-kadhib* (بقاء الصدق والكذب). Artinya, syarat pembalikan adalah mempertahankan kebenaran, bukan mempertahankan keadaan salah.
+
+Mengapa tidak disyaratkan bahwa jika proposisi asal salah, hasil pembalikannya juga harus salah?
+
+Sebab, tidak selalu terjadi bahwa kesalahan *malzūm* mengharuskan kesalahan *lāzim*. Bisa saja proposisi asal salah, sedangkan hasil pembalikannya benar.
+
+Contohnya:
+
+“Setiap hewan adalah manusia” (كل حيوان إنسان).
+
+Proposisi ini salah.
+
+Apabila dibalik sesuai kaidah, hasilnya adalah:
+
+“Sebagian manusia adalah hewan” (بعض الإنسان حيوان).
+
+Proposisi hasil pembalikan ini benar.
+
+Dengan demikian, proposisi asal salah, tetapi hasil pembalikannya benar. Hal ini tidak menjadi masalah karena yang disyaratkan dalam al-‘aks al-mustawī adalah apabila proposisi asal benar, hasil pembalikannya juga harus benar. Tidak disyaratkan bahwa apabila proposisi asal salah, hasil pembalikannya harus salah.
+
+Dosen juga menekankan bahwa ketika seseorang mengatakan “sebagian manusia adalah hewan”, ia hanya menetapkan hukum bagi sebagian manusia. Ia tidak sedang membicarakan seluruh manusia, dan tidak sedang menetapkan sesuatu mengenai bagian lainnya.
+
+Bagian yang tidak dibicarakan disebut *maskūt ‘anhu* (مسكوت عنه), yaitu sesuatu yang tidak disebutkan atau tidak diberi hukum dalam proposisi tersebut.
+
+Karena itu, seseorang tidak boleh menambahkan kesimpulan mengenai bagian yang tidak disebutkan. Pernyataan tentang sebagian tidak otomatis menjadi pernyataan tentang seluruhnya.
+
+### B. Bāqā’ al-kayf: mempertahankan kualitas afirmasi dan negasi
+
+Unsur kedua dalam definisi adalah *baqā’ al-kayf*.
+
+Yang dimaksud dengan *kayf* (كيف) dalam pembahasan ini adalah kualitas proposisi, yaitu apakah proposisi bersifat afirmatif atau negatif.
+
+Dalam istilah Arab:
+
+- Mūjabah (موجبة): proposisi afirmatif atau menetapkan.
+- Sālibah (سالبة): proposisi negatif atau meniadakan.
+
+Syaratnya adalah kualitas tersebut harus tetap dipertahankan setelah pembalikan.
+
+Jika proposisi asal afirmatif, hasil pembalikannya juga harus afirmatif. Jika proposisi asal negatif, hasil pembalikannya juga harus negatif.
+
+Contohnya, proposisi:
+
+“Setiap manusia adalah hewan.”
+
+Merupakan proposisi afirmatif. Hasil pembalikannya:
+
+“Sebagian hewan adalah manusia.”
+
+Juga merupakan proposisi afirmatif.
+
+Contoh lainnya:
+
+“Tidak satu pun manusia merupakan batu.”
+
+Merupakan proposisi negatif. Hasil pembalikannya:
+
+“Tidak satu pun batu merupakan manusia.”
+
+Juga merupakan proposisi negatif.
+
+Jadi, kualitas afirmasi dan negasi tidak berubah dalam pembalikan yang sah.
+
+### C. Mengapa kuantitas tidak harus tetap?
+
+Definisi al-‘aks al-mustawī tidak mensyaratkan *baqā’ al-kamm* (بقاء الكم), yaitu mempertahankan kuantitas proposisi.
+
+Kuantitas dalam pembahasan ini berkaitan dengan universal dan partikular.
+
+Dengan demikian, proposisi asal boleh berubah kuantitas setelah dibalik. Hal ini berbeda dengan kualitasnya, yang harus tetap.
+
+Contoh paling jelas adalah proposisi universal afirmatif:
+
+“Setiap manusia adalah hewan” (كل إنسان حيوان).
+
+Proposisi tersebut merupakan *kulliyyah mūjabah* (كلية موجبة).
+
+Hasil pembalikannya bukan proposisi universal afirmatif, melainkan proposisi partikular afirmatif:
+
+“Sebagian hewan adalah manusia” (بعض الحيوان إنسان).
+
+Jika dipaksakan menjadi universal afirmatif:
+
+“Setiap hewan adalah manusia” (كل حيوان إنسان),
+
+proposisi tersebut menjadi salah.
+
+Mengapa demikian? Karena tidak semua hewan merupakan manusia. Dengan demikian, mempertahankan kuantitas universal dalam contoh ini justru menyebabkan hilangnya kebenaran.
+
+Karena itu, kualitas tetap dipertahankan, tetapi kuantitas tidak harus tetap. Universal bisa berubah menjadi partikular apabila hal tersebut diperlukan agar kebenaran tetap terjaga.
+
+Dosen menekankan bahwa hal paling penting dalam al-‘aks adalah tetapnya kebenaran. Jika pembalikan menyebabkan proposisi yang semula benar menjadi salah, berarti tujuan dan nilai pembalikan tersebut hilang.
+
+## 4. Mengapa Disebut al-‘Aks al-Mustawī?
+
+Setelah menjelaskan definisi al-‘aks, dosen membahas alasan mengapa bentuk ini dinamakan *al-‘aks al-mustawī* (العكس المستوي).
+
+Kata *mustawī* berkaitan dengan makna kesetaraan atau kesamaan kedua طرف dalam proses pertukaran.
+
+Dalam al-‘aks al-mustawī, pertukaran dilakukan secara langsung. Mawḍū‘ ditukar dengan maḥmūl, atau muqaddam ditukar dengan tālī. Satu unsur mengambil tempat unsur lainnya, tanpa terlebih dahulu melakukan tindakan tambahan berupa pengambilan naqiḍ atau negasi dari masing-masing unsur.
+
+Dosen menyebutnya sebagai jalan yang lurus, tanpa penyimpangan atau putaran tambahan. Satu unsur ditukar dengan unsur lainnya secara langsung.
+
+Hal ini berbeda dengan *‘aks al-naqīḍ al-muwāfiq* dan *‘aks al-naqīḍ al-mukhālif*. Dalam kedua bentuk tersebut, pembalikan tidak dilakukan dengan pertukaran langsung. Sebelum menukar unsur, seseorang harus terlebih dahulu mengambil naqiḍ atau negasi dari unsur tertentu.
+
+Untuk memperjelas perbedaan tersebut, dosen menggunakan proposisi:
+
+“Setiap manusia adalah hewan” (كل إنسان حيوان).
+
+Dalam al-‘aks al-mustawī, kita langsung menukar kedua unsur sehingga diperoleh:
+
+“Sebagian hewan adalah manusia” (بعض الحيوان إنسان).
+
+Tidak ada tahapan tambahan sebelum pertukaran.
+
+Adapun dalam *‘aks al-naqīḍ al-muwāfiq*, terdapat langkah tambahan berupa pengambilan negasi dari kedua طرف. Dosen menggambarkan proses tersebut dengan mengambil naqiḍ dari *insān* dan naqiḍ dari *ḥayawān*, kemudian melakukan pertukaran berdasarkan kedua unsur yang telah dinegasikan.
+
+Bentuk yang dicontohkan dalam pelajaran adalah:
+
+“Setiap bukan-hewan adalah bukan-manusia.”
+
+Ungkapan Arabnya:
+
+كل لا حيوان لا إنسان.
+
+Dosen menjelaskan bahwa dalam cara ini, kita tidak langsung menukar kedua طرف sebagaimana dalam al-‘aks al-mustawī. Kita terlebih dahulu mengambil naqiḍ dari unsur-unsurnya, kemudian melakukan pertukaran. Karena ada langkah tambahan tersebut, jalannya tidak lagi disebut mustawī dalam pengertian pertukaran langsung.
+
+Adapun dalam *‘aks al-naqīḍ al-mukhālif*, proses pembalikannya memiliki bentuk yang berbeda lagi. Dosen menggambarkannya sebagai pertukaran naqiḍ dari unsur kedua dengan unsur pertama yang tetap dalam bentuk asalnya.
+
+Dengan kata lain, dalam bentuk ini dilakukan pembalikan dengan mempertemukan naqiḍ salah satu طرف dengan unsur lainnya dalam bentuk asal.
+
+Dosen menggunakan ilustrasi tentang jalan yang berputar. Al-‘aks al-mustawī seperti jalan lurus: unsur pertama langsung ditukar dengan unsur kedua. Adapun bentuk-bentuk ‘aks al-naqīḍ melibatkan langkah tambahan sebelum atau ketika pertukaran dilakukan, sehingga jalannya tidak langsung.
+
+Karena itu, al-‘aks al-mustawī disebut demikian sebab pertukaran kedua طرف dilakukan secara langsung. Penamaan tersebut membedakannya dari ‘aks al-naqīḍ al-muwāfiq dan al-mukhālif yang memiliki prosedur berbeda.
+
+Dosen meminta mahasiswa memahami perbedaan ini, tetapi mengingatkan bahwa pembahasan terperinci mengenai kedua jenis ‘aks al-naqīḍ bukan bagian dari materi wajib. Pembahasan tersebut diberikan sekadar untuk mengenali perbedaannya.
+
+## 5. Pertanyaan tentang Bagian yang Tidak Disebutkan dalam Proposisi
+
+Di tengah pembahasan, salah seorang mahasiswa mengajukan pertanyaan yang berkaitan dengan proposisi partikular dan bagian yang tidak disebutkan di dalamnya.
+
+Dosen kemudian menjelaskan kembali bahwa apabila seseorang mengatakan:
+
+“Sebagian manusia adalah hewan,”
+
+ia tidak sedang menetapkan hukum mengenai seluruh manusia. Ia hanya menyatakan bahwa sebagian manusia termasuk hewan.
+
+Begitu pula apabila seseorang berkata:
+
+“Sebagian mahasiswa hadir.”
+
+Pernyataan tersebut tidak berarti bahwa mahasiswa lainnya tidak hadir. Tidak ada pernyataan mengenai mahasiswa yang lain. Mereka adalah bagian yang tidak disebutkan atau *maskūt ‘anhu*.
+
+Dosen menegaskan bahwa mahasiswa harus membiasakan diri membatasi pemahaman sesuai dengan apa yang benar-benar dikatakan dalam suatu pernyataan. Jangan menambahkan hukum yang sebenarnya tidak pernah dinyatakan.
+
+Misalnya, ketika seseorang mengatakan:
+
+“Sebagian orang yang bersamaku adalah orang beriman.”
+
+Pernyataan tersebut tidak menunjukkan bahwa orang-orang lainnya bukan orang beriman. Bisa saja mereka juga beriman, bisa saja tidak. Proposisi tersebut tidak memberikan penjelasan mengenai mereka.
+
+Karena itu, *maskūt ‘anhu* tidak dapat diberi hukum hanya berdasarkan sesuatu yang tidak disebutkan.
+
+Dosen kemudian menghubungkan penjelasan ini dengan kaidah yang digunakan dalam pembahasan uṣūl fikih:
+
+المسكوت عنه لا حكم له.
+
+Artinya, sesuatu yang tidak dibicarakan tidak otomatis memperoleh hukum dari pernyataan yang ada.
+
+Ia juga menyebut hadis:
+
+إن الله حرم أشياء وأحل أشياء وسكت عن أشياء رحمة بكم.
+
+Artinya, Allah mengharamkan beberapa perkara, menghalalkan beberapa perkara, dan mendiamkan beberapa perkara sebagai rahmat bagi kalian.
+
+Hadis tersebut digunakan untuk menjelaskan bahwa sesuatu yang didiamkan tidak boleh langsung diberikan hukum berdasarkan dugaan yang tidak memiliki dasar.
+
+### A. Hubungannya dengan mafhūm al-mukhālafah
+
+Salah seorang mahasiswa kemudian mengajukan contoh yang berkaitan dengan *mafhūm al-mukhālafah* (مفهوم المخالفة).
+
+Ia menyebut ayat:
+
+كَلَّا إِنَّهُمْ عَنْ رَبِّهِمْ يَوْمَئِذٍ لَمَحْجُوبُونَ.
+
+Artinya, “Sekali-kali tidak! Sesungguhnya mereka pada hari itu benar-benar terhalang dari Tuhan mereka.”
+
+Ayat tersebut terdapat dalam Surah al-Muṭaffifīn ayat 15.
+
+Mahasiswa itu memberikan penjelasan bahwa ketika ayat menyebut suatu kelompok terhalang dari Tuhan mereka, dapat dipahami melalui mafhūm al-mukhālafah bahwa kelompok yang lain tidak mengalami keadaan tersebut.
+
+Dosen menjelaskan bahwa cara memahami semacam itu termasuk *mafhūm al-mukhālafah*, yaitu pemahaman terhadap makna kebalikan dari ketentuan yang dinyatakan dalam suatu redaksi.
+
+Ia menyebut bahwa para ulama menerima penggunaan bentuk penunjukan ini, dengan pengecualian tertentu dalam sebagian pembahasan mazhab Ḥanafī. Akan tetapi, hal tersebut bukan berarti setiap sesuatu yang tidak disebutkan otomatis mempunyai hukum kebalikan.
+
+Dosen membedakan antara *mafhūm al-mukhālafah* yang merupakan bentuk dalālah dan sesuatu yang benar-benar tidak dibicarakan sehingga tidak memiliki hukum yang dinyatakan dalam teks.
+
+Dengan demikian, pembicaraan mengenai bagian yang tidak disebutkan dalam proposisi tidak boleh dicampuradukkan dengan pembahasan mafhūm al-mukhālafah dalam uṣūl fikih.
+
+Dosen juga memberikan komentar kritis terhadap cara berpikir yang menurutnya tidak tepat dalam memahami bagian yang tidak disebutkan. Ia menyatakan bahwa mahasiswa harus membebaskan diri dari kebiasaan menganggap bahwa tidak disebutkannya sesuatu selalu berarti sesuatu itu dilarang atau dinafikan. Dalam komentarnya, ia mengaitkan kebiasaan berpikir tersebut dengan praktik yang ia kritik sebagai cara sebagian kelompok Wahhabi memahami masalah. Pernyataan itu merupakan komentar dosen dalam kelas, bukan pembahasan rinci tentang seluruh pendapat kelompok tersebut.
+
+Inti yang ingin ditekankan adalah bahwa kita harus membedakan antara sesuatu yang benar-benar dinyatakan dalam proposisi dan sesuatu yang tidak disebutkan sama sekali.
+
+## 6. Nilai Pembalikan sebagai Penegasan Kebenaran Proposisi
+
+Seorang mahasiswa kemudian bertanya kembali mengenai manfaat pembalikan. Jika proposisi awal sudah diketahui benar, untuk apa kita membaliknya?
+
+Dosen menjelaskan bahwa pembalikan merupakan salah satu cara untuk menegaskan atau mengukuhkan suatu hukum.
+
+Ia membandingkannya dengan bentuk penegasan dalam bahasa. Terkadang suatu pernyataan sebenarnya sudah cukup disampaikan sekali, tetapi penutur menambahkan ungkapan tertentu untuk memperkuat penegasannya.
+
+Dosen memberikan contoh ayat yang memuat ungkapan:
+
+لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ إِنْ شَاءَ اللَّهُ.
+
+Ungkapan tersebut disebut sebagai bentuk penegasan dalam penyampaian berita. Padahal, berita Allah pasti benar, tetapi bentuk bahasa yang digunakan tetap dapat mengandung penegasan.
+
+Namun, dosen membedakan dua jenis penegasan.
+
+Pertama, penegasan dalam susunan bahasa, yaitu penggunaan bentuk tertentu untuk memperkuat suatu pernyataan.
+
+Kedua, penegasan terhadap suatu hukum melalui pembalikan. Dalam jenis kedua ini, seseorang memperlihatkan bahwa proposisi bukan hanya benar dalam susunan asalnya, tetapi juga benar ketika kedua طرف-nya dipertukarkan sesuai kaidah.
+
+Contohnya:
+
+“Tidak satu pun manusia merupakan batu.”
+
+Kemudian dibalik menjadi:
+
+“Tidak satu pun batu merupakan manusia.”
+
+Kedua proposisi tersebut menegaskan ketidaksamaan antara manusia dan batu dari dua arah. Dengan demikian, pembalikan dapat menjadi sarana untuk mengukuhkan hukum yang telah ditetapkan.
+
+Mahasiswa kemudian mempertanyakan apakah contoh tersebut tidak terlalu jelas atau aksiomatis.
+
+Dosen menjawab bahwa suatu perkara bisa saja jelas bagi seseorang, tetapi tidak jelas bagi orang lain. Contoh-contoh yang digunakan dalam pembelajaran tidak harus selalu merupakan perkara yang rumit. Fungsi contoh sederhana adalah memperjelas bentuk dan kaidah yang sedang dijelaskan.
+
+Mahasiswa tidak seharusnya terlalu terpaku pada kesederhanaan contoh. Setelah memahami aturan melalui contoh sederhana, aturan tersebut harus diterapkan pada persoalan-persoalan yang lebih kompleks dan membutuhkan penalaran.
+
+### A. Contoh persoalan teoretis dalam pembahasan kosmologi
+
+Untuk memperlihatkan bahwa pembalikan mempunyai kegunaan di luar contoh yang sederhana, dosen memberikan contoh persoalan yang berkaitan dengan alam semesta dan perdebatan antara para mutakallimūn dan para filsuf.
+
+Ia menyebut pembahasan tentang *kharq wa ilti’ām* (الخرق والالتئام), yaitu terbelah atau rusaknya sesuatu dan kemudian menyatu atau pulih kembali, dalam kaitannya dengan *aflāk* (الأفلاك), yakni benda-benda atau lingkungan langit dalam istilah kosmologi yang dibicarakan dalam pelajaran tersebut.
+
+Dosen menjelaskan bahwa para mutakallimūn berpendapat bahwa terjadinya *kharq wa ilti’ām* pada alam langit adalah sesuatu yang mungkin. Sebaliknya, para filsuf menolak kemungkinan tersebut.
+
+Karena perbedaan ini, dosen menghubungkannya dengan pembahasan *mi‘rāj* Nabi. Ia menjelaskan bahwa sebagian filsuf mengingkari terjadinya mi‘rāj dalam pengertian perjalanan yang melibatkan penembusan langit dan menafsirkannya sebagai penglihatan atau pengalaman berupa visi. Alasannya, mereka menganggap bahwa terjadinya *kharq wa ilti’ām* pada alam langit tidak mungkin.
+
+Dalam pandangan yang disampaikan dosen, pihak mutakallimūn menerima kemungkinan terjadinya hal tersebut, sedangkan para filsuf menolaknya.
+
+Contoh ini digunakan untuk menunjukkan bahwa ketika seseorang berhadapan dengan persoalan teoretis dan kontroversial, pembalikan proposisi dapat membantu memperjelas hubungan antara suatu pernyataan dengan hasil pembalikannya.
+
+Dosen kembali menegaskan bahwa contoh sederhana, seperti “setiap manusia adalah hewan”, hanya berfungsi membantu mahasiswa memahami kaidah. Jangan menganggap bahwa semua penerapan al-‘aks harus berupa proposisi yang sederhana dan sudah diketahui secara langsung.
+
+Kaidah yang telah dipahami harus dapat diterapkan pada persoalan-persoalan yang lebih sulit dan membutuhkan analisis.
+
+## 7. Syarat-Syarat al-‘Aks al-Mustawī
+
+Setelah menyelesaikan pembahasan tentang pengertian al-‘aks al-mustawī, dosen beralih kepada syarat-syaratnya.
+
+Secara umum, terdapat beberapa syarat yang harus dipenuhi agar suatu pembalikan dapat disebut al-‘aks al-mustawī yang sah.
+
+Pertama, harus terjadi pertukaran kedua طرف proposisi. Artinya, harus ada proposisi asal dan proposisi hasil pembalikan yang menunjukkan pertukaran posisi antara unsur-unsurnya.
+
+Kedua, kebenaran harus tetap dipertahankan. Apabila proposisi asal benar, hasil pembalikannya juga harus benar.
+
+Ketiga, kualitas afirmasi atau negasi harus tetap dipertahankan. Proposisi afirmatif harus menghasilkan proposisi afirmatif, sedangkan proposisi negatif harus menghasilkan proposisi negatif.
+
+Adapun mempertahankan kuantitas tidak menjadi syarat. Universal dapat berubah menjadi partikular apabila aturan pembalikan mengharuskannya.
+
+Mempertahankan keadaan salah juga bukan syarat. Sebagaimana telah dijelaskan, proposisi asal yang salah dapat menghasilkan proposisi hasil pembalikan yang benar.
+
+Dosen menyimpulkan bahwa perhatian utama dalam syarat pembalikan adalah adanya pertukaran yang benar dan terjaganya kebenaran serta kualitas proposisi.
+
+## 8. Pembagian Proposisi dalam Pembahasan Hukum al-‘Aks
+
+Sebelum menjelaskan hukum pembalikan masing-masing proposisi, dosen membagi proposisi menjadi tiga jenis:
+
+1. Proposisi personal atau *qaḍiyyah syakhṣiyyah* (قضية شخصية).
+2. Proposisi tidak terkuantifikasi atau *qaḍiyyah muhmalah* (قضية مهملة).
+3. Proposisi terkuantifikasi atau *qaḍiyyah maḥṣūrah* (قضية محصورة).
+
+Dosen memulai pembahasan dari proposisi yang terkuantifikasi atau *maḥṣūrāt*, karena hukum pembalikan untuk jenis ini dapat dijelaskan melalui empat bentuk proposisi yang telah dipelajari sebelumnya.
+
+Empat bentuk tersebut adalah:
+
+- Kulliyyah mūjabah (كلية موجبة), yaitu universal afirmatif.
+- Kulliyyah sālibah (كلية سالبة), yaitu universal negatif.
+- Juz’iyyah mūjabah (جزئية موجبة), yaitu partikular afirmatif.
+- Juz’iyyah sālibah (جزئية سالبة), yaitu partikular negatif.
+
+Keempat bentuk tersebut harus dihafalkan dengan baik. Dosen mengingatkan bahwa mahasiswa tidak akan mampu mengerjakan persoalan tentang kontradiksi maupun pembalikan apabila tidak menguasai bentuk-bentuk proposisi dan kuantornya.
+
+Pembahasan hukum al-‘aks tidak hanya berlaku pada proposisi kategoris, tetapi juga pada proposisi kondisional terhubung. Adapun proposisi kondisional terpisah atau *munfaṣilah*, meskipun dapat mengalami pertukaran unsur secara bentuk, pembalikannya tidak memberikan manfaat sebagaimana yang menjadi sasaran pembahasan ini.
+
+## 9. Hukum Pembalikan pada Empat Proposisi yang Terkuantifikasi
+
+### A. Kulliyyah Mūjabah: universal afirmatif berubah menjadi partikular afirmatif
+
+Hukum pertama adalah bahwa proposisi universal afirmatif tidak dapat dibalik menjadi universal afirmatif. Ia hanya dapat dibalik menjadi partikular afirmatif.
+
+Rumusnya:
+
+Kulliyyah mūjabah → Juz’iyyah mūjabah.
+
+Contoh:
+
+“Setiap manusia adalah hewan” (كل إنسان حيوان).
+
+Hasil pembalikannya:
+
+“Sebagian hewan adalah manusia” (بعض الحيوان إنسان).
+
+Proposisi asal berbentuk universal afirmatif, sedangkan hasil pembalikannya berbentuk partikular afirmatif.
+
+Mengapa tidak boleh dibalik menjadi universal afirmatif?
+
+Jika kita membaliknya menjadi:
+
+“Setiap hewan adalah manusia” (كل حيوان إنسان),
+
+proposisi tersebut salah. Tidak semua hewan merupakan manusia.
+
+Artinya, jika kuantitas universal tetap dipertahankan, kebenaran proposisi tidak lagi terjaga.
+
+Dosen memberikan penjelasan bahwa penyebabnya adalah kemungkinan adanya cakupan maḥmūl atau unsur kedua yang lebih luas daripada mawḍū‘ atau unsur pertama.
+
+Dalam contoh tersebut, manusia termasuk dalam cakupan hewan, tetapi cakupan hewan tidak hanya meliputi manusia.
+
+Dengan demikian, hubungan keduanya tidak setara dari sisi keluasan cakupan. Hewan lebih umum daripada manusia.
+
+Jika proposisi asal dibalik menjadi universal afirmatif, kita akan memaksakan bahwa seluruh cakupan hewan harus masuk ke dalam cakupan manusia. Hal ini tidak benar.
+
+Dosen juga menjelaskan alasan yang sama dalam proposisi kondisional.
+
+Misalnya:
+
+“Setiap kali api ada, panas ada.”
+
+Dalam bahasa Arab:
+
+كلما كانت النار موجودة كانت الحرارة موجودة.
+
+Proposisi ini menyatakan bahwa keberadaan api disertai dengan keberadaan panas.
+
+Namun, jika dibalik secara universal:
+
+“Setiap kali panas ada, api ada.”
+
+Dalam bahasa Arab:
+
+كلما كانت الحرارة موجودة كانت النار موجودة.
+
+Proposisi tersebut tidak benar.
+
+Panas dapat muncul melalui sebab-sebab lain, bukan hanya api. Dosen menyebut contoh matahari, listrik, dan gesekan kedua tangan sebagai sumber panas selain api.
+
+Jadi, keberadaan api dapat mengharuskan adanya panas, tetapi keberadaan panas tidak selalu mengharuskan adanya api.
+
+Dalam hubungan ini, panas memiliki cakupan yang lebih umum, sedangkan api lebih khusus.
+
+Karena itu, pembalikan universal afirmatif menjadi universal afirmatif tidak dapat diterima. Pembalikan yang benar hanya berbentuk partikular afirmatif.
+
+Dosen menjelaskan bahwa alasan tersebut dapat dirumuskan dengan dua cara.
+
+Dalam proposisi kategoris, pembalikan menjadi universal afirmatif akan mengharuskan pemberlakuan sesuatu yang lebih khusus kepada seluruh cakupan sesuatu yang lebih umum. Hal ini tidak benar.
+
+Dalam proposisi kondisional, pembalikan universal afirmatif akan mengharuskan sesuatu yang lebih umum menjadi konsekuensi khusus dari sesuatu yang lebih umum lainnya dalam hubungan yang tidak selalu berlaku. Hal tersebut juga tidak benar.
+
+Dengan demikian, rumus yang harus diingat adalah:
+
+الكُلِّيَّةُ المُوجَبَةُ تَنْعَكِسُ جُزْئِيَّةً مُوجَبَةً.
+
+Universal afirmatif dibalik menjadi partikular afirmatif.
+
+Dosen juga mengingatkan bahwa contoh mengenai matahari dan siang dapat digunakan untuk melihat masalah ini. Proposisi:
+
+“Setiap kali matahari terbit, siang ada.”
+
+Tidak otomatis dapat dibalik menjadi:
+
+“Setiap kali siang ada, matahari terbit.”
+
+Sebab, keberadaan siang tidak selalu berarti matahari sedang terlihat atau terbit dalam keadaan yang disebutkan. Dosen kemudian menyarankan penggunaan istilah *isyraq* atau penyinaran dalam contoh tersebut agar maksudnya lebih jelas. Ia juga menyebut kemungkinan adanya gerhana atau awan yang menghalangi cahaya matahari.
+
+Pokok kaidahnya tetap sama: proposisi universal afirmatif hanya menghasilkan pembalikan partikular afirmatif.
+
+Dosen kemudian menyampaikan penjelasan yang lebih teoretis. Untuk membuktikan bahwa suatu bentuk universal tidak berlaku sebagai hasil pembalikan secara mutlak, cukup ditemukan satu materi atau contoh yang menunjukkan bahwa bentuk tersebut tidak benar.
+
+Sebaliknya, untuk membuktikan bahwa suatu proposisi selalu dapat dibalik menjadi bentuk tertentu, tidak cukup hanya menunjukkan satu contoh yang kebetulan benar. Diperlukan pembuktian yang berlaku untuk seluruh materi yang relevan.
+
+Dengan kata lain, satu contoh kegagalan sudah cukup untuk menunjukkan bahwa suatu hubungan tidak berlaku secara universal. Namun, satu contoh keberhasilan belum cukup untuk membuktikan bahwa suatu hubungan selalu berlaku.
+
+### B. Kulliyyah Sālibah: universal negatif tetap menjadi universal negatif
+
+Hukum kedua adalah bahwa proposisi universal negatif dibalik menjadi proposisi universal negatif.
+
+Rumusnya:
+
+Kulliyyah sālibah → Kulliyyah sālibah.
+
+Contoh:
+
+“Tidak satu pun manusia merupakan batu” (لا شيء من الإنسان بحجر).
+
+Hasil pembalikannya:
+
+“Tidak satu pun batu merupakan manusia” (لا شيء من الحجر بإنسان).
+
+Kedua proposisi tersebut tetap bersifat universal negatif.
+
+Dosen memberikan contoh yang berkaitan dengan proposisi kondisional. Misalnya, proposisi negatif yang menyatakan bahwa tidak pernah terjadi hubungan tertentu antara terbitnya matahari dan keberadaan malam:
+
+“Tidak pernah, apabila matahari terbit, malam berada.”
+
+Setelah dibalik, proposisinya menjadi:
+
+“Tidak pernah, apabila malam berada, matahari terbit.”
+
+Dalam bahasa Arab sebagaimana dicontohkan:
+
+ليس البتة إن كانت الشمس طالعة كان الليل موجودا.
+
+Dan pembalikannya:
+
+ليس البتة إن كان الليل موجودا كانت الشمس طالعة.
+
+Contoh tersebut diberikan untuk memperlihatkan bahwa proposisi universal negatif dalam bentuk kondisional juga dibalik dengan tetap mempertahankan sifat universal negatifnya.
+
+Dosen kemudian memberikan alasan pembuktian mengapa universal negatif harus dibalik menjadi universal negatif.
+
+Ia menyatakan bahwa apabila proposisi universal negatif tidak dibalik menjadi universal negatif, akan terjadi konsekuensi berupa *salb al-syay’ ‘an nafsih* (سلب الشيء عن نفسه), yaitu meniadakan sesuatu dari dirinya sendiri. Hal tersebut mustahil.
+
+Contoh yang digunakan adalah:
+
+“Tidak satu pun manusia merupakan batu.”
+
+Jika pembalikannya tidak menjadi:
+
+“Tidak satu pun batu merupakan manusia,”
+
+maka akan terbuka kemungkinan bahwa hasil negasinya adalah:
+
+“Sebagian batu merupakan manusia.”
+
+Dalam bahasa Arab:
+
+بعض الحجر إنسان.
+
+Apabila proposisi tersebut digabungkan dengan proposisi asal:
+
+“Tidak satu pun manusia merupakan batu,”
+
+diperoleh rangkaian:
+
+“Sebagian batu adalah manusia, dan tidak satu pun manusia merupakan batu.”
+
+Dari susunan tersebut, melalui bentuk qiyās yang digunakan dalam penjelasan dosen, akan dihasilkan kesimpulan:
+
+“Sebagian batu bukanlah batu.”
+
+Dalam bahasa Arab:
+
+بعض الحجر ليس بحجر.
+
+Kesimpulan tersebut mustahil karena sesuatu menjadi tidak sesuai dengan dirinya sendiri. Batu yang menjadi subjek dalam kesimpulan justru dinyatakan bukan batu.
+
+Kemustahilan tersebut menunjukkan bahwa asumsi berupa negasi dari pembalikan universal negatif tidak dapat diterima. Karena itu, pembalikan universal negatif harus tetap universal negatif.
+
+Dosen menyampaikan bahwa penjelasan terperinci tentang pembuktian ini akan dilanjutkan dalam pembahasan *adillah ṣiḥḥat al-‘aks* atau dalil-dalil kebenaran pembalikan pada pertemuan berikutnya. Dalam pertemuan ini mahasiswa terutama diminta memahami kaidah dasarnya.
+
+Jadi, bentuk yang harus diingat adalah:
+
+الكُلِّيَّةُ السَّالِبَةُ تَنْعَكِسُ كُلِّيَّةً سَالِبَةً.
+
+Universal negatif dibalik menjadi universal negatif.
+
+### C. Juz’iyyah Mūjabah: partikular afirmatif tetap menjadi partikular afirmatif
+
+Hukum ketiga adalah bahwa proposisi partikular afirmatif dibalik menjadi partikular afirmatif.
+
+Rumusnya:
+
+Juz’iyyah mūjabah → Juz’iyyah mūjabah.
+
+Contoh:
+
+“Sebagian tumbuhan adalah buah” (بعض النبات فاكهة).
+
+Hasil pembalikannya:
+
+“Sebagian buah adalah tumbuhan” (بعض الفاكهة نبات).
+
+Keduanya merupakan proposisi partikular afirmatif.
+
+Dosen menjelaskan bahwa bagian lain yang tidak disebutkan dalam proposisi tetap merupakan *maskūt ‘anhu*. Ketika kita mengatakan “sebagian tumbuhan adalah buah”, kita tidak sedang memberikan hukum kepada seluruh tumbuhan atau seluruh buah.
+
+Kita hanya menyatakan hubungan pada sebagian yang dimaksud. Karena itu, pembalikan dapat dilakukan dengan mempertahankan bentuk partikular afirmatif.
+
+Dosen juga memberikan contoh dalam proposisi kondisional:
+
+“Jika seseorang merupakan mahasiswa al-Azhar, maka ia merupakan seorang Syafi‘i.”
+
+Kemudian, dalam bentuk pembalikan:
+
+“Jika seseorang merupakan seorang Syafi‘i, maka ia merupakan mahasiswa al-Azhar.”
+
+Contoh tersebut disebutkan sebagai bentuk ilustrasi dalam penjelasan kelas. Dosen menyampaikan bahwa mahasiswa dapat membuat contoh lain dengan bentuk yang sejenis.
+
+Inti kaidahnya adalah bahwa partikular afirmatif dibalik menjadi partikular afirmatif.
+
+### D. Juz’iyyah Sālibah: partikular negatif tidak mempunyai pembalikan yang sah
+
+Hukum keempat adalah bahwa proposisi partikular negatif tidak mempunyai pembalikan dalam al-‘aks al-mustawī.
+
+Rumusnya:
+
+Juz’iyyah sālibah → Tidak mempunyai ‘aks mustawī.
+
+Contoh:
+
+“Sebagian hewan bukanlah manusia.”
+
+Dalam bahasa Arab:
+
+بعض الحيوان ليس بإنسان.
+
+Apabila kedua طرف ditukar, bentuk yang muncul adalah:
+
+“Sebagian manusia bukanlah hewan.”
+
+Dalam bahasa Arab:
+
+بعض الإنسان ليس بحيوان.
+
+Masalahnya, proposisi hasil pembalikan tersebut tidak benar.
+
+Dosen menjelaskan bahwa tidak ada jaminan bahwa kebenaran proposisi asal akan tetap terjaga apabila partikular negatif dibalik. Karena itu, pembalikan tersebut tidak sah.
+
+Alasan lain yang disampaikan adalah bahwa dalam beberapa materi, mawḍū‘ atau unsur pertama dalam proposisi partikular negatif dapat memiliki cakupan lebih umum daripada unsur kedua.
+
+Misalnya, hewan merupakan cakupan yang lebih umum, sedangkan manusia merupakan sesuatu yang lebih khusus di dalamnya.
+
+Ketika dinyatakan:
+
+“Sebagian hewan bukanlah manusia,”
+
+proposisi tersebut dapat benar karena memang terdapat hewan yang bukan manusia.
+
+Akan tetapi, jika dibalik menjadi:
+
+“Sebagian manusia bukanlah hewan,”
+
+hal itu mengharuskan adanya manusia yang bukan termasuk hewan. Padahal, manusia termasuk dalam cakupan hewan.
+
+Dosen mengungkapkan konsekuensi yang tidak benar tersebut sebagai *intifā’ al-‘āmm ‘an al-khāṣṣ* (انتفاء العام عن الخاص), yaitu meniadakan sesuatu yang umum dari sesuatu yang khusus, padahal yang khusus termasuk dalam cakupan yang umum.
+
+Karena itu, pembalikan partikular negatif tidak dapat diterima.
+
+Dosen kembali mengingatkan bahwa alasan paling mendasar adalah tidak terjaganya *iḍṭirād al-ṣidq* atau keberlangsungan kebenaran antara proposisi asal dan hasil pembalikan.
+
+Dengan demikian, kaidah keempat adalah:
+
+الجُزْئِيَّةُ السَّالِبَةُ لَا تَنْعَكِسُ.
+
+Partikular negatif tidak dapat dibalik dalam al-‘aks al-mustawī.
+
+## 10. Rekapitulasi Hukum Empat Proposisi Terkuantifikasi
+
+Setelah menjelaskan keempat bentuk tersebut, dosen kembali menegaskan aturan yang harus dihafalkan.
+
+Proposisi universal afirmatif dibalik menjadi partikular afirmatif.
+
+Proposisi universal negatif dibalik menjadi universal negatif.
+
+Proposisi partikular afirmatif dibalik menjadi partikular afirmatif.
+
+Proposisi partikular negatif tidak mempunyai pembalikan yang sah.
+
+Dengan demikian, apabila dilihat dari kualitasnya, proposisi afirmatif selalu menghasilkan proposisi afirmatif dalam pembalikan yang sah, sedangkan proposisi negatif tetap menghasilkan proposisi negatif apabila memang mempunyai pembalikan.
+
+Adapun dari sisi kuantitas, universal afirmatif mengalami perubahan menjadi partikular afirmatif. Universal negatif tetap universal negatif. Partikular afirmatif tetap partikular afirmatif. Partikular negatif tidak dapat dibalik.
+
+Dosen menyebutkan bahwa susunan ini harus diingat dengan baik karena mahasiswa membutuhkan penguasaan bentuk proposisi untuk mengerjakan soal kontradiksi dan pembalikan.
+
+## 11. Pembalikan Proposisi Muhmalah
+
+Setelah menjelaskan empat proposisi terkuantifikasi, dosen beralih kepada proposisi *muhmalah* (مهملة), yaitu proposisi yang tidak menyebutkan kuantor secara eksplisit.
+
+Dosen menjelaskan bahwa proposisi muhmalah berada dalam kedudukan atau kekuatan proposisi partikular.
+
+Karena itu, hukum pembalikannya mengikuti hukum proposisi partikular.
+
+Jika proposisi muhmalah bersifat afirmatif, pembalikannya adalah partikular afirmatif.
+
+Jika proposisi muhmalah bersifat negatif, ia tidak mempunyai pembalikan yang sah, sebagaimana proposisi partikular negatif.
+
+Dengan demikian:
+
+- Muhmalah afirmatif diperlakukan seperti partikular afirmatif.
+- Muhmalah negatif diperlakukan seperti partikular negatif.
+
+Dosen menegaskan kembali bahwa kaidah ini berlaku berdasarkan kekuatan kuantitas proposisi muhmalah yang diperlakukan sebagai partikular dalam pembahasan tersebut.
+
+## 12. Pembalikan Proposisi Syakhṣiyyah
+
+Setelah membahas proposisi muhmalah, dosen menjelaskan proposisi *syakhṣiyyah* (شخصية), yaitu proposisi personal yang subjeknya merupakan sesuatu yang tertentu atau teridentifikasi secara individual.
+
+Dalam pembalikan proposisi personal terdapat perincian. Hukum pembalikannya bergantung pada apakah maḥmūl atau predikatnya bersifat juz’ī atau kullī.
+
+### A. Jika maḥmūl bersifat juz’ī
+
+Apabila maḥmūl dalam proposisi personal bersifat partikular atau tertentu, proposisi tersebut dibalik dengan tetap mempertahankan bentuknya sendiri.
+
+Contohnya:
+
+“Ini adalah Zaid.”
+
+Pembalikannya:
+
+“Zaid adalah ini.”
+
+Dalam bahasa Arab sebagaimana dicontohkan:
+
+هذا زيد.
+
+زيد هذا.
+
+Keduanya hanya menunjukkan pertukaran posisi unsur-unsur yang bersifat tertentu.
+
+Contoh negatifnya:
+
+“Ini bukan Zaid.”
+
+Pembalikannya:
+
+“Zaid bukan ini.”
+
+Dalam bahasa Arab:
+
+هذا ليس بزيد.
+
+زيد ليس بهذا.
+
+Dalam keadaan ini, pembalikan dilakukan dengan mempertahankan bentuk asalnya. Tidak ada kebutuhan mengubahnya menjadi partikular atau universal karena kedua طرف yang dibicarakan sudah bersifat tertentu.
+
+Dosen menyebutkan bahwa keadaan ini merupakan gambaran yang secara bentuk dapat terjadi, walaupun penukaran unsur partikular dengan unsur partikular tidak memberikan manfaat yang besar dalam penerapan ilmiah sebagaimana pembalikan unsur-unsur universal.
+
+Ia menjelaskan bahwa yang menjadi perhatian utama dalam pembahasan proposisi personal adalah hubungan antara predikat yang bersifat universal dan predikat yang bersifat partikular.
+
+### B. Jika maḥmūl bersifat kullī
+
+Apabila maḥmūl dalam proposisi personal bersifat universal atau kullī, hukum pembalikannya mengikuti kekuatan proposisi universal.
+
+Contoh proposisi afirmatif:
+
+“Zaid adalah orang yang berdiri.”
+
+Dalam bahasa Arab:
+
+زيد قائم.
+
+Subjeknya, yaitu Zaid, merupakan individu tertentu. Akan tetapi, predikat *qā’im* atau orang yang berdiri merupakan konsep universal karena dapat berlaku bagi banyak individu.
+
+Jika dibalik, hasilnya menjadi:
+
+“Sebagian orang yang berdiri adalah Zaid.”
+
+Dalam bahasa Arab:
+
+بعض القائم زيد.
+
+Dengan demikian, proposisi personal afirmatif dengan predikat universal dibalik menjadi partikular afirmatif.
+
+Hal ini mengikuti kaidah pembalikan universal afirmatif yang menghasilkan partikular afirmatif.
+
+Contoh negatif:
+
+“Zaid bukan orang yang duduk.”
+
+Dalam bahasa Arab:
+
+زيد ليس بقاعد.
+
+Karena predikat *qā‘id* atau orang yang duduk bersifat universal, pembalikannya menjadi:
+
+“Tidak satu pun orang yang duduk adalah Zaid.”
+
+Dalam bentuk yang dijelaskan dosen, hasilnya merupakan proposisi universal negatif.
+
+Dengan demikian, proposisi personal yang mempunyai predikat universal mengikuti hukum universal dalam pembalikan.
+
+Dosen menekankan bahwa ukuran penting dalam pembahasan ini adalah sifat maḥmūl.
+
+Jika maḥmūl bersifat partikular, pembalikannya mempertahankan bentuk yang sama.
+
+Jika maḥmūl bersifat universal, pembalikannya mengikuti hukum yang sesuai dengan kualitas proposisinya: proposisi afirmatif menghasilkan partikular afirmatif, sedangkan proposisi negatif menghasilkan universal negatif.
+
+Dosen menyampaikan bahwa inilah perincian yang dianggap sebagai bentuk pembahasan yang perlu diperhatikan dalam hukum pembalikan proposisi personal.
+
+## 13. Kesimpulan Seluruh Hukum Pembalikan Berdasarkan Jenis Proposisi
+
+Setelah menjelaskan proposisi terkuantifikasi, muhmalah, dan syakhṣiyyah, dosen menyusun kembali keseluruhan hukum al-‘aks al-mustawī.
+
+Pertama, proposisi yang terkuantifikasi mempunyai empat bentuk.
+
+Kulliyyah mūjabah dibalik menjadi juz’iyyah mūjabah.
+
+Kulliyyah sālibah dibalik menjadi kulliyyah sālibah.
+
+Juz’iyyah mūjabah dibalik menjadi juz’iyyah mūjabah.
+
+Juz’iyyah sālibah tidak mempunyai pembalikan yang sah.
+
+Kedua, proposisi muhmalah mengikuti hukum partikular. Muhmalah afirmatif dibalik menjadi partikular afirmatif, sedangkan muhmalah negatif tidak dapat dibalik.
+
+Ketiga, proposisi syakhṣiyyah mempunyai perincian berdasarkan sifat maḥmūl. Jika maḥmūl bersifat partikular, pembalikan dilakukan dengan mempertahankan bentuknya. Jika maḥmūl bersifat universal, pembalikannya mengikuti hukum yang sesuai dengan kualitas proposisi universal.
+
+Dosen juga menegaskan bahwa bentuk-bentuk yang dibahas berlaku dalam proposisi kategoris dan proposisi kondisional terhubung. Adapun proposisi kondisional terpisah tidak menjadi sasaran utama karena pertukaran kedua unsurnya tidak menghasilkan manfaat istidlal sebagaimana pembalikan yang sedang dibahas.
+
+## 14. Kelanjutan Pembahasan: Pembuktian Kebenaran al-‘Aks
+
+Pada akhir pembahasan hukum-hukum proposisi, dosen menyampaikan bahwa masih ada dua bagian yang akan diteruskan pada pertemuan berikutnya.
+
+Pertama, mengulang kembali hukum-hukum al-‘aks al-mustawī dengan contoh dan latihan.
+
+Kedua, membahas cara membuktikan kebenaran pembalikan, yaitu *adillah ṣiḥḥat al-‘aks* (أدلة صحة العكس).
+
+Dosen belum menyelesaikan seluruh pembuktian dalam pertemuan ini. Ia sudah memberikan gambaran argumentasi untuk beberapa hukum, tetapi penjelasan lebih lanjut mengenai pembuktian tersebut akan disampaikan dalam pertemuan berikutnya.
+
+Ia juga berencana meminta beberapa mahasiswa maju ke papan tulis untuk mengerjakan sendiri contoh-contoh pembalikan. Mahasiswa harus mampu menuliskan proposisi asal, mengenali bentuknya, lalu menentukan hasil pembalikannya sesuai kaidah.
+
+Hal ini dianggap penting karena ujian akan memuat soal penerapan atau soal praktis. Karena itu, mahasiswa tidak cukup hanya memahami penjelasan secara umum, tetapi juga harus mampu menerapkan aturan secara langsung.
+
+Dosen meminta mahasiswa menghafalkan *aswār* atau kuantor proposisi, karena tanpa menguasai kuantor, mahasiswa akan kesulitan menentukan bentuk proposisi dan melakukan pembalikan maupun kontradiksi.
+
+Ia juga menyampaikan bahwa pada pertemuan berikutnya pembahasan al-‘aks akan diselesaikan terlebih dahulu. Setelah itu, dosen akan mengulang materi al-‘aks dan al-tanāquḍ dengan berbagai contoh dan latihan.
+
+## 15. Manfaat Ilmu Manṭiq bagi Mahasiswa
+
+Di bagian akhir, seorang mahasiswa bertanya tentang manfaat ilmu manṭiq secara umum. Ia mempertanyakan bagaimana seseorang dapat memanfaatkan ilmu manṭiq setelah mempelajarinya.
+
+Dosen menjawab bahwa seorang mahasiswa yang masih berada pada tahap awal biasanya belum langsung merasakan manfaat ilmu manṭiq. Manfaatnya lebih terasa bagi orang yang telah mendalami ilmu tersebut atau bagi orang yang mendalami berbagai disiplin ilmu lainnya.
+
+Menurut dosen, manfaat ilmu manṭiq tidak hanya terletak pada kemampuan menghafal definisi, pembagian, atau rumus-rumus. Manfaatnya adalah membentuk cara berpikir yang lebih teratur sehingga seseorang dapat menjaga perkataannya dari kesalahan.
+
+Dosen menjelaskan bahwa setelah mempelajari manṭiq, seseorang diharapkan mampu mengontrol setiap kata yang digunakan ketika berbicara atau menulis.
+
+Seseorang akan lebih berhati-hati dalam menyampaikan pernyataan. Setiap kata harus diperhitungkan karena setiap kata memiliki makna dan konsekuensi tertentu.
+
+Ia memberikan contoh ketika sedang menjelaskan suatu definisi. Terkadang ia terlebih dahulu menggunakan suatu kata, kemudian memutuskan untuk menghapusnya karena menyadari bahwa kata tersebut tidak sesuai dengan aturan definisi.
+
+Salah satu kaidah yang disebutkan adalah bahwa dalam definisi tidak boleh digunakan lafaz yang merupakan turunan dari sesuatu yang sedang didefinisikan.
+
+Dalam bahasa Arab, dosen menyampaikan kaidah:
+
+ألا يستعمل لفظ مشتق من المعرف.
+
+Maksudnya, lafaz yang merupakan turunan dari *mu‘arraf* tidak digunakan untuk mendefinisikan *mu‘arraf* itu sendiri.
+
+Dosen menjelaskan bahwa keputusan untuk menghapus kata tersebut bukan dilakukan tanpa alasan. Ada kaidah ilmiah yang menjadi dasar. Orang yang tidak mempelajari manṭiq mungkin tidak menyadari kesalahan semacam itu, sedangkan orang yang telah mempelajarinya akan lebih mampu mengenali dan memperbaikinya.
+
+Inilah salah satu manfaat ilmu manṭiq: membiasakan seseorang berbicara dengan perhitungan, menggunakan istilah secara tepat, dan memberikan batasan yang diperlukan dalam setiap pernyataan.
+
+Dosen menyebut kemampuan tersebut sebagai *‘iṣmah al-dhihn ‘an al-khaṭa’* (عصمة الذهن عن الخطأ), yaitu penjagaan pikiran dari kesalahan.
+
+Ilmu manṭiq membantu seseorang menghindari kesalahan dalam berpikir, menyusun definisi, mengemukakan argumentasi, serta menyampaikan pernyataan.
+
+Dosen juga menyebut bahwa para ulama dalam berbagai bidang, seperti hadis dan tafsir, merupakan orang-orang yang menguasai manṭiq.
+
+Ia menyampaikan ungkapan:
+
+من لا علم له بالمنطق فلا ثقة بعلومه.
+
+Artinya, orang yang tidak mempunyai pengetahuan tentang manṭiq tidak dapat dipercaya sepenuhnya dalam ilmunya.
+
+Ia juga menyampaikan ungkapan:
+
+من تمنطق فقد تحقق.
+
+Ungkapan tersebut disebutkan dalam konteks penekanan terhadap pentingnya latihan dan pengalaman dalam mempelajari manṭiq. Dosen menegaskan bahwa manfaat manṭiq bukan sekadar klaim atau slogan. Manfaatnya harus dibuktikan melalui praktik dan pengalaman seseorang ketika berpikir, berbicara, dan menyusun argumentasi.
+
+## 16. Al-‘Aks sebagai Istidlal Mubāsyir dan Perbedaannya dengan Qiyās
+
+Dosen kemudian mengajak mahasiswa mengingat kembali bahwa al-‘aks al-mustawī termasuk bentuk istidlal langsung atau *istidlāl mubāsyir* (استدلال مباشر).
+
+Mengapa disebut langsung?
+
+Karena seseorang dapat melakukan pembalikan terhadap suatu proposisi secara langsung tanpa harus terlebih dahulu menyusun beberapa premis untuk menghasilkan kesimpulan.
+
+Misalnya, ketika seseorang memiliki proposisi:
+
+“Tidak satu pun manusia merupakan batu,”
+
+ia dapat langsung melakukan pembalikan sesuai kaidah:
+
+“Tidak satu pun batu merupakan manusia.”
+
+Tidak diperlukan susunan premis tambahan sebagaimana dalam qiyās.
+
+Dosen kemudian membandingkannya dengan istidlal tidak langsung atau *istidlāl ghayr mubāsyir* (استدلال غير مباشر). Dalam pembahasan yang sedang dilakukan, bentuk istidlal tidak langsung yang disebutkan adalah qiyās (القياس).
+
+Dalam qiyās terdapat premis-premis yang disusun untuk menghasilkan kesimpulan. Artinya, seseorang tidak langsung berpindah dari proposisi asal kepada kesimpulan sebagaimana dalam al-‘aks.
+
+Dengan demikian, al-‘aks al-mustawī merupakan istidlal langsung, sedangkan qiyās merupakan bentuk istidlal tidak langsung yang menggunakan susunan premis dan kesimpulan.
+
+## 17. Penegasan Kembali tentang Beberapa Pertanyaan Mahasiswa
+
+Pada sesi tanya jawab, beberapa mahasiswa meminta penegasan mengenai hukum proposisi tertentu.
+
+Dosen kembali menjelaskan bahwa universal afirmatif dibalik menjadi partikular afirmatif. Universal negatif dibalik menjadi universal negatif. Partikular afirmatif dibalik menjadi partikular afirmatif. Partikular negatif tidak dapat dibalik.
+
+Ketika ditanya tentang proposisi personal, dosen menegaskan kembali bahwa hal yang harus diperhatikan adalah apakah maḥmūl-nya bersifat kullī atau juz’ī.
+
+Jika maḥmūl bersifat partikular, kedua طرف langsung ditukar. Jika maḥmūl bersifat universal, hukum pembalikannya mengikuti kaidah universal yang sesuai dengan kualitas proposisinya.
+
+Ketika ditanyakan mengenai proposisi muhmalah, dosen menjelaskan bahwa proposisi muhmalah mengikuti kekuatan partikular. Karena itu, proposisi muhmalah afirmatif dapat dibalik menjadi partikular afirmatif, sedangkan proposisi muhmalah negatif tidak dapat dibalik.
+
+Dosen juga kembali menegaskan bahwa proposisi partikular negatif tidak mempunyai pembalikan yang sah. Hal tersebut tidak berubah sekalipun mahasiswa mencoba mempertukarkan kedua طرف-nya.
+
+Adapun proposisi munfaṣilah, dosen kembali menegaskan bahwa pembahasan pembalikannya tidak menjadi bagian utama dari materi. Pertukaran unsur-unsurnya tidak memberikan manfaat sebagaimana pembalikan dalam proposisi yang memiliki susunan alami.
+
+Mengenai ‘aks al-naqīḍ al-muwāfiq dan al-mukhālif, dosen menyatakan bahwa keduanya bukan materi wajib ujian. Ia hanya akan menjelaskannya untuk menambah pengetahuan mahasiswa.
+
+## 18. Penutup Pertemuan
+
+Di akhir pertemuan, dosen kembali mengingatkan mahasiswa agar tidak hanya menghafalkan bentuk-bentuk pembalikan, tetapi juga memahami alasan di balik masing-masing hukum.
+
+Mahasiswa harus mampu mengetahui mengapa universal afirmatif berubah menjadi partikular afirmatif, mengapa universal negatif tetap universal negatif, mengapa partikular afirmatif tetap partikular afirmatif, dan mengapa partikular negatif tidak mempunyai pembalikan yang sah.
+
+Selain itu, mahasiswa harus memahami hubungan antara pembalikan dan kebenaran proposisi, serta alasan mengapa kualitas proposisi harus tetap dipertahankan sedangkan kuantitasnya tidak selalu demikian.
+
+Dosen menyampaikan rencana untuk mengulang pembahasan al-‘aks dan al-tanāquḍ melalui latihan langsung pada pertemuan berikutnya. Beberapa mahasiswa kemungkinan akan diminta maju ke papan tulis untuk menuliskan dan mengerjakan contoh-contoh pembalikan.
+
+Mahasiswa juga diminta menghafalkan kuantor-kuantor proposisi karena penguasaan terhadapnya merupakan syarat penting untuk menyelesaikan soal aplikasi dalam ujian.
+
+Setelah pembahasan tersebut selesai, dosen akan mempertimbangkan materi berikutnya dan melihat bagian mana yang perlu dipelajari atau diulang kembali.
+
+Pertemuan kemudian ditutup dengan selawat kepada Nabi Muhammad ﷺ, keluarga, dan para sahabat beliau. Setelah itu, dosen mengingatkan mengenai beberapa pena yang bukan milik kelas agar dikembalikan ke kantor apabila ada yang menanyakannya.
+
+---
+
+# RANGKAIAN INTI MATERI YANG HARUS DIPAHAMI
+
+Al-‘aks al-mustawī adalah salah satu bentuk istidlal langsung yang dilakukan dengan menukar kedua طرف suatu proposisi. Dalam proposisi kategoris, yang ditukar adalah mawḍū‘ dan maḥmūl, sedangkan dalam proposisi kondisional terhubung yang ditukar adalah muqaddam dan tālī.
+
+Pembalikan harus mempertahankan kebenaran dan kualitas proposisi. Artinya, jika proposisi asal benar, hasil pembalikannya juga harus benar. Jika proposisi asal afirmatif, hasil pembalikannya juga afirmatif. Jika proposisi asal negatif, hasil pembalikannya juga negatif. Akan tetapi, kuantitas tidak harus dipertahankan. Proposisi universal dapat berubah menjadi partikular jika perubahan itu diperlukan agar kebenaran tetap terjaga.
+
+Al-‘aks disebut mustawī karena kedua طرف ditukar secara langsung, tanpa terlebih dahulu melakukan pengambilan naqiḍ sebagaimana dalam ‘aks al-naqīḍ al-muwāfiq dan al-mukhālif.
+
+Hukum pembalikan untuk empat proposisi terkuantifikasi adalah sebagai berikut:
+
+1. Kulliyyah mūjabah (كلية موجبة) dibalik menjadi juz’iyyah mūjabah (جزئية موجبة).
+2. Kulliyyah sālibah (كلية سالبة) dibalik menjadi kulliyyah sālibah (كلية سالبة).
+3. Juz’iyyah mūjabah (جزئية موجبة) dibalik menjadi juz’iyyah mūjabah (جزئية موجبة).
+4. Juz’iyyah sālibah (جزئية سالبة) tidak mempunyai pembalikan yang sah.
+
+Proposisi muhmalah mengikuti kekuatan partikular. Karena itu, muhmalah afirmatif dibalik menjadi partikular afirmatif, sedangkan muhmalah negatif tidak dapat dibalik.
+
+Proposisi syakhṣiyyah memiliki perincian berdasarkan sifat maḥmūl. Jika maḥmūl bersifat juz’ī, kedua طرف ditukar dengan tetap mempertahankan bentuknya. Jika maḥmūl bersifat kullī, pembalikannya mengikuti hukum universal yang sesuai dengan kualitas proposisi tersebut.
+
+Nilai pembalikan dalam istidlal adalah menegaskan atau memastikan kebenaran proposisi melalui hasil pembalikannya. Pembalikan termasuk istidlal mubāsyir karena tidak memerlukan susunan beberapa premis untuk menghasilkan kesimpulan, berbeda dengan qiyās yang merupakan istidlal ghayr mubāsyir.
+
+Pada akhirnya, tujuan mempelajari al-‘aks bukan sekadar menghafalkan rumus pembalikan, tetapi membiasakan pikiran untuk memperhatikan susunan proposisi, kualitas, kuantitas, serta hubungan antara subjek dan predikat. Inilah bagian dari fungsi ilmu manṭiq sebagai penjaga pikiran dari kesalahan (عصمة الذهن عن الخطأ), sekaligus sarana agar seseorang dapat berbicara, menulis, mendefinisikan, dan menyusun argumentasi dengan lebih teliti.

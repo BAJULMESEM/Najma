@@ -1,0 +1,2890 @@
+REKONSTRUKSI LENGKAP MATERI KULIAH MANṬIQ
+Pembahasan Qadhiyyah Syarthiyyah, Tarkīb al-Qaḍiyyah, al-Tanāquḍ, al-‘Aks al-Mustawī, al-Ashkāl al-Manṭiqiyyah, dan al-Ḍurūb
+
+============================================================
+BAGIAN I
+PEMBAGIAN QADHIYYAH SYARṬIYYAH BERDASARKAN KEADAAN MUQADDAM
+============================================================
+
+1. Dasar Pembagian dan Wajah Pembatasan (Wajh al-Ḥaṣr)
+
+Dosen memulai pembahasan dengan menjelaskan alasan mengapa qadhiyyah syarṭiyyah, jika dilihat berdasarkan keadaan atau kondisi muqaddam-nya, terbagi menjadi empat macam. Pertanyaan mengenai alasan terbentuknya suatu pembagian disebut wajh al-ḥaṣr (وجه الحصر), yaitu dasar yang menjelaskan mengapa suatu pembagian terbatas pada jumlah tertentu.
+
+Dalam qadhiyyah syarṭiyyah, hukum yang dibicarakan adalah hukum berupa al-luzūm (اللزوم) dalam qadhiyyah muttaṣilah dan al-‘inād (العناد) dalam qadhiyyah munfaṣilah. Dengan kata lain, pembahasan ini menyangkut hubungan antara muqaddam dan tālī, baik berupa hubungan kelaziman maupun hubungan pertentangan atau pemisahan.
+
+Hukum tersebut, jika dilihat dari keadaan muqaddam, pada dasarnya dapat berlaku atas seluruh keadaan dan kemungkinan, hanya sebagian keadaan, sebagian keadaan yang ditentukan secara khusus, atau tidak disertai penjelasan mengenai cakupannya.
+
+Pertama, apabila hukum berlaku atas seluruh keadaan, waktu, dan kemungkinan yang berkaitan dengan muqaddam, disebut kulliyyah (كلية).
+
+Kedua, apabila hukum hanya berlaku atas sebagian keadaan, tetapi sebagian tersebut tidak ditentukan secara khusus, disebut juz'iyyah (جزئية).
+
+Ketiga, apabila hukum hanya berlaku atas sebagian keadaan yang telah ditentukan secara khusus, disebut syakhṣiyyah (شخصية).
+
+Keempat, apabila tidak terdapat penjelasan mengenai apakah hukum berlaku atas seluruh keadaan atau hanya sebagian keadaan, serta tidak ada penentuan khusus mengenai keadaan, waktu, atau tempat, disebut muhmalah (مهملة).
+
+Dari sinilah pembagian tersebut menjadi empat. Dosen menegaskan bahwa pembagian ini mempunyai kemiripan dengan pembagian qadhiyyah ḥamliyyah yang telah dipelajari sebelumnya, yakni menjadi kulliyyah, juz'iyyah, syakhṣiyyah, dan muhmalah. Perbedaannya terletak pada objek yang diperhatikan. Dalam qadhiyyah ḥamliyyah, perhatian diarahkan kepada individu-individu yang termasuk dalam mawḍū‘. Adapun dalam qadhiyyah syarṭiyyah, perhatian diarahkan kepada keadaan, waktu, tempat, dan kemungkinan yang berkaitan dengan muqaddam.
+
+2. Qadhiyyah Syarthiyyah Kulliyyah
+
+Qadhiyyah syarṭiyyah kulliyyah adalah qadhiyyah yang hukum berupa al-luzūm atau al-‘inād-nya berlaku atas seluruh keadaan dan kemungkinan yang berkaitan dengan muqaddam.
+
+Artinya, hukum tersebut tidak hanya berlaku pada satu waktu, satu tempat, atau satu keadaan tertentu, melainkan mencakup seluruh kemungkinan yang relevan.
+
+Contoh yang diberikan dosen adalah:
+
+كُلَّمَا كَانَ الْإِنْسَانُ حَيَوَانًا فَهُوَ حَيَوَانٌ
+
+Contoh yang lebih jelas sebagaimana disampaikan dalam kuliah adalah:
+
+كُلَّمَا كَانَ الْإِنْسَانُ إِنْسَانًا كَانَ حَيَوَانًا
+
+Setiap kali sesuatu merupakan manusia, maka ia merupakan hewan.
+
+Contoh lainnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Setiap kali matahari terbit, siang hadir.
+
+Pada contoh terakhir, hukum berupa keberadaan siang ditetapkan atas dasar keadaan matahari terbit. Hubungan tersebut dipandang berlaku pada seluruh keadaan dan kemungkinan yang dimaksud dalam qadhiyyah.
+
+Dosen juga memberikan contoh:
+
+كُلَّمَا ذَاكَرْتَ نَجَحْتَ
+
+Setiap kali kamu belajar, kamu berhasil.
+
+Dalam qadhiyyah munfaṣilah, dosen memberikan contoh mengenai bilangan:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Bilangan selalu berupa genap atau ganjil.
+
+Dengan demikian, hukum dalam qadhiyyah kulliyyah mencakup seluruh keadaan yang berkaitan dengan muqaddam.
+
+3. Qadhiyyah Syarthiyyah Juz'iyyah
+
+Qadhiyyah syarṭiyyah juz'iyyah adalah qadhiyyah yang hukum berupa al-luzūm atau al-‘inād hanya berlaku pada sebagian keadaan dan kemungkinan muqaddam, tetapi sebagian tersebut tidak ditentukan secara khusus.
+
+Dosen menekankan bahwa unsur penting dalam pengertian juz'iyyah adalah adanya pembatasan pada sebagian keadaan tanpa penentuan keadaan tertentu.
+
+Dengan demikian, juz'iyyah berbeda dari syakhṣiyyah. Keduanya sama-sama berkaitan dengan sebagian keadaan, tetapi juz'iyyah tidak menentukan keadaan tersebut secara khusus, sementara syakhṣiyyah menentukan secara jelas keadaan yang dimaksud.
+
+Contohnya:
+
+قَدْ يَكُونُ إِنْ كَانَ الطَّالِبُ أَزْهَرِيًّا كَانَ شَافِعِيًّا
+
+Bisa jadi, apabila seorang mahasiswa merupakan mahasiswa Al-Azhar, ia berm mazhab Syafi'i.
+
+Contoh lain:
+
+قَدْ يَكُونُ إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Bisa jadi seorang mahasiswa bermazhab Syafi'i atau Hanafi.
+
+Kata قد يكون menunjukkan bahwa hukum tersebut hanya berlaku pada sebagian kemungkinan, bukan seluruhnya. Akan tetapi, sebagian yang dimaksud tidak ditentukan secara spesifik.
+
+Dosen membandingkannya dengan qadhiyyah ḥamliyyah:
+
+بَعْضُ الطُّلَّابِ يَفْهَمُونَ
+
+Sebagian mahasiswa memahami.
+
+Dalam contoh tersebut, pembicara menyatakan bahwa sebagian mahasiswa memahami, tetapi tidak menentukan siapa mahasiswa yang dimaksud. Tidak disebutkan nama atau identitas individu tertentu.
+
+Jadi, ciri juz'iyyah adalah hukum berlaku pada sebagian keadaan secara mutlak, tanpa penentuan khusus.
+
+4. Qadhiyyah Syarthiyyah Syakhṣiyyah
+
+Qadhiyyah syarṭiyyah syakhṣiyyah adalah qadhiyyah yang hukum berupa al-luzūm atau al-‘inād ditetapkan pada sebagian keadaan muqaddam yang ditentukan secara khusus.
+
+Penentuan tersebut bisa berupa keadaan, waktu, maupun tempat.
+
+Dosen memberikan tiga contoh untuk menjelaskan bentuk penentuan tersebut.
+
+Pertama, penentuan berdasarkan keadaan:
+
+إِنْ جِئْتَنِي رَاكِبًا أُكْرِمْكَ
+
+Apabila kamu datang kepadaku dengan berkendara, aku akan memuliakanmu.
+
+Kata راكبًا menunjukkan keadaan tertentu, yaitu datang dengan berkendara.
+
+Kedua, penentuan berdasarkan waktu:
+
+إِنْ جِئْتَنِي الْيَوْمَ أُكْرِمْكَ
+
+Apabila kamu datang kepadaku hari ini, aku akan memuliakanmu.
+
+Kata اليوم menunjukkan waktu yang telah ditentukan.
+
+Ketiga, penentuan berdasarkan tempat:
+
+إِنْ جِئْتَنِي فِي الْبَيْتِ أُكْرِمْكَ
+
+Apabila kamu datang kepadaku di rumah, aku akan memuliakanmu.
+
+Frasa في البيت menunjukkan tempat tertentu.
+
+Ketiga contoh tersebut merupakan qadhiyyah syakhṣiyyah karena muqaddam-nya telah dibatasi oleh keterangan yang menentukan keadaan, waktu, atau tempat.
+
+Dalam qadhiyyah munfaṣilah, contohnya dapat berupa:
+
+إِمَّا أَنْ يَأْتِيَنِي زَيْدٌ رَاكِبًا أَوْ مَاشِيًا
+
+Zayd datang kepadaku dengan berkendara atau berjalan kaki.
+
+Atau:
+
+إِمَّا أَنْ يَأْتِيَنِي الْيَوْمَ أَوْ غَدًا
+
+Ia datang hari ini atau besok.
+
+Atau:
+
+إِمَّا أَنْ يَأْتِيَنِي فِي الْبَيْتِ أَوْ فِي الْمَسْجِدِ
+
+Ia datang ke rumah atau ke masjid.
+
+Semua itu merupakan contoh penentuan khusus atas keadaan yang berkaitan dengan muqaddam.
+
+5. Qadhiyyah Syarthiyyah Muhmalah
+
+Qadhiyyah syarṭiyyah muhmalah adalah qadhiyyah yang tidak memberikan penjelasan mengenai cakupan hukum, baik apakah berlaku atas seluruh keadaan maupun hanya sebagian keadaan. Tidak ada pula penentuan khusus mengenai waktu, tempat, atau keadaan.
+
+Contohnya:
+
+إِنْ جِئْتَنِي أُكْرِمْكَ
+
+Apabila kamu datang kepadaku, aku akan memuliakanmu.
+
+Dalam contoh tersebut tidak disebutkan bahwa kedatangan harus terjadi hari ini, besok, di rumah, di masjid, dengan berkendara, atau dalam keadaan tertentu.
+
+Tidak terdapat pula kata yang menunjukkan bahwa hukum berlaku atas seluruh keadaan atau hanya sebagian keadaan secara tidak tertentu.
+
+Karena tidak ada penjelasan mengenai cakupannya, qadhiyyah tersebut disebut muhmalah.
+
+Dosen juga memberikan contoh ungkapan:
+
+لَوْ ذَاكَرْتَ نَجَحْتَ
+
+Seandainya kamu belajar, kamu akan berhasil.
+
+Ungkapan seperti ini disebut sebagai bentuk yang menunjukkan pengabaian penentuan cakupan dalam konteks pembahasan tersebut.
+
+Begitu pula contoh:
+
+إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Bilangan itu genap atau ganjil.
+
+Apabila tidak terdapat keterangan yang menunjukkan cakupan atau keadaan tertentu, qadhiyyah tersebut diperlakukan sebagai muhmalah berdasarkan penjelasan dosen.
+
+Dengan demikian, empat pembagian qadhiyyah syarṭiyyah berdasarkan keadaan muqaddam adalah kulliyyah, juz'iyyah, syakhṣiyyah, dan muhmalah.
+
+============================================================
+BAGIAN II
+AL-ṢUWAR ATAU KATA-KATA PENUNJUK KUANTITAS QADHIYYAH
+============================================================
+
+6. Pengertian Ṣūrah dan Pentingnya Menghafal Al-Suwar
+
+Setelah menjelaskan empat pembagian tersebut, dosen beralih kepada istilah al-ṣūrah (الصورة), yaitu lafaz atau bentuk yang menunjukkan kuantitas suatu qadhiyyah.
+
+Pembahasan ini telah diperkenalkan sebelumnya dalam qadhiyyah ḥamliyyah. Dalam qadhiyyah ḥamliyyah terdapat kata-kata tertentu yang menunjukkan kuantitas individu yang dibicarakan. Kata-kata tersebut disebut juga sebagai kata kunci atau penanda kuantitas.
+
+Hal yang sama terdapat dalam qadhiyyah syarṭiyyah. Di dalamnya terdapat bentuk-bentuk lafaz tertentu yang menunjukkan apakah suatu qadhiyyah bersifat kulliyyah, juz'iyyah, atau bentuk lainnya.
+
+Dosen menegaskan pentingnya menghafal ṣuwar atau bentuk-bentuk tersebut karena penerapan hukum qadhiyyah, terutama al-tanāquḍ dan al-‘aks al-mustawī, sangat bergantung pada kemampuan mengenali jenis qadhiyyah.
+
+Seseorang harus terlebih dahulu mengenali bentuk suatu qadhiyyah sebelum dapat menentukan bagaimana cara melakukan kontradiksi atau pembalikan terhadapnya.
+
+Oleh karena itu, menghafal ṣuwar bukan sekadar pekerjaan menghafal istilah, tetapi merupakan persiapan untuk melakukan penerapan kaidah dalam pembahasan berikutnya.
+
+7. Pembagian Qadhiyyah Syarthiyyah dan Ṣuwar Masing-Masing
+
+Qadhiyyah syarṭiyyah terbagi menjadi dua jenis besar, yaitu:
+
+Pertama, qadhiyyah muttaṣilah (متصلة).
+
+Kedua, qadhiyyah munfaṣilah (منفصلة).
+
+Masing-masing mempunyai empat bagian berdasarkan kombinasi kuantitas dan kualitas, yaitu kulliyyah mūjabah, kulliyyah sālibah, juz'iyyah mūjabah, dan juz'iyyah sālibah.
+
+Jadi, baik muttaṣilah maupun munfaṣilah mempunyai empat bentuk tersebut.
+
+A. Ṣūrah al-Kulliyyah al-Mūjabah dalam Muttaṣilah
+
+Bentuk yang menunjukkan kulliyyah mūjabah dalam qadhiyyah muttaṣilah adalah:
+
+كُلَّمَا
+مَتَى
+مَهْمَا
+
+Ketiga lafaz tersebut menunjukkan cakupan umum.
+
+Contohnya:
+
+كُلَّمَا كَانَ الْإِنْسَانُ كَانَ حَيَوَانًا
+
+Contoh lainnya:
+
+مَتَى مَا كُنْتَ مُؤَدَّبًا كُنْتَ مَحْبُوبًا
+
+Kapan pun kamu bersikap sopan, kamu akan dicintai.
+
+Contoh berikutnya:
+
+مَهْمَا تَكُنْ مُجْتَهِدًا تَكُنْ مُتَفَوِّقًا
+
+Bagaimanapun kamu bersungguh-sungguh, kamu akan unggul.
+
+Menurut penjelasan dosen, kata كلما, متى, dan مهما menunjukkan makna keseluruhan, sehingga termasuk ṣūrah kulliyyah mūjabah dalam qadhiyyah muttaṣilah.
+
+B. Ṣūrah al-Kulliyyah al-Mūjabah dalam Munfaṣilah
+
+Adapun bentuk yang menunjukkan kulliyyah mūjabah dalam qadhiyyah munfaṣilah adalah:
+
+دَائِمًا
+
+Contohnya:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Bilangan selalu berupa genap atau ganjil.
+
+Dosen mengingatkan bahwa apabila menemukan kata دائمًا dalam qadhiyyah munfaṣilah, kata tersebut menunjukkan kulliyyah mūjabah.
+
+Dengan demikian, terdapat perbedaan penanda antara kedua jenis qadhiyyah tersebut. Dalam muttaṣilah digunakan كلما, متى, dan مهما, sedangkan dalam munfaṣilah digunakan دائمًا.
+
+C. Ṣūrah al-Kulliyyah al-Sālibah dalam Muttaṣilah dan Munfaṣilah
+
+Bentuk yang menunjukkan kulliyyah sālibah pada kedua jenis qadhiyyah syarṭiyyah adalah:
+
+لَيْسَ الْبَتَّةَ
+
+Maknanya adalah penafian secara menyeluruh, yaitu tidak pernah atau sama sekali tidak demikian.
+
+Contoh dalam qadhiyyah munfaṣilah:
+
+لَيْسَ الْبَتَّةَ إِمَّا أَنْ يَكُونَ اللَّوْنُ أَبْيَضَ أَوْ أَسْوَدَ
+
+Dosen menjelaskan contoh tersebut sebagai penafian terhadap pembatasan bahwa warna hanya putih atau hitam. Sebab, warna mungkin saja mempunyai kemungkinan lain.
+
+Contoh lainnya adalah:
+
+لَيْسَ الْبَتَّةَ إِمَّا أَنْ يَكُونَ النَّبَاتُ قَمْحًا أَوْ أَرُزًّا
+
+Pernyataan tersebut menafikan pembatasan bahwa tanaman hanya berupa gandum atau beras. Mungkin terdapat jenis tanaman lain.
+
+Dosen juga memberikan contoh bentuk muttaṣilah:
+
+لَيْسَ الْبَتَّةَ كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ اللَّيْلُ مَوْجُودًا
+
+Kata ليس البتة menjadi penanda kulliyyah sālibah dalam pembahasan ini.
+
+D. Ṣūrah al-Juz'iyyah al-Mūjabah dalam Muttaṣilah dan Munfaṣilah
+
+Bentuk yang menunjukkan juz'iyyah mūjabah pada kedua jenis qadhiyyah adalah:
+
+قَدْ يَكُونُ
+
+Kata ini menunjukkan kemungkinan atau berlakunya hukum pada sebagian keadaan.
+
+Contohnya dalam qadhiyyah munfaṣilah:
+
+قَدْ يَكُونُ إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Bisa jadi seorang mahasiswa bermazhab Syafi'i atau Hanafi.
+
+Contoh dalam muttaṣilah:
+
+قَدْ يَكُونُ إِنْ ذَاكَرْتَ نَجَحْتَ
+
+Bisa jadi, jika kamu belajar, kamu berhasil.
+
+Jadi, apabila ditemukan lafaz قد يكون, dosen meminta mahasiswa untuk langsung mengenalinya sebagai penanda juz'iyyah mūjabah, baik dalam muttaṣilah maupun munfaṣilah.
+
+E. Ṣūrah al-Juz'iyyah al-Sālibah dalam Muttaṣilah dan Munfaṣilah
+
+Bentuk yang digunakan dalam buku yang menjadi pegangan dosen adalah:
+
+قَدْ لَا يَكُونُ
+
+Bentuk tersebut menunjukkan juz'iyyah sālibah.
+
+Untuk qadhiyyah munfaṣilah, sebagian kitab lain juga menggunakan ungkapan:
+
+لَيْسَ دَائِمًا
+
+Dosen menjelaskan bahwa terdapat perbedaan penggunaan bentuk dalam sebagian kitab. Akan tetapi, untuk mengikuti buku yang sedang dipelajari, beliau memilih menggunakan قد لا يكون pada kedua jenis qadhiyyah, baik muttaṣilah maupun munfaṣilah.
+
+Dengan demikian, bentuk-bentuk tersebut harus dihafalkan sesuai dengan pegangan kitab.
+
+8. Rangkuman Ṣuwar Qadhiyyah Syarṭiyyah
+
+Dosen kemudian merangkum bentuk-bentuk tersebut.
+
+Dalam qadhiyyah muttaṣilah, kulliyyah mūjabah ditandai dengan كلما, متى, dan مهما. Dalam qadhiyyah munfaṣilah, kulliyyah mūjabah ditandai dengan دائمًا.
+
+Kulliyyah sālibah dalam kedua jenis qadhiyyah ditandai dengan ليس البتة.
+
+Juz'iyyah mūjabah dalam kedua jenis qadhiyyah ditandai dengan قد يكون.
+
+Juz'iyyah sālibah dalam kedua jenis qadhiyyah ditandai dengan قد لا يكون, meskipun sebagian kitab menggunakan ليس دائمًا untuk munfaṣilah.
+
+Adapun lafaz لو, إن, dan أما dalam konteks yang dibahas dosen dapat menunjukkan pengabaian penentuan kuantitas, sehingga qadhiyyah tersebut termasuk muhmalah.
+
+Dosen menegaskan kembali bahwa mengetahui ṣūrah sangat penting untuk melakukan al-tanāquḍ dan al-‘aks al-mustawī.
+
+9. Mengulang Ṣuwar Qadhiyyah Ḥamliyyah
+
+Sebelum melanjutkan, dosen mengingatkan kembali ṣuwar yang digunakan dalam qadhiyyah ḥamliyyah.
+
+Untuk kulliyyah mūjabah, digunakan lafaz:
+
+كُلّ
+جَمِيع
+عَامَّة
+كَافَّة
+قَاطِبَة
+
+Semua lafaz tersebut menunjukkan cakupan keseluruhan.
+
+Untuk kulliyyah sālibah, digunakan bentuk:
+
+لَا
+لَا وَاحِد
+لَا شَيْء
+لَا فَرْد
+
+Bentuk-bentuk tersebut menunjukkan penafian secara menyeluruh.
+
+Untuk juz'iyyah mūjabah, digunakan:
+
+بَعْض
+مُعْظَم
+جُزْء
+
+Adapun juz'iyyah sālibah, dosen menyebut tiga bentuk:
+
+لَيْسَ بَعْض
+لَيْسَ كُلّ
+بَعْض ... لَيْسَ
+
+Ketiga bentuk ini diperkenalkan sebagai penanda juz'iyyah sālibah.
+
+Dosen menegaskan bahwa mahasiswa harus menghafal ṣuwar qadhiyyah ḥamliyyah dan ṣuwar qadhiyyah syarṭiyyah karena keduanya akan digunakan ketika mempraktikkan kontradiksi dan pembalikan.
+
+10. Penutup Pembahasan Pembagian Qadhiyyah
+
+Dosen menjelaskan bahwa setelah pembagian qadhiyyah syarṭiyyah selesai, pembahasan berikutnya adalah aḥkām al-qaḍāyā atau hukum-hukum qadhiyyah.
+
+Hukum-hukum tersebut berhubungan dengan istidlāl atau penarikan kesimpulan.
+
+Istidlāl dibagi menjadi dua jenis, yaitu istidlāl mubāsyir dan istidlāl ghayr mubāsyir.
+
+Al-tanāquḍ dan al-‘aks al-mustawī dijelaskan sebagai bagian dari istidlāl langsung, sedangkan qiyās merupakan bentuk istidlāl tidak langsung. Dosen kembali menegaskan sifat langsung dari al-‘aks al-mustawī dalam pembahasan berikutnya.
+
+Dalam pembahasan al-tanāquḍ dan al-‘aks al-mustawī, ada tiga hal yang menjadi perhatian, yaitu definisi, syarat-syarat, dan hukum penerapannya terhadap berbagai jenis qadhiyyah.
+
+Dosen kemudian menghentikan pembahasan karena waktu perkuliahan telah habis. Beliau menyampaikan permohonan maaf karena harus menghadiri pertemuan majelis fakultas.
+
+============================================================
+BAGIAN III
+TARKĪB AL-QAḌIYYAH AL-SYARṬIYYAH
+============================================================
+
+11. Qadhiyyah Syarṭiyyah pada Asalnya Terdiri dari Dua Qadhiyyah
+
+Pada pertemuan berikutnya, dosen menjelaskan satu pembahasan tambahan mengenai tarkīb al-qaḍiyyah al-syarṭiyyah, yaitu susunan atau pembentukan qadhiyyah syarṭiyyah.
+
+Dosen menegaskan bahwa pembahasan ini bukan termasuk bagian utama yang diwajibkan dalam materi dan bukan bagian dari ujian. Pembahasan ini diberikan sebagai penyempurna materi serta sebagai bentuk memenuhi hak pengarang dan pensyarah yang mencantumkannya dalam kitab, sebagaimana terdapat pada halaman 73.
+
+Qadhiyyah syarṭiyyah terdiri atas dua bagian, yaitu muqaddam (مقدم) dan tālī (تالي).
+
+Meskipun setelah disusun keduanya menjadi satu qadhiyyah, pada asalnya muqaddam dan tālī merupakan dua qadhiyyah yang berdiri sendiri.
+
+Contohnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Setiap kali matahari terbit, siang hadir.
+
+Sebelum dimasuki alat penghubung, susunannya terdiri atas dua qadhiyyah.
+
+Pertama:
+
+الشَّمْسُ طَالِعَةٌ
+
+Matahari terbit.
+
+Kedua:
+
+النَّهَارُ مَوْجُودٌ
+
+Siang hadir.
+
+Kedua bagian tersebut pada asalnya adalah qadhiyyah ḥamliyyah. Masing-masing mempunyai mawḍū‘ dan maḥmūl.
+
+Ketika keduanya digabungkan dengan alat penghubung atau alat pemisah, terbentuklah satu qadhiyyah syarṭiyyah.
+
+Jadi, qadhiyyah syarṭiyyah setelah penyusunan merupakan satu qadhiyyah, tetapi pada asal pembentukannya terdiri atas dua qadhiyyah.
+
+12. Enam Bentuk Susunan Qadhiyyah Syarṭiyyah
+
+Karena qadhiyyah syarṭiyyah tersusun dari dua qadhiyyah, sedangkan jenis qadhiyyah yang dikenal dalam pembahasan ini ada tiga, yaitu ḥamliyyah, muttaṣilah, dan munfaṣilah, maka terdapat enam kemungkinan susunan.
+
+Keenamnya adalah susunan dua qadhiyyah ḥamliyyah, susunan dua qadhiyyah muttaṣilah, susunan dua qadhiyyah munfaṣilah, serta tiga susunan campuran antara jenis-jenis tersebut.
+
+A. Tersusun dari Dua Qadhiyyah Ḥamliyyah
+
+Contohnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Sebelum dimasukkan alat penghubung, terdapat dua qadhiyyah ḥamliyyah, yaitu matahari terbit dan siang hadir.
+
+Masing-masing mempunyai mawḍū‘ dan maḥmūl. Setelah dimasukkan alat penghubung, keduanya menjadi satu qadhiyyah muttaṣilah.
+
+B. Tersusun dari Dua Qadhiyyah Muttaṣilah
+
+Dosen memberikan contoh:
+
+كُلَّمَا كَانَ الشَّيْءُ إِنْسَانًا كَانَ حَيَوَانًا
+
+وَكُلَّمَا لَمْ يَكُنْ حَيَوَانًا لَمْ يَكُنْ إِنْسَانًا
+
+Setiap kali sesuatu merupakan manusia, ia merupakan hewan.
+
+Dan setiap kali sesuatu bukan hewan, ia bukan manusia.
+
+Dosen menjelaskan bahwa susunan kedua tersebut merupakan penguatan terhadap makna susunan pertama.
+
+Hubungan manusia dan hewan dijelaskan melalui konsep bahwa kemanusiaan merupakan bagian dari cakupan kehewanan. Dalam penjelasan dosen, pernyataan bahwa sesuatu yang merupakan manusia juga merupakan hewan dapat ditegaskan kembali melalui pernyataan bahwa sesuatu yang bukan hewan bukanlah manusia.
+
+Dengan demikian, dua qadhiyyah muttaṣilah tersebut pada dasarnya menguatkan satu makna dengan menggabungkan bentuk afirmasi dan negasi.
+
+Dosen juga menghubungkan penjelasan ini dengan pembahasan al-mafhūm dan al-māṣdaq yang pernah dipelajari. Semakin luas mafhūm, semakin sedikit māṣdaq, dan sebaliknya, semakin sedikit mafhūm, semakin luas māṣdaq.
+
+C. Tersusun dari Dua Qadhiyyah Munfaṣilah
+
+Contohnya:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+فَدَائِمًا إِمَّا أَنْ يَكُونَ مُنْقَسِمًا بِمُتَسَاوِيَيْنِ أَوْ غَيْرَ مُنْقَسِمٍ بِمُتَسَاوِيَيْنِ
+
+Bilangan selalu berupa genap atau ganjil.
+
+Maka bilangan selalu berupa sesuatu yang terbagi menjadi dua bagian sama besar atau tidak terbagi menjadi dua bagian sama besar.
+
+Dosen menjelaskan bahwa kalimat kedua bukan merupakan informasi yang benar-benar baru, melainkan penegasan terhadap kalimat pertama.
+
+Bilangan genap mempunyai konsep terbagi menjadi dua bagian yang sama, sedangkan bilangan ganjil mempunyai konsep tidak terbagi menjadi dua bagian yang sama.
+
+Kata فَ dalam contoh tersebut dijelaskan sebagai fa' yang menunjukkan sebab atau hubungan sebab-akibat dalam susunan penjelasan. Pernyataan kedua merupakan hasil atau konsekuensi dari apa yang telah dijelaskan pada pernyataan pertama.
+
+Dengan demikian, dua qadhiyyah munfaṣilah tersebut saling berkaitan dan qadhiyyah kedua menguatkan makna qadhiyyah pertama.
+
+D. Susunan Campuran
+
+Selain tiga bentuk sebelumnya, dua qadhiyyah yang menyusun suatu qadhiyyah syarṭiyyah dapat berasal dari jenis yang berbeda.
+
+Kemungkinannya adalah ḥamliyyah dengan muttaṣilah, ḥamliyyah dengan munfaṣilah, atau muttaṣilah dengan munfaṣilah.
+
+Contoh susunan ḥamliyyah dan munfaṣilah:
+
+مُحَمَّدٌ أَزْهَرِيٌّ فَإِمَّا أَنْ يَكُونَ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Muhammad adalah mahasiswa Al-Azhar, sehingga ia mungkin bermazhab Syafi'i atau Hanafi.
+
+Dalam contoh ini, Muhammad adalah mahasiswa Al-Azhar merupakan qadhiyyah ḥamliyyah, sedangkan pernyataan mengenai kemungkinan mazhabnya merupakan qadhiyyah munfaṣilah.
+
+Contoh susunan ḥamliyyah dan muttaṣilah:
+
+مُحَمَّدٌ أَزْهَرِيٌّ فَكُلَّمَا اجْتَهَدَ فِي دَرْسِهِ نَجَحَ فِي الِامْتِحَانِ
+
+Muhammad merupakan mahasiswa Al-Azhar, dan setiap kali ia bersungguh-sungguh dalam pelajarannya, ia berhasil dalam ujian.
+
+Bagian pertama adalah qadhiyyah ḥamliyyah, sedangkan bagian kedua adalah qadhiyyah muttaṣilah.
+
+Dosen menyatakan bahwa contoh-contoh susunan campuran tidak sulit dibuat oleh orang yang memperhatikan pembahasan. Beliau tidak ingin menghabiskan terlalu banyak waktu untuk memperbanyak contoh karena tujuan bagian ini hanya memberikan gambaran tentang susunan qadhiyyah syarṭiyyah.
+
+13. Keadaan Muqaddam dan Tālī Sebelum Penggabungan
+
+Dosen kemudian membaca penjelasan kitab bahwa muqaddam dan tālī, meskipun setelah penggabungan menjadi satu qadhiyyah, pada asalnya merupakan dua qadhiyyah yang sempurna.
+
+Contohnya:
+
+الشَّمْسُ طَالِعَةٌ
+
+Pernyataan ini merupakan qadhiyyah yang sempurna dalam memberikan informasi.
+
+Namun, ketika dimasukkan alat penghubung:
+
+إِنْ كَانَتِ الشَّمْسُ طَالِعَةً
+
+Maka bagian tersebut tidak lagi berdiri sebagai qadhiyyah lengkap, karena masih menunggu bagian berikutnya.
+
+Demikian pula:
+
+الْعَدَدُ زَوْجٌ
+
+Pernyataan ini merupakan qadhiyyah lengkap. Akan tetapi, ketika dimasukkan alat pemisah dan disusun menjadi:
+
+إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Kedua bagian tersebut menjadi unsur pembentuk satu qadhiyyah munfaṣilah.
+
+Jadi, penambahan alat penghubung atau alat pemisah mengubah kedudukan dua qadhiyyah yang semula sempurna menjadi dua bagian yang membentuk satu qadhiyyah syarṭiyyah.
+
+Setelah menjelaskan bagian tambahan ini, dosen kembali kepada pembahasan utama mengenai aḥkām al-qaḍāyā.
+
+============================================================
+BAGIAN IV
+AL-TANĀQUḌ (التناقض)
+============================================================
+
+14. Mengapa Al-Tanāquḍ Didahulukan?
+
+Dosen menjelaskan bahwa qadhiyyah mempunyai beberapa hukum, di antaranya al-tanāquḍ, al-‘aks al-mustawī, ‘aks al-naqīḍ al-muwāfiq, dan ‘aks al-naqīḍ al-mukhālif.
+
+Akan tetapi, pembahasan al-tanāquḍ didahulukan karena dua alasan.
+
+Alasan pertama, al-tanāquḍ diperlukan dalam pembahasan al-‘aks al-mustawī. Ketika menjelaskan al-‘aks al-mustawī dan dalil mengenai kebenaran suatu pembalikan, dosen mengatakan bahwa al-tanāquḍ merupakan salah satu hal yang diperlukan untuk membuktikan kebenaran pembalikan tersebut.
+
+Dengan demikian, al-tanāquḍ dipelajari lebih dahulu karena akan digunakan dalam pembahasan berikutnya.
+
+Alasan kedua, al-tanāquḍ lebih umum daripada al-‘aks. Al-tanāquḍ mencakup seluruh qadhiyyah. Tidak ada qadhiyyah yang tidak mempunyai kontradiksi.
+
+Sebaliknya, tidak semua qadhiyyah dapat dibalik dengan al-‘aks al-mustawī maupun jenis ‘aks lainnya.
+
+Contohnya, juz'iyyah sālibah tidak mempunyai pembalikan dalam al-‘aks al-mustawī. Dosen juga menyebut juz'iyyah mūjabah sebagai jenis yang tidak mempunyai pembalikan dalam ‘aks al-naqīḍ al-muwāfiq.
+
+Karena itu, al-tanāquḍ lebih luas penerapannya dan layak dipelajari sebelum hukum-hukum qadhiyyah lainnya.
+
+15. Definisi Al-Tanāquḍ
+
+Dosen mendefinisikan al-tanāquḍ sebagai:
+
+اِخْتِلَافُ قَضِيَّتَيْنِ بِحَيْثُ يَلْزَمُ مِنْ صِدْقِ كُلِّ وَاحِدَةٍ كَذِبُ الْأُخْرَى وَبِالْعَكْسِ لِذَاتِهِ
+
+Al-tanāquḍ adalah perbedaan antara dua qadhiyyah yang menyebabkan kebenaran salah satunya mengharuskan kesalahan qadhiyyah lainnya, demikian pula sebaliknya, karena perbedaan itu sendiri.
+
+Definisi ini mempunyai beberapa unsur yang harus dipahami.
+
+Pertama, harus terdapat dua qadhiyyah.
+
+Kedua, kedua qadhiyyah tersebut harus berbeda.
+
+Ketiga, perbedaan tersebut harus menyebabkan salah satunya benar dan yang lainnya salah.
+
+Keempat, hubungan benar dan salah itu harus timbul karena perbedaan kedua qadhiyyah itu sendiri, bukan karena faktor eksternal.
+
+16. Makna Ikhtilāf Qadhiyyatayn
+
+Bagian pertama definisi menyebutkan:
+
+اِخْتِلَافُ قَضِيَّتَيْنِ
+
+Perbedaan dua qadhiyyah.
+
+Dosen menerangkan bahwa ketentuan ini mengeluarkan perbedaan antara dua mufrad atau dua kata tunggal.
+
+Misalnya, apabila seseorang mengatakan:
+
+زَيْدٌ وَمُحَمَّدٌ
+
+Zayd dan Muhammad.
+
+Keduanya berbeda, tetapi perbedaan tersebut tidak disebut al-tanāquḍ dalam pengertian istilah manṭiq.
+
+Begitu pula apabila dibandingkan satu mufrad dengan satu qadhiyyah, seperti:
+
+مُحَمَّدٌ وَزَيْدٌ قَائِمٌ
+
+Muhammad dan Zayd sedang berdiri.
+
+Terdapat perbedaan antara keduanya, tetapi bukan al-tanāquḍ secara istilah.
+
+Oleh karena itu, al-tanāquḍ harus terjadi antara dua qadhiyyah, bukan antara dua mufrad dan bukan pula antara satu mufrad dengan satu qadhiyyah.
+
+17. Makna Biḥaythu Yalzamu Min Ṣidqi Kulli Wāḥidah Kadhib al-Ukhrā
+
+Bagian berikutnya adalah:
+
+بِحَيْثُ يَلْزَمُ مِنْ صِدْقِ كُلِّ وَاحِدَةٍ كَذِبُ الْأُخْرَى وَبِالْعَكْسِ
+
+Maksudnya, apabila salah satu qadhiyyah benar, qadhiyyah lainnya harus salah. Sebaliknya, apabila salah satu salah, yang lainnya harus benar.
+
+Dua qadhiyyah yang saling bertentangan tidak mungkin sama-sama benar dan tidak mungkin sama-sama salah.
+
+Dosen menghubungkan prinsip ini dengan penggunaan al-tanāquḍ dalam istidlāl, khususnya dalam pembuktian yang dikenal sebagai dalīl al-khalf.
+
+Dalīl al-khalf adalah cara pembuktian yang dilakukan dengan mengandaikan bahwa suatu klaim salah, kemudian menunjukkan bahwa pengandaian tersebut menghasilkan konsekuensi yang mustahil.
+
+Dosen memberikan contoh dari pembahasan ilmu kalam.
+
+Seseorang ingin menetapkan bahwa alam adalah ḥādith, yaitu sesuatu yang baru atau mempunyai permulaan. Untuk membuktikannya, ia dapat menolak lawannya dengan menunjukkan bahwa anggapan yang berlawanan menimbulkan konsekuensi yang mustahil.
+
+Dalam pembahasan sifat Tuhan, dosen juga menjelaskan:
+
+لَوْ لَمْ يَكُنْ قَدِيمًا لَكَانَ حَادِثًا
+
+Seandainya Dia tidak bersifat qadīm, niscaya Dia bersifat ḥādith.
+
+Dosen menjelaskan bahwa ḥudūth dalam konteks tersebut mustahil karena menimbulkan persoalan seperti al-dawr atau al-tasalsul. Kaidah yang digunakan adalah:
+
+مَا أَدَّى إِلَى الْمُحَالِ فَهُوَ مُحَالٌ
+
+Sesuatu yang mengantarkan kepada kemustahilan, maka sesuatu tersebut juga mustahil.
+
+Contoh lainnya adalah pembuktian sifat qudrah. Jika Tuhan tidak mempunyai qudrah, maka Dia akan mempunyai lawan dari kemampuan. Lawan kemampuan merupakan kekurangan, sedangkan kekurangan mustahil bagi Tuhan. Oleh karena itu, anggapan bahwa Tuhan tidak mempunyai qudrah menghasilkan kemustahilan. Dengan demikian, sifat qudrah ditetapkan.
+
+Dosen menggunakan contoh-contoh tersebut untuk menunjukkan bahwa al-tanāquḍ bukan sekadar pembahasan teoretis. Ia merupakan salah satu dasar dalam pembuktian ilmiah dan argumentasi ilmu kalam.
+
+18. Makna Liżātihi
+
+Unsur berikutnya dalam definisi adalah:
+
+لِذَاتِهِ
+
+Karena perbedaan itu sendiri.
+
+Dosen menegaskan bahwa tidak semua perbedaan antara dua qadhiyyah dapat disebut tanāquḍ. Perbedaan itu harus menyebabkan pertentangan nilai benar dan salah karena struktur perbedaannya sendiri.
+
+Contoh yang disampaikan adalah:
+
+هَذَا الْجِسْمُ مُتَحَرِّكٌ
+
+Tubuh ini bergerak.
+
+Dan:
+
+هَذَا الْجِسْمُ لَيْسَ بِسَاكِنٍ
+
+Tubuh ini tidak diam.
+
+Kedua qadhiyyah tersebut berbeda dalam bentuk pernyataannya, tetapi tidak saling bertentangan secara kontradiktif. Keduanya dapat benar sekaligus.
+
+Sebab, ketika sesuatu bergerak, ia memang tidak diam. Maka, kebenaran yang satu tidak menyebabkan kebohongan yang lain.
+
+Dengan demikian, perbedaan bentuk afirmasi dan negasi saja belum cukup untuk membentuk tanāquḍ.
+
+Dosen kemudian memberikan contoh lain:
+
+مُحَمَّدٌ نَاطِقٌ
+
+Muhammad adalah nāṭiq.
+
+Dan:
+
+مُحَمَّدٌ لَيْسَ بِإِنْسَانٍ
+
+Muhammad bukan manusia.
+
+Dosen menjelaskan bahwa masalah pada contoh tersebut berkaitan dengan kesamaan atau kesepadanan makna antara maḥmūl yang digunakan. Jadi, hubungan benar dan salah yang timbul tidak semata-mata berasal dari perbedaan dua qadhiyyah, tetapi melibatkan faktor lain berupa kesepadanan antara dua maḥmūl.
+
+Untuk menjelaskan maksud ini, dosen menghubungkannya dengan pembahasan qiyās al-musāwāh yang pernah dipelajari.
+
+Contoh qiyās al-musāwāh:
+
+مُحَمَّدٌ مُسَاوٍ لِعَمْرٍو
+
+عَمْرٌو مُسَاوٍ لِبَكْرٍ
+
+إِذًا مُحَمَّدٌ مُسَاوٍ لِبَكْرٍ
+
+Muhammad sama dengan Amr, Amr sama dengan Bakr, maka Muhammad sama dengan Bakr.
+
+Dosen menjelaskan bahwa hubungan kesamaan tersebut merupakan sesuatu yang menjadi perantara eksternal. Kesimpulan tidak diperoleh semata-mata dari susunan kedua premis seperti dalam qiyās biasa, tetapi melalui perantaraan konsep kesamaan.
+
+Demikian pula dalam contoh sebelumnya, kebenaran dan kesalahan tidak semata-mata dikembalikan kepada perbedaan dua qadhiyyah, melainkan kepada kesepadanan atau kesamaan antara maḥmūl keduanya.
+
+19. Perbedaan karena Khushūṣ al-Māddah
+
+Dosen kemudian membahas contoh lain yang dikutip dari kitab:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Setiap manusia adalah hewan.
+
+Dan:
+
+لَا شَيْءَ مِنَ الْإِنْسَانِ بِحَيَوَانٍ
+
+Tidak satu pun manusia merupakan hewan.
+
+Qadhiyyah pertama benar, sedangkan qadhiyyah kedua salah.
+
+Demikian pula contoh dua qadhiyyah juz'iyyah:
+
+بَعْضُ الْإِنْسَانِ حَيَوَانٌ
+
+Sebagian manusia adalah hewan.
+
+Dan:
+
+بَعْضُ الْإِنْسَانِ لَيْسَ بِحَيَوَانٍ
+
+Sebagian manusia bukan hewan.
+
+Dosen menjelaskan bahwa kedua qadhiyyah ini tidak dapat langsung disebut saling bertentangan karena perbedaan benar dan salah pada contoh tersebut tidak timbul semata-mata dari struktur perbedaan, tetapi dari khushūṣ al-māddah (خصوص المادة).
+
+Maksud khushūṣ al-māddah adalah karakter atau materi yang membentuk qadhiyyah, yaitu mawḍū‘ dan maḥmūl yang digunakan.
+
+Dalam contoh tersebut, dosen bertanya mengenai hubungan antara kata إنسان dan حيوان.
+
+Jawabannya adalah bahwa حيوان lebih umum, sedangkan إنسان lebih khusus.
+
+Karena manusia termasuk dalam cakupan hewan, maka hubungan benar dan salah pada contoh tadi bergantung pada materi atau hubungan antara kedua istilah tersebut.
+
+Jika perbedaan kuantitas dan kualitas saja sudah cukup untuk menghasilkan kontradiksi, seharusnya semua dua qadhiyyah kulliyyah yang berbeda kualitas selalu menghasilkan satu kebenaran dan satu kesalahan. Akan tetapi, kenyataannya tidak demikian.
+
+Dosen memberikan contoh dua qadhiyyah kulliyyah yang keduanya benar:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Setiap manusia adalah hewan.
+
+Dan:
+
+لَا وَاحِدَةَ مِنَ الْإِنْسَانِ بِبَحْرٍ
+
+Tidak seorang manusia pun merupakan laut.
+
+Keduanya benar. Jadi, perbedaan antara qadhiyyah mūjabah kulliyyah dan sālibah kulliyyah tidak dengan sendirinya menghasilkan tanāquḍ.
+
+Apabila materi atau kata-kata yang membentuk qadhiyyah diubah, kedua qadhiyyah dapat sama-sama benar atau sama-sama salah.
+
+Karena itu, yang menentukan kontradiksi bukan semata-mata perbedaan bentuk, melainkan perbedaan yang memenuhi hubungan pertentangan secara langsung karena dirinya sendiri.
+
+20. Syarat Perbedaan dalam Al-Tanāquḍ
+
+Setelah menjelaskan unsur-unsur definisi, dosen beralih kepada syarat-syarat terjadinya tanāquḍ.
+
+Menurut penjelasannya, dua qadhiyyah harus mempunyai unsur yang berbeda dan unsur yang sama.
+
+Perbedaan yang diperlukan adalah perbedaan dalam dua hal, yaitu al-kamm (الكم) dan al-kayf (الكيف).
+
+Al-kamm berarti kuantitas, yaitu kulliyyah atau juz'iyyah.
+
+Al-kayf berarti kualitas, yaitu afirmasi atau negasi.
+
+Dengan demikian, dalam qadhiyyah yang mempunyai penanda kuantitas, dua qadhiyyah yang saling bertentangan harus berbeda dalam kuantitas dan kualitas.
+
+Contohnya:
+
+Kulliyyah mūjabah berlawanan dengan juz'iyyah sālibah.
+
+Kulliyyah sālibah berlawanan dengan juz'iyyah mūjabah.
+
+Dengan kata lain:
+
+الكُلِّيَّةُ الْمُوجَبَةُ تَنَاقُضُ الْجُزْئِيَّةَ السَّالِبَةَ
+
+Kulliyyah mūjabah berkontradiksi dengan juz'iyyah sālibah.
+
+Dan:
+
+الكُلِّيَّةُ السَّالِبَةُ تَنَاقُضُ الْجُزْئِيَّةَ الْمُوجَبَةَ
+
+Kulliyyah sālibah berkontradiksi dengan juz'iyyah mūjabah.
+
+Adapun qadhiyyah syakhṣiyyah tidak mempunyai kuantitas kulliyyah atau juz'iyyah. Oleh karena itu, perbedaannya dalam tanāquḍ cukup pada kualitasnya, yakni satu afirmatif dan satu negatif.
+
+Sementara itu, qadhiyyah muhmalah berada dalam kekuatan juz'iyyah (في قوة الجزئية). Karena itu, hukum tanāquḍ terhadapnya mengikuti hukum juz'iyyah.
+
+21. Syarat Kesamaan dalam Al-Tanāquḍ: Delapan Waḥdah Menurut Ulama Terdahulu
+
+Setelah menjelaskan unsur perbedaan, dosen menerangkan bahwa selain harus berbeda dalam kuantitas dan kualitas, kedua qadhiyyah juga harus sama dalam hal-hal tertentu.
+
+Kesamaan tersebut disebut waḥdah (وحدة).
+
+Dosen menyebutkan bahwa ulama terdahulu menjelaskan delapan macam waḥdah sebagai syarat terjadinya tanāquḍ.
+
+Delapan macam tersebut adalah waḥdat al-mawḍū‘, waḥdat al-maḥmūl, waḥdat al-zamān, waḥdat al-makān, waḥdat al-iḍāfah, waḥdat al-syarṭ, waḥdat al-quwwah wa al-fi‘l, dan waḥdat al-kull wa al-juz’.
+
+A. Waḥdat al-Mawḍū‘
+
+Dua qadhiyyah harus membicarakan mawḍū‘ yang sama.
+
+Contoh:
+
+مُحَمَّدٌ قَائِمٌ
+
+عَمْرٌو لَيْسَ بِقَائِمٍ
+
+Muhammad berdiri, sedangkan Amr tidak berdiri.
+
+Keduanya tidak bertentangan karena objek yang dibicarakan berbeda.
+
+B. Waḥdat al-Maḥmūl
+
+Dua qadhiyyah harus mempunyai maḥmūl yang sama.
+
+Contoh:
+
+زَيْدٌ قَائِمٌ
+
+زَيْدٌ لَيْسَ بِقَاعِدٍ
+
+Zayd berdiri, sedangkan Zayd tidak duduk.
+
+Keduanya tidak membentuk tanāquḍ karena maḥmūl yang digunakan berbeda.
+
+C. Waḥdat al-Zamān
+
+Dua qadhiyyah harus mempunyai waktu yang sama.
+
+Contoh:
+
+مُحَمَّدٌ صَائِمٌ الْيَوْمَ
+
+مُحَمَّدٌ لَيْسَ بِصَائِمٍ بِالْأَمْسِ
+
+Muhammad berpuasa hari ini, sedangkan kemarin ia tidak berpuasa.
+
+Keduanya tidak bertentangan karena waktu yang dimaksud berbeda.
+
+D. Waḥdat al-Makān
+
+Dua qadhiyyah harus mempunyai tempat yang sama.
+
+Contoh:
+
+زَيْدٌ قَائِمٌ فِي الْمَسْجِدِ
+
+زَيْدٌ لَيْسَ بِقَائِمٍ فِي الْبَيْتِ
+
+Zayd berdiri di masjid, sedangkan ia tidak berdiri di rumah.
+
+Keduanya tidak bertentangan karena tempat yang dibicarakan berbeda.
+
+E. Waḥdat al-Iḍāfah
+
+Dua qadhiyyah harus mempunyai hubungan atau relasi yang sama.
+
+Contoh:
+
+مُحَمَّدٌ أَبٌ لِعَمْرٍو
+
+مُحَمَّدٌ لَيْسَ بِأَبٍ لِزَيْدٍ
+
+Muhammad adalah ayah bagi Amr, tetapi bukan ayah bagi Zayd.
+
+Keduanya tidak bertentangan karena hubungan yang dimaksud berbeda.
+
+F. Waḥdat al-Syarṭ
+
+Dua qadhiyyah harus mempunyai syarat yang sama.
+
+Contoh:
+
+الْجِسْمُ مُفَرِّقٌ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَبْيَضَ
+
+الْجِسْمُ لَيْسَ بِمُفَرِّقٍ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَسْوَدَ
+
+Tubuh dapat memisahkan pandangan dengan syarat berwarna putih, sedangkan tubuh tidak dapat memisahkan pandangan dengan syarat berwarna hitam.
+
+Perbedaan syarat membuat kedua pernyataan tidak saling bertentangan.
+
+G. Waḥdat al-Quwwah wa al-Fi‘l
+
+Dua qadhiyyah harus sama dalam aspek potensialitas dan aktualitas.
+
+Contoh:
+
+الْخَمْرُ فِي الدَّنِّ مُسْكِرٌ بِالْقُوَّةِ
+
+الْخَمْرُ فِي الدَّنِّ لَيْسَ بِمُسْكِرٍ بِالْفِعْلِ
+
+Khamar dalam wadah tersebut memabukkan secara potensial, tetapi tidak memabukkan secara aktual.
+
+Perbedaan antara quwwah dan fi‘l membuat kedua pernyataan tidak saling bertentangan.
+
+H. Waḥdat al-Kull wa al-Juz’
+
+Dua qadhiyyah harus sama dalam aspek keseluruhan dan sebagian.
+
+Contoh:
+
+الْكُرْسِيُّ أَسْوَدُ كُلُّهُ
+
+الْكُرْسِيُّ لَيْسَ بِأَسْوَدَ بَعْضُهُ
+
+Seluruh kursi berwarna hitam, sedangkan sebagian kursi tidak berwarna hitam.
+
+Dosen juga memberikan contoh:
+
+الزَّنْجِيُّ أَسْوَدُ بَعْضُهُ
+
+الزَّنْجِيُّ لَيْسَ بِأَسْوَدَ كُلُّهُ
+
+Perbedaan keseluruhan dan sebagian membuat dua qadhiyyah tersebut tidak bisa langsung disebut bertentangan.
+
+Delapan satuan tersebut merupakan pembagian yang disebutkan oleh ulama terdahulu dalam menjelaskan syarat kesamaan pada tanāquḍ.
+
+22. Kritik terhadap Pembatasan Delapan Waḥdah
+
+Dosen menjelaskan bahwa delapan waḥdah tersebut tidak dimaksudkan sebagai pembatasan mutlak.
+
+Sebab, masih terdapat unsur lain yang dapat menyebabkan perbedaan hubungan antara dua qadhiyyah.
+
+Contohnya adalah perbedaan alat.
+
+زَيْدٌ كَاتِبٌ بِالْقَلَمِ الْوَاسِطِيِّ
+
+زَيْدٌ لَيْسَ بِكَاتِبٍ بِالْقَلَمِ التُّرْكِيِّ
+
+Zayd menulis menggunakan pena Wasiti, tetapi tidak menulis menggunakan pena Turki.
+
+Dosen bahkan berkomentar bahwa beliau tidak mengetahui perbedaan antara kedua jenis pena tersebut. Contoh itu hanya dipakai untuk menjelaskan perbedaan alat.
+
+Contoh lain adalah perbedaan sebab atau tujuan pekerjaan:
+
+النَّجَّارُ عَامِلٌ لِلسُّلْطَانِ
+
+النَّجَّارُ لَيْسَ بِعَامِلٍ لِغَيْرِهِ
+
+Tukang kayu bekerja untuk Sultan, tetapi tidak bekerja untuk selainnya.
+
+Hubungan pekerjaan dan pihak yang menjadi tujuan pekerjaan berbeda.
+
+Contoh berikutnya berkaitan dengan maf‘ūl bih:
+
+زَيْدٌ ضَارِبٌ عَمْرًا
+
+زَيْدٌ لَيْسَ بِضَارِبٍ بَكْرًا
+
+Zayd memukul Amr, tetapi tidak memukul Bakr.
+
+Objek yang dikenai perbuatan berbeda.
+
+Dosen juga menyebutkan perbedaan ukuran atau pembeda, misalnya:
+
+عِنْدِي عِشْرُونَ دِرْهَمًا
+
+لَيْسَ عِنْدِي عِشْرُونَ دِينَارًا
+
+Aku mempunyai dua puluh dirham, tetapi tidak mempunyai dua puluh dinar.
+
+Dari sini terlihat bahwa delapan waḥdah bukan daftar yang secara mutlak menutup semua kemungkinan. Delapan hal tersebut dipilih karena merupakan bentuk yang terkenal.
+
+23. Pendekatan Ulama Belakangan: Dua Waḥdah
+
+Dosen menjelaskan bahwa sebagian ulama belakangan mereduksi delapan waḥdah tersebut menjadi dua, yaitu:
+
+وَحْدَةُ الْمَوْضُوعِ
+
+Kesamaan mawḍū‘.
+
+Dan:
+
+وَحْدَةُ الْمَحْمُولِ
+
+Kesamaan maḥmūl.
+
+Menurut pendekatan ini, sebagian waḥdah yang lain dapat dimasukkan ke dalam dua kategori tersebut.
+
+Waḥdat al-syarṭ dan waḥdat al-kull wa al-juz’ dimasukkan ke dalam waḥdat al-mawḍū‘.
+
+Dosen menjelaskan hal tersebut dengan menanyakan kepada mahasiswa mengenai kata كُلُّهُ dan بَعْضُهُ dalam contoh kursi hitam.
+
+Apakah kata seluruh atau sebagian kembali kepada warna hitam atau kepada kursi?
+
+Jawabannya adalah kepada kursi.
+
+Jadi, pembicaraan tentang keseluruhan dan sebagian sebenarnya berkaitan dengan mawḍū‘.
+
+Begitu pula pada contoh:
+
+الْجِسْمُ مُفَرِّقٌ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَبْيَضَ
+
+Dosen bertanya, kata كَوْنِهِ أَبْيَضَ kembali kepada siapa?
+
+Jawabannya adalah kepada الجسم, bukan kepada maḥmūl. Karena itu, syarat tersebut termasuk dalam waḥdat al-mawḍū‘.
+
+Adapun kesatuan waktu, tempat, relasi, potensialitas dan aktualitas, serta hal-hal lain yang berkaitan dengan sisi predikasi dimasukkan ke dalam waḥdat al-maḥmūl.
+
+Sebagai contoh:
+
+زَيْدٌ قَائِمٌ فِي الْبَيْتِ
+
+Zayd berdiri di rumah.
+
+Frasa في البيت berkaitan dengan perbuatan berdiri, bukan sekadar dengan Zayd sebagai subjek.
+
+Demikian pula penentuan hari ini dan kemarin dijelaskan sebagai bagian dari sisi predikasi.
+
+Dengan demikian, para ulama belakangan memandang bahwa delapan kesatuan tadi dapat dikembalikan kepada kesatuan mawḍū‘ dan kesatuan maḥmūl.
+
+24. Pendekatan Al-Fārābī: Waḥdat al-Nisbah al-Ḥukmiyyah
+
+Dosen kemudian menyampaikan pendekatan yang dinisbatkan kepada al-Fārābī.
+
+Menurut pendekatan ini, seluruh persyaratan kesamaan tadi dapat dikembalikan kepada satu kesatuan, yaitu:
+
+وَحْدَةُ النِّسْبَةِ الْحُكْمِيَّةِ
+
+Kesatuan relasi hukum.
+
+Al-nisbah al-ḥukmiyyah adalah hubungan predikatif yang menjadi tempat berlakunya penetapan dan penafian, atau tempat berlakunya al-ījāb dan al-salb.
+
+Dosen menjelaskan bahwa inti kesatuan dalam tanāquḍ adalah kedua qadhiyyah harus memberikan afirmasi dan negasi terhadap satu hubungan hukum yang sama.
+
+Apabila hubungan hukum yang menjadi objek afirmasi dan negasi berbeda, maka tidak terjadi tanāquḍ.
+
+Kesatuan nisbah ḥukmiyyah dengan sendirinya mengharuskan kesatuan unsur-unsur yang telah disebutkan sebelumnya.
+
+Dengan kata lain, tidak perlu selalu menyebutkan delapan waḥdah secara terpisah apabila telah dipastikan bahwa hubungan hukum yang dikenai afirmasi dan negasi benar-benar sama.
+
+Dosen menyebutkan bahwa pendekatan ini merupakan pandangan para muḥaqqiqīn atau ulama yang melakukan penelitian secara mendalam.
+
+Dalam pembahasan tersebut, dosen juga menekankan bahwa perbedaan alat, sebab, objek perbuatan, dan unsur pembeda lainnya tetap harus diperhatikan karena dapat mengubah nisbah ḥukmiyyah.
+
+Contoh tukang kayu yang bekerja untuk Sultan memperlihatkan bahwa hubungan pekerjaan terhadap Sultan tidak sama dengan hubungan pekerjaan terhadap orang lain. Karena sebab atau tujuan pekerjaan berbeda, dua pernyataan tersebut tidak dapat diperlakukan sebagai kontradiksi.
+
+Kesimpulan pembahasan syarat kesamaan ini adalah bahwa ukuran paling mendasar dalam tanāquḍ ialah kesatuan nisbah ḥukmiyyah, sebagaimana pendekatan yang dinisbatkan kepada al-Fārābī.
+
+25. Perbedaan Kuantitas, Kualitas, dan Arah Modalitas
+
+Setelah membahas kesatuan, dosen kembali kepada syarat perbedaan.
+
+Dalam penjelasan tersebut, perbedaan pada dasarnya mencakup al-kayf dan al-kamm. Dosen kemudian menyinggung pula al-jihah (الجهة), yaitu arah atau modalitas suatu qadhiyyah.
+
+Beliau menjelaskan bahwa modalitas merupakan pembahasan tersendiri yang berkaitan dengan al-muwajjihāt. Oleh karena itu, pembahasan ini tidak akan diperluas secara lengkap, tetapi disampaikan sebagai tambahan.
+
+Dosen menyatakan bahwa apabila dua qadhiyyah mempunyai arah modalitas yang sama, tidak terjadi kontradiksi dalam contoh-contoh yang sedang dibahas. Modalitas yang berbeda perlu diperhatikan agar pertentangan benar-benar terjadi.
+
+Dalam penjelasan tersebut disebutkan empat arah atau jihah, yaitu:
+
+الضَّرُورَة
+
+الدَّوَام
+
+الْإِطْلَاق
+
+الْإِمْكَان
+
+Pertama, al-ḍarūrah, yaitu keniscayaan atau keharusan.
+
+Dosen memberikan contoh pernyataan mengenai sifat-sifat Allah. Ketika menetapkan bahwa Allah mempunyai qudrah, bahwa Allah satu, atau bahwa Allah tidak mempunyai permulaan, arah pernyataannya adalah keniscayaan.
+
+Qadhiyyah yang berkaitan dengan penetapan sifat bagi Allah atau penafian kekurangan dari-Nya dibicarakan dalam arah al-ḍarūrah.
+
+Kedua, al-dawām, yaitu keberlangsungan atau ketetapan selama suatu keadaan berlangsung, tetapi tidak berarti sesuatu itu wajib secara mutlak.
+
+Contohnya:
+
+كُلَّمَا كَانَ الْإِنْسَانُ كَاتِبًا تَحَرَّكَتْ أَصَابِعُهُ
+
+Setiap kali manusia sedang menulis, jari-jarinya bergerak.
+
+Dosen menjelaskan bahwa pergerakan jari tersebut berlangsung selama orang itu menulis, tetapi tidak perlu disebut sebagai sesuatu yang wajib secara mutlak.
+
+Ketiga, al-iṭlāq, yaitu kemutlakan atau penetapan tanpa pembatasan tertentu sebagaimana dijelaskan dalam pelajaran.
+
+Contoh yang diberikan:
+
+كُلُّ إِنْسَانٍ ضَاحِكٌ
+
+Setiap manusia tertawa.
+
+Dosen memberikan penjelasan bahwa apabila seseorang tertawa meskipun hanya sekali, maka sifat tersebut telah terwujud dalam pengertian yang sedang dibicarakan.
+
+Keempat, al-imkān, yaitu kemungkinan.
+
+Contohnya:
+
+كُلُّ نَارٍ مُحْرِقَةٌ بِالْإِمْكَانِ الْعَامِّ
+
+Setiap api mempunyai kemungkinan membakar.
+
+Dosen bertanya apakah pembakaran merupakan sesuatu yang wajib tanpa pengecualian.
+
+Beliau mengingatkan kisah Nabi Ibrahim ‘alaihissalām ketika dilemparkan ke dalam api tetapi tidak terbakar. Hal tersebut digunakan untuk menunjukkan bahwa pembakaran bukan keniscayaan mutlak, melainkan berada dalam pembahasan kemungkinan.
+
+Dosen kemudian menyebutkan bahwa al-ḍarūrah bertentangan dengan al-imkān dalam pembahasan yang sedang dijelaskan. Karena itu, dua qadhiyyah yang sama-sama berada pada arah keniscayaan atau sama-sama pada arah kemungkinan tidak otomatis menjadi tanāquḍ.
+
+Pembicaraan tentang jihah ini tidak dikembangkan lebih jauh karena dosen khawatir pembahasan al-muwajjihāt akan menjadi terlalu panjang. Beliau menyatakan bahwa materi tersebut dapat dipisahkan dan dibahas secara khusus setelah materi utama diselesaikan.
+
+26. Tiga Pendekatan Mengenai Kesatuan dalam Tanāquḍ
+
+Setelah menjelaskan syarat kesamaan dan perbedaan, dosen menyimpulkan bahwa tanāquḍ membutuhkan dua unsur sekaligus.
+
+Pertama, perbedaan pada unsur yang memang harus berbeda.
+
+Kedua, kesamaan pada unsur yang harus sama.
+
+Perbedaan terjadi dalam kualitas, kuantitas, dan arah modalitas sebagaimana pembahasan dosen, sedangkan kesatuan harus terjaga pada unsur-unsur lainnya, terutama nisbah ḥukmiyyah.
+
+Perbedaan pendapat yang disampaikan dalam kuliah dapat dirangkum sebagai berikut.
+
+Ulama terdahulu menjelaskan delapan waḥdah. Ulama belakangan mereduksinya menjadi dua, yaitu kesatuan mawḍū‘ dan maḥmūl. Adapun pendekatan yang dinisbatkan kepada al-Fārābī mengembalikannya kepada satu hal, yakni kesatuan nisbah ḥukmiyyah.
+
+Dosen menjelaskan ketiga pendekatan tersebut dan tidak menjadikan delapan waḥdah sebagai pembatasan mutlak.
+
+============================================================
+BAGIAN V
+PENERAPAN AL-TANĀQUḌ PADA BERBAGAI JENIS QADHIYYAH
+============================================================
+
+27. Tanāquḍ dalam Qadhiyyah Syakhṣiyyah
+
+Setelah menjelaskan definisi dan syarat-syaratnya, dosen menerangkan cara menerapkan tanāquḍ.
+
+Pertama, qadhiyyah syakhṣiyyah.
+
+Karena qadhiyyah syakhṣiyyah tidak mempunyai kuantitas kulliyyah atau juz'iyyah, penerapan tanāquḍ dilakukan dengan mempertahankan seluruh kesatuan yang diperlukan dan mengubah kualitasnya.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zayd berdiri.
+
+Niqīḍ atau kontradiksinya adalah:
+
+زَيْدٌ لَيْسَ بِقَائِمٍ
+
+Zayd tidak berdiri.
+
+Mawḍū‘ tetap sama, maḥmūl tetap sama, dan unsur-unsur lainnya juga tetap sama. Perbedaannya hanya terdapat pada afirmasi dan negasi.
+
+28. Tanāquḍ dalam Qadhiyyah Maḥṣūrah
+
+Kedua, qadhiyyah maḥṣūrah, yaitu qadhiyyah yang mempunyai penanda kuantitas.
+
+Dalam jenis ini, harus diperhatikan perubahan al-kamm dan al-kayf.
+
+Kulliyyah mūjabah berkontradiksi dengan juz'iyyah sālibah.
+
+Kulliyyah sālibah berkontradiksi dengan juz'iyyah mūjabah.
+
+Dengan demikian:
+
+كُلِّيَّةٌ مُوجَبَةٌ ↔ جُزْئِيَّةٌ سَالِبَةٌ
+
+كُلِّيَّةٌ سَالِبَةٌ ↔ جُزْئِيَّةٌ مُوجَبَةٌ
+
+Dosen mengingatkan bahwa penerapan ini hanya dapat dilakukan dengan benar apabila mahasiswa mengenali ṣūrah qadhiyyah terlebih dahulu.
+
+29. Tanāquḍ dalam Qadhiyyah Syarṭiyyah
+
+Ketika menerapkan tanāquḍ pada qadhiyyah syarṭiyyah, mahasiswa harus terlebih dahulu mengenali jenis qadhiyyah dan bentuknya.
+
+Contoh pertama:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Qadhiyyah tersebut merupakan muttaṣilah kulliyyah mūjabah.
+
+Niqīḍ-nya adalah juz'iyyah sālibah, sehingga digunakan bentuk:
+
+قَدْ لَا يَكُونُ
+
+Contoh kedua:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْجِسْمُ مُتَحَرِّكًا أَوْ سَاكِنًا
+
+Qadhiyyah ini merupakan munfaṣilah kulliyyah mūjabah karena menggunakan lafaz دائمًا.
+
+Maka kontradiksinya adalah juz'iyyah sālibah. Dosen menjelaskan bahwa bentuknya dapat dinyatakan dengan قد لا يكون atau ليس دائمًا sesuai bentuk yang digunakan.
+
+Contoh ketiga:
+
+قَدْ يَكُونُ إِنْ كَانَ زَيْدٌ مُتَعَلِّمًا كَانَ أَزْهَرِيًّا
+
+Bisa jadi, apabila Zayd berpendidikan, ia merupakan mahasiswa Al-Azhar.
+
+Qadhiyyah tersebut merupakan juz'iyyah mūjabah.
+
+Niqīḍ-nya adalah kulliyyah sālibah, dengan menggunakan:
+
+لَيْسَ الْبَتَّةَ
+
+Sehingga:
+
+لَيْسَ الْبَتَّةَ إِنْ كَانَ زَيْدٌ مُتَعَلِّمًا كَانَ أَزْهَرِيًّا
+
+Contoh keempat:
+
+قَدْ لَا يَكُونُ إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Qadhiyyah tersebut merupakan munfaṣilah juz'iyyah sālibah.
+
+Niqīḍ-nya adalah kulliyyah mūjabah. Karena bentuknya munfaṣilah, ṣūrah yang digunakan adalah:
+
+دَائِمًا
+
+Dengan demikian:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Dosen menekankan cara kerja penerapan tersebut: tentukan terlebih dahulu jenis qadhiyyah, tentukan apakah muttaṣilah atau munfaṣilah, tentukan kuantitas dan kualitasnya, kemudian cari bentuk kontradiksinya dengan menggunakan ṣūrah yang sudah dihafalkan.
+
+Beliau juga menegaskan bahwa manṭiq tidak hanya mengandalkan hafalan. Manṭiq membutuhkan perenungan atau al-ta'ammul. Akan tetapi, hafalan ṣuwar tetap diperlukan agar penerapan kaidah dapat dilakukan dengan benar.
+
+30. Muraabba‘ Aristū dalam Pembahasan Jenis-Jenis Ta‘āruḍ
+
+Setelah menjelaskan tanāquḍ, dosen menyinggung Muraabba‘ Aristū, yaitu bujur sangkar pertentangan yang digunakan untuk mengenali berbagai jenis hubungan pertentangan antara qadhiyyah.
+
+Dosen menjelaskan bahwa terdapat beberapa bentuk taqābul atau pertentangan, yaitu tanāquḍ, taḍādd, dukhūl taḥta al-taḍādd, dan tadākhul.
+
+Pertama, tanāquḍ, yaitu pertentangan antara kulliyyah mūjabah dan juz'iyyah sālibah, serta antara kulliyyah sālibah dan juz'iyyah mūjabah.
+
+Kedua, taḍādd (تضاد), yaitu pertentangan antara dua qadhiyyah kulliyyah yang berbeda kualitas.
+
+Contohnya adalah hubungan antara kulliyyah mūjabah dan kulliyyah sālibah.
+
+Keduanya berbeda dalam al-kayf, tetapi sama-sama mempunyai kuantitas kulliyyah.
+
+Ketiga, dukhūl taḥta al-taḍādd (دخول تحت التضاد), yang disebut dalam penjelasan mengenai hubungan pertentangan antarkelompok qadhiyyah juz'iyyah.
+
+Keempat, tadākhul (تداخل), yaitu hubungan umum dan khusus antara qadhiyyah kulliyyah dan juz'iyyah yang mempunyai kualitas sama.
+
+Contohnya, kulliyyah mūjabah dan juz'iyyah mūjabah. Qadhiyyah juz'iyyah berada di bawah cakupan qadhiyyah kulliyyah.
+
+Begitu pula kulliyyah sālibah dan juz'iyyah sālibah.
+
+Dosen menjelaskan bahwa hubungan tersebut merupakan hubungan al-a‘amm wa al-akhaṣṣ, yaitu umum dan khusus.
+
+Namun, yang paling penting dalam istidlāl adalah tanāquḍ.
+
+Alasannya adalah karena dalam tanāquḍ, kebenaran salah satu qadhiyyah mengharuskan kebohongan qadhiyyah lainnya, dan sebaliknya.
+
+Adapun dalam bentuk pertentangan lainnya, apabila satu qadhiyyah salah, tidak otomatis dapat ditentukan bahwa qadhiyyah yang lain benar. Terdapat kemungkinan bahwa kedudukan qadhiyyah lainnya masih belum diketahui.
+
+Karena itu, untuk kepentingan istidlāl, perhatian utama diarahkan kepada tanāquḍ. Sementara jenis pertentangan lainnya disebutkan untuk menyempurnakan pengetahuan mengenai bentuk-bentuk taqābul.
+
+31. Penutup Pembahasan Tanāquḍ
+
+Dosen kembali mengulang bahwa tanāquḍ merupakan perbedaan antara dua qadhiyyah yang menyebabkan kebenaran salah satunya mengharuskan kesalahan yang lain karena perbedaan itu sendiri.
+
+Dalam tanāquḍ terdapat syarat perbedaan dan syarat kesamaan.
+
+Perbedaan yang diperhatikan adalah al-kamm dan al-kayf, serta al-jihah sebagaimana tambahan yang disampaikan ketika membahas modalitas.
+
+Adapun kesatuan dijelaskan melalui tiga pendekatan: delapan waḥdah menurut ulama terdahulu, dua waḥdah menurut ulama belakangan, dan satu kesatuan nisbah ḥukmiyyah menurut pendekatan yang dinisbatkan kepada al-Fārābī.
+
+Penerapannya dilakukan dengan memperhatikan jenis qadhiyyah dan ṣūrah yang digunakan.
+
+Dosen kemudian menunda pembahasan al-‘aks al-mustawī untuk pertemuan berikutnya.
+
+============================================================
+BAGIAN VI
+AL-‘AKS AL-MUSTAWĪ (العكس المستوي)
+============================================================
+
+32. Pengantar dan Kegunaan Al-‘Aks al-Mustawī
+
+Pada pertemuan berikutnya, dosen menjelaskan hukum kedua dari aḥkām al-qaḍāyā, yaitu al-‘aks al-mustawī.
+
+Beliau menegaskan bahwa pembahasan yang menjadi materi utama adalah al-‘aks al-mustawī. Adapun ‘aks al-naqīḍ al-muwāfiq dan ‘aks al-naqīḍ al-mukhālif hanya akan disinggung secara ringkas sebagai tambahan pengetahuan, bukan sebagai materi yang diwajibkan untuk ujian.
+
+Al-‘aks al-mustawī merupakan salah satu bentuk istidlāl langsung.
+
+Kegunaannya adalah untuk memastikan kebenaran suatu qadhiyyah melalui pembalikan kedua bagiannya.
+
+Dosen menggunakan analogi cermin.
+
+Ketika seseorang berdiri di hadapan cermin, ia melihat bayangan dirinya. Apabila orang tersebut rapi, bayangannya akan menunjukkan keadaan yang sama. Apabila ia tidak rapi, bayangannya juga memperlihatkan keadaan tersebut.
+
+Ketika seseorang tidak menyukai gambaran dirinya di cermin, sebenarnya gambaran itu berasal dari dirinya sendiri, bukan dari cermin.
+
+Demikian pula al-‘aks al-mustawī. Jika suatu qadhiyyah benar dan pembalikannya juga benar, maka kebenaran pembalikan tersebut menguatkan kebenaran qadhiyyah asal.
+
+Contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Setiap manusia adalah hewan.
+
+Qadhiyyah ini benar.
+
+Pembalikannya:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Sebagian hewan adalah manusia.
+
+Qadhiyyah hasil pembalikan ini juga benar.
+
+Contoh lainnya:
+
+لَا شَيْءَ مِنَ الْإِنْسَانِ بِحَجَرٍ
+
+Tidak satu pun manusia merupakan batu.
+
+Pembalikannya:
+
+لَا شَيْءَ مِنَ الْحَجَرِ بِإِنْسَانٍ
+
+Tidak satu pun batu merupakan manusia.
+
+Keduanya benar.
+
+Dengan demikian, pembalikan dapat menjadi sarana untuk menegaskan kebenaran qadhiyyah asal.
+
+33. Dua Pengertian Lafaz Al-‘Aks
+
+Dosen menerangkan bahwa lafaz al-‘aks digunakan secara musytarak, yaitu mempunyai dua penggunaan makna.
+
+Pertama, digunakan untuk menyebut proses atau tindakan membalikkan dua bagian qadhiyyah. Ini disebut al-ma‘nā al-maṣdarī, yaitu makna yang menunjukkan suatu tindakan.
+
+Kedua, digunakan untuk menyebut qadhiyyah yang dihasilkan setelah proses pembalikan dilakukan.
+
+Jadi, terdapat qadhiyyah asal dan qadhiyyah hasil pembalikan. Qadhiyyah yang dihasilkan tersebut juga disebut al-‘aks.
+
+Sebagai contoh, apabila seseorang mempunyai qadhiyyah:
+
+بَعْضُ النَّبَاتِ فَاكِهَةٌ
+
+Sebagian tumbuhan adalah buah.
+
+Kemudian ia melakukan proses pertukaran posisi mawḍū‘ dan maḥmūl, tindakan pertukaran tersebut disebut al-‘aks dalam makna maṣdarī.
+
+Sementara qadhiyyah yang dihasilkan dari proses tersebut disebut al-‘aks dalam makna qadhiyyah hasil pembalikan.
+
+Dosen menjelaskan bahwa pengarang kitab menggunakan istilah al-‘aks dalam pengertian yang pertama, yaitu proses pertukaran dua bagian qadhiyyah.
+
+34. Definisi Al-‘Aks al-Mustawī
+
+Definisi yang digunakan dalam kitab adalah:
+
+تَبْدِيلُ طَرَفَيِ الْقَضِيَّةِ مَعَ بَقَاءِ الصِّدْقِ وَالْكَيْفِ
+
+Al-‘aks al-mustawī adalah pertukaran dua bagian qadhiyyah dengan tetap mempertahankan kebenaran dan kualitasnya.
+
+Definisi ini mempunyai beberapa unsur penting.
+
+Pertama, tabdīl ṭarafay al-qaḍiyyah, yaitu pertukaran dua sisi qadhiyyah.
+
+Kedua, baqā’ al-ṣidq, yaitu tetap terpeliharanya kebenaran.
+
+Ketiga, baqā’ al-kayf, yaitu tetap terpeliharanya kualitas afirmasi atau negasi.
+
+35. Makna Tabdīl: Pertukaran Posisi Dua Bagian Qadhiyyah
+
+Dosen menjelaskan bahwa tabdīl berarti menjadikan mawḍū‘ sebagai maḥmūl dan maḥmūl sebagai mawḍū‘.
+
+Dalam qadhiyyah syarṭiyyah, pertukaran tersebut terjadi antara muqaddam dan tālī.
+
+Contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Mawḍū‘ dalam contoh ini adalah الإنسان, sedangkan maḥmūl-nya adalah حيوان.
+
+Setelah dibalik, menjadi:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Sekarang حيوان menjadi mawḍū‘, sedangkan إنسان menjadi maḥmūl.
+
+Pada qadhiyyah syarṭiyyah:
+
+كُلَّمَا كَانَتِ النَّارُ مَوْجُودَةً كَانَتِ الْحَرَارَةُ مَوْجُودَةً
+
+Setiap kali api ada, panas juga ada.
+
+Muqaddam adalah adanya api, sedangkan tālī adalah adanya panas.
+
+Setelah dibalik:
+
+قَدْ يَكُونُ إِنْ كَانَتِ الْحَرَارَةُ مَوْجُودَةً كَانَتِ النَّارُ مَوْجُودَةً
+
+Bisa jadi, apabila panas ada, api juga ada.
+
+Muqaddam dan tālī bertukar posisi.
+
+Dengan demikian, istilah ṭaraf al-qaḍiyyah sengaja digunakan agar definisi tersebut mencakup qadhiyyah ḥamliyyah dan qadhiyyah syarṭiyyah.
+
+Dosen menjelaskan bahwa sebagian definisi hanya menggunakan istilah mawḍū‘ dan maḥmūl. Definisi semacam itu dianggap kurang mencakup seluruh jenis qadhiyyah karena tidak secara langsung mencakup muqaddam dan tālī dalam qadhiyyah syarṭiyyah.
+
+Adapun penggunaan istilah ṭarafay al-qaḍiyyah dapat mencakup keduanya.
+
+36. Makna Mawḍū‘ dan Maḥmūl: Perbedaan antara Individu dan Konsep
+
+Untuk memperjelas maksud pembalikan, dosen mengingatkan penjelasan sebelumnya mengenai mawḍū‘ dan maḥmūl.
+
+Menurut penjelasannya, yang dimaksud dengan mawḍū‘ adalah individu-individunya, sedangkan yang dimaksud dengan maḥmūl adalah konsep atau mafhūm-nya.
+
+Contohnya:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Ketika mengatakan bahwa setiap manusia adalah hewan, dosen menjelaskan bahwa konsep kehewanan ditetapkan kepada individu-individu manusia, seperti Muhammad, Ahmad, Zayd, dan Ali.
+
+Jadi, konsep maḥmūl diterapkan kepada individu-individu mawḍū‘.
+
+Ketika dibalik menjadi:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Maka konsep kemanusiaan ditetapkan kepada sebagian individu yang berada dalam cakupan kehewanan.
+
+Dosen mengingatkan bahwa jangan memahami pembalikan tersebut seolah-olah konsep manusia dikenakan kepada konsep hewan sebagai dua konsep abstrak.
+
+Yang dimaksud adalah penetapan konsep kemanusiaan terhadap sebagian individu yang termasuk dalam cakupan hewan.
+
+Beliau menjelaskan bahwa dalam pengertian yang dibicarakan, di bawah kategori hewan terdapat jenis-jenis, sedangkan manusia merupakan salah satu jenis tersebut.
+
+Karena itu, pembalikan disebut sebagai pertukaran tempat atau pertukaran posisi, bukan perubahan menjadi hubungan konsep yang sama sekali berbeda.
+
+37. Baqā’ al-Ṣidq: Kebenaran Harus Tetap Terjaga
+
+Unsur kedua dalam definisi adalah:
+
+مَعَ بَقَاءِ الصِّدْقِ
+
+Dengan tetap terpeliharanya kebenaran.
+
+Dosen menjelaskan bahwa apabila qadhiyyah asal benar, hasil pembalikannya harus benar.
+
+Tidak boleh qadhiyyah asal benar tetapi pembalikannya salah.
+
+Alasan yang dikemukakan adalah bahwa pembalikan merupakan lāzim dari qadhiyyah asal dalam bentuk yang sah. Apabila sesuatu menjadi mulāzim atau pengikut dari sesuatu yang lain, maka kebenaran asal mengharuskan kebenaran hasil yang menjadi konsekuensinya.
+
+Dosen menghubungkannya dengan hubungan antara lāzim dan malzūm.
+
+Apabila malzūm benar, lazimnya tidak mungkin salah. Jika lazim dapat salah ketika malzūm benar, berarti hubungan kelaziman tersebut tidak berlaku.
+
+Akan tetapi, dosen menjelaskan bahwa definisi tersebut hanya mensyaratkan baqā’ al-ṣidq, bukan baqā’ al-kadhib.
+
+Artinya, kebenaran harus tetap terjaga, sedangkan kebohongan tidak harus tetap terjaga.
+
+Sebab, suatu qadhiyyah asal yang salah dapat menghasilkan pembalikan yang benar.
+
+Contohnya:
+
+كُلُّ حَيَوَانٍ إِنْسَانٌ
+
+Setiap hewan adalah manusia.
+
+Qadhiyyah asal ini salah.
+
+Pembalikannya:
+
+بَعْضُ الْإِنْسَانِ حَيَوَانٌ
+
+Sebagian manusia adalah hewan.
+
+Qadhiyyah hasil pembalikan ini benar.
+
+Dosen menjelaskan bahwa tidak ada masalah dalam hal ini karena ketika mengatakan sebagian manusia adalah hewan, yang dibicarakan hanya sebagian manusia.
+
+Bagian lainnya tidak sedang dibicarakan.
+
+Karena itu, kesalahan qadhiyyah asal tidak mengharuskan kesalahan pembalikannya.
+
+Dari sinilah dosen menjelaskan mengapa definisi menyebut baqā’ al-ṣidq tanpa menyebut baqā’ al-kadhib.
+
+38. Makna Al-Maskūt ‘Anhu: Bagian yang Tidak Dibicarakan Tidak Otomatis Dinegasikan
+
+Dalam pembahasan contoh-contoh tersebut, seorang mahasiswa bertanya tentang bagian yang tidak disebutkan dalam qadhiyyah.
+
+Dosen memberikan penjelasan penting bahwa sesuatu yang tidak disebutkan dalam suatu pernyataan tidak otomatis mempunyai hukum kebalikan dari hal yang disebutkan.
+
+Contohnya:
+
+بَعْضُ الطُّلَّابِ نَاجِحُونَ
+
+Sebagian mahasiswa berhasil.
+
+Apakah pernyataan tersebut berarti sebagian mahasiswa lainnya gagal?
+
+Tidak.
+
+Sebab, pembicara hanya menetapkan keberhasilan pada sebagian mahasiswa. Ia tidak mengatakan bahwa bagian lainnya gagal.
+
+Dosen menegaskan:
+
+الْمَسْكُوتُ عَنْهُ لَا حُكْمَ لَهُ
+
+Bagian yang tidak dibicarakan tidak mempunyai hukum berdasarkan pernyataan tersebut.
+
+Hal yang sama berlaku ketika seseorang mengatakan bahwa sebagian orang yang hadir beriman. Pernyataan tersebut tidak otomatis menunjukkan bahwa orang-orang yang tidak disebutkan tidak beriman.
+
+Dosen memberikan analogi dari pembahasan uṣūl.
+
+Beliau mengingatkan bahwa al-maskūt ‘anhu tidak boleh secara otomatis dianggap haram atau dilarang.
+
+Dalam konteks tersebut, beliau mengutip hadis:
+
+إِنَّ اللَّهَ حَرَّمَ أَشْيَاءَ، وَأَحَلَّ أَشْيَاءَ، وَسَكَتَ عَنْ أَشْيَاءَ رَحْمَةً بِكُمْ
+
+Sesungguhnya Allah mengharamkan beberapa hal, menghalalkan beberapa hal, dan mendiamkan beberapa hal sebagai rahmat bagi kalian.
+
+Dosen juga menyebut konsep mafhūm al-mukhālafah.
+
+Sebagai contoh, beliau mengutip ayat:
+
+كَلَّا إِنَّهُمْ عَنْ رَبِّهِمْ يَوْمَئِذٍ لَمَحْجُوبُونَ
+
+Beliau menjelaskan bahwa ayat tersebut dipahami sebagai penjelasan tentang orang-orang yang terhalang dari Tuhan mereka. Dalam penjelasan yang disampaikan, terdapat pemahaman bahwa kelompok yang tidak terhalang dapat melihat-Nya.
+
+Dosen menyebut bahwa mafhūm al-mukhālafah merupakan salah satu bentuk dalālah yang digunakan oleh para ulama, dengan pengecualian atau pembatasan tertentu dalam penerapannya menurut kalangan Hanafiyah pada beberapa persoalan.
+
+Beliau menegaskan bahwa mafhūm al-mukhālafah berbeda dari sekadar al-maskūt ‘anhu, karena dalam mafhūm al-mukhālafah terdapat bentuk petunjuk yang dipahami dari susunan pernyataan.
+
+Inti yang ingin ditekankan dosen adalah agar mahasiswa tidak menetapkan hukum terhadap sesuatu yang tidak disebutkan oleh suatu qadhiyyah, seolah-olah pembicara telah menyatakan kebalikannya.
+
+39. Baqā’ al-Kayf: Afirmasi dan Negasi Tetap Sama
+
+Unsur ketiga dalam definisi al-‘aks al-mustawī adalah:
+
+وَالْكَيْفِ
+
+Kualitas.
+
+Dosen menjelaskan bahwa al-kayf berarti al-ījāb dan al-salb, yaitu afirmasi dan negasi.
+
+Jika qadhiyyah asal bersifat mūjabah, hasil pembalikannya harus tetap mūjabah.
+
+Jika qadhiyyah asal bersifat sālibah, hasil pembalikannya harus tetap sālibah.
+
+Contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Pembalikannya:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Keduanya sama-sama afirmatif.
+
+Contoh qadhiyyah negatif:
+
+لَا شَيْءَ مِنَ الْإِنْسَانِ بِحَجَرٍ
+
+Pembalikannya:
+
+لَا شَيْءَ مِنَ الْحَجَرِ بِإِنْسَانٍ
+
+Keduanya sama-sama negatif.
+
+40. Mengapa Al-Kamm Tidak Harus Tetap Sama?
+
+Dosen menjelaskan bahwa definisi tidak mensyaratkan baqā’ al-kamm.
+
+Al-kamm adalah kuantitas, yaitu kulliyyah atau juz'iyyah.
+
+Tidak semua pembalikan mempertahankan kuantitas asal.
+
+Contoh paling jelas adalah:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Qadhiyyah asalnya kulliyyah mūjabah.
+
+Jika dibalik menjadi:
+
+كُلُّ حَيَوَانٍ إِنْسَانٌ
+
+Pernyataan tersebut salah.
+
+Karena itu, pembalikan yang benar adalah:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Bentuk asal kulliyyah mūjabah berubah menjadi juz'iyyah mūjabah.
+
+Jadi, kuantitas tidak harus tetap, tetapi kualitas harus tetap.
+
+41. Mengapa Disebut Al-‘Aks al-Mustawī?
+
+Dosen menjelaskan bahwa sebutan mustawī berkaitan dengan kesetaraan atau pertukaran langsung antara dua sisi qadhiyyah.
+
+Dalam al-‘aks al-mustawī, mawḍū‘ langsung mengambil tempat maḥmūl, sedangkan maḥmūl mengambil tempat mawḍū‘.
+
+Tidak ada langkah tambahan sebelum pertukaran dilakukan.
+
+Dosen membedakannya dengan ‘aks al-naqīḍ al-muwāfiq dan ‘aks al-naqīḍ al-mukhālif.
+
+Dalam kedua jenis tersebut, prosesnya tidak sesederhana pertukaran langsung. Ada proses menegasikan unsur-unsur tertentu terlebih dahulu sebelum dilakukan pertukaran.
+
+Dalam ‘aks al-naqīḍ al-muwāfiq, pembalikan dilakukan dengan melibatkan naqīḍ dari kedua sisi, kemudian menukarkan kedudukannya.
+
+Dalam ‘aks al-naqīḍ al-mukhālif, dosen menjelaskan bentuk pertukaran yang menggunakan naqīḍ dari sisi kedua dengan sisi pertama secara berbeda.
+
+Beliau mengilustrasikannya sebagai jalan yang tidak lurus atau berbelok, berbeda dari al-‘aks al-mustawī yang langsung menukar posisi kedua sisi.
+
+Pembahasan rinci mengenai kedua jenis ‘aks tersebut tidak diberikan karena berada di luar materi ujian.
+
+42. Contoh Perbedaan Al-‘Aks al-Mustawī dengan ‘Aks al-Naqīḍ
+
+Dosen kembali menggunakan contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Dalam al-‘aks al-mustawī, yang dilakukan adalah pertukaran langsung antara إنسان dan حيوان, sehingga menghasilkan:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Adapun dalam ‘aks al-naqīḍ, terlebih dahulu dilakukan proses mencari negasi dari istilah yang bersangkutan.
+
+Contohnya, negasi إنسان adalah لا إنسان, sedangkan negasi حيوان adalah لا حيوان.
+
+Setelah itu dilakukan pertukaran sesuai bentuk ‘aks al-naqīḍ yang sedang dibahas.
+
+Dosen menegaskan bahwa proses tersebut mempunyai tahapan yang berbeda dari al-‘aks al-mustawī.
+
+Karena al-‘aks al-mustawī hanya menukar posisi kedua sisi secara langsung, ia disebut mustawī, sedangkan jenis ‘aks lainnya melibatkan langkah tambahan.
+
+43. Syarat-Syarat Al-‘Aks al-Mustawī
+
+Dosen menyimpulkan bahwa syarat utama al-‘aks adalah adanya pembalikan antara dua sisi qadhiyyah dan terpeliharanya kebenaran.
+
+Dengan demikian, perlu terdapat qadhiyyah asal dan qadhiyyah hasil pembalikan.
+
+Selain itu, kualitas afirmasi dan negasi harus tetap sama.
+
+Kuantitas tidak harus sama, sedangkan kebenaran harus tetap terpelihara.
+
+Dosen juga mengulangi bahwa qadhiyyah asal yang salah tidak harus menghasilkan pembalikan yang salah.
+
+============================================================
+BAGIAN VII
+HUKUM AL-‘AKS AL-MUSTAWĪ DALAM BERBAGAI JENIS QADHIYYAH
+============================================================
+
+44. Empat Bentuk Qadhiyyah Maḥṣūrah
+
+Dosen membagi pembahasan hukum al-‘aks berdasarkan tiga kelompok qadhiyyah, yaitu syakhṣiyyah, maḥṣūrah, dan muhmalah.
+
+Beliau memulai dari qadhiyyah maḥṣūrah karena qadhiyyah syakhṣiyyah dalam beberapa keadaan mempunyai kedudukan yang dapat dikembalikan kepada kulliyyah atau juz'iyyah, sedangkan muhmalah berada dalam kekuatan juz'iyyah.
+
+Qadhiyyah maḥṣūrah mempunyai empat bentuk:
+
+Kulliyyah mūjabah.
+
+Kulliyyah sālibah.
+
+Juz'iyyah mūjabah.
+
+Juz'iyyah sālibah.
+
+45. Kulliyyah Mūjabah Berbalik Menjadi Juz'iyyah Mūjabah
+
+Kaidah pertama:
+
+كُلِّيَّةٌ مُوجَبَةٌ ← جُزْئِيَّةٌ مُوجَبَةٌ
+
+Kulliyyah mūjabah dibalik menjadi juz'iyyah mūjabah.
+
+Contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Setiap manusia adalah hewan.
+
+Pembalikannya:
+
+بَعْضُ الْحَيَوَانِ إِنْسَانٌ
+
+Sebagian hewan adalah manusia.
+
+Dosen menegaskan bahwa qadhiyyah kulliyyah mūjabah tidak dapat dibalik menjadi kulliyyah mūjabah.
+
+Contoh yang tidak benar adalah:
+
+كُلُّ الْحَيَوَانِ إِنْسَانٌ
+
+Setiap hewan adalah manusia.
+
+Hal ini karena tidak semua hewan merupakan manusia.
+
+Dosen juga memberikan contoh dalam qadhiyyah muttaṣilah:
+
+كُلَّمَا كَانَتِ النَّارُ مَوْجُودَةً كَانَتِ الْحَرَارَةُ مَوْجُودَةً
+
+Setiap kali api ada, panas ada.
+
+Qadhiyyah tersebut dapat dibalik menjadi bentuk juz'iyyah mūjabah:
+
+قَدْ يَكُونُ إِنْ كَانَتِ الْحَرَارَةُ مَوْجُودَةً كَانَتِ النَّارُ مَوْجُودَةً
+
+Bisa jadi, apabila panas ada, api juga ada.
+
+Tidak dapat dikatakan bahwa setiap kali panas ada, api pasti ada.
+
+Dosen menjelaskan alasannya melalui hubungan antara yang lebih umum dan yang lebih khusus.
+
+Dalam contoh pertama, حیوان lebih umum daripada إنسان. Semua manusia termasuk hewan, tetapi tidak semua hewan adalah manusia.
+
+Demikian pula pada contoh kedua, panas lebih umum daripada api. Api merupakan salah satu sebab atau bentuk keberadaan panas, tetapi panas dapat muncul tanpa api.
+
+Dosen memberikan contoh panas yang berasal dari matahari, listrik, alat pemanas, atau gesekan kedua tangan.
+
+Panas dapat ada tanpa adanya api.
+
+Dengan demikian, apabila kulliyyah mūjabah dibalik menjadi kulliyyah mūjabah, akan timbul kesalahan berupa penerapan sesuatu yang khusus kepada seluruh cakupan sesuatu yang lebih umum.
+
+Dosen menjelaskan dua bentuk kemustahilan yang muncul apabila pembalikan tersebut dipaksakan.
+
+Pertama, dalam qadhiyyah ḥamliyyah, akan terjadi penetapan yang lebih khusus kepada seluruh individu sesuatu yang lebih umum.
+
+Kedua, dalam qadhiyyah syarṭiyyah, akan terjadi pengharusan sesuatu yang lebih khusus setiap kali sesuatu yang lebih umum ada.
+
+Keduanya tidak dapat diterima.
+
+46. Cara Menilai Klaim Pembalikan yang Tidak Berlaku Secara Universal
+
+Dalam pembahasan ini, dosen menyampaikan satu prinsip metodologis penting.
+
+Apabila ingin membuktikan bahwa suatu pembalikan tidak berlaku secara universal, cukup ditunjukkan satu contoh yang gagal.
+
+Jika suatu qadhiyyah kulliyyah mūjabah dibalik menjadi kulliyyah mūjabah, kemudian ditemukan satu materi yang membuat hasil pembalikan salah, hal tersebut sudah cukup untuk membuktikan bahwa pembalikan universal tersebut tidak berlaku secara mutlak.
+
+Berbeda dari itu, apabila ingin menetapkan bahwa suatu pembalikan berlaku secara universal, satu contoh yang benar belum cukup.
+
+Harus terdapat pembuktian yang mencakup seluruh kemungkinan materi qadhiyyah.
+
+Dosen menjelaskan bahwa ketidakberlakuan universal dapat dibuktikan dengan adanya satu pengecualian, sedangkan keberlakuan universal memerlukan pembuktian yang mencakup semua materi yang relevan.
+
+47. Kulliyyah Sālibah Berbalik Menjadi Kulliyyah Sālibah
+
+Kaidah kedua:
+
+كُلِّيَّةٌ سَالِبَةٌ ← كُلِّيَّةٌ سَالِبَةٌ
+
+Kulliyyah sālibah dibalik menjadi kulliyyah sālibah.
+
+Contoh:
+
+لَا شَيْءَ مِنَ الْإِنْسَانِ بِحَجَرٍ
+
+Tidak satu pun manusia merupakan batu.
+
+Pembalikannya:
+
+لَا شَيْءَ مِنَ الْحَجَرِ بِإِنْسَانٍ
+
+Tidak satu pun batu merupakan manusia.
+
+Dosen menjelaskan bahwa pembalikan ini mempertahankan kualitas negatif dan kuantitas universal.
+
+Beliau memberikan gambaran argumentasi untuk membuktikan kebenaran pembalikan tersebut.
+
+Apabila pernyataan awal benar, tetapi pembalikan universal negatif dianggap salah, maka negasi dari pembalikan tersebut akan menghasilkan pernyataan bahwa sebagian batu adalah manusia.
+
+Pernyataan itu kemudian digabungkan dengan qadhiyyah asal.
+
+Dari susunan tersebut akan dihasilkan konsekuensi bahwa sebagian batu bukan batu, yang merupakan kemustahilan.
+
+Karena itu, pembalikan yang benar harus tetap berupa kulliyyah sālibah.
+
+Dosen menyebut bahwa penjelasan pembuktian ini akan dibahas lebih mendalam ketika masuk ke dalil-dalil kebenaran al-‘aks.
+
+48. Juz'iyyah Mūjabah Berbalik Menjadi Juz'iyyah Mūjabah
+
+Kaidah ketiga:
+
+جُزْئِيَّةٌ مُوجَبَةٌ ← جُزْئِيَّةٌ مُوجَبَةٌ
+
+Juz'iyyah mūjabah berbalik menjadi juz'iyyah mūjabah.
+
+Contoh:
+
+بَعْضُ النَّبَاتِ فَاكِهَةٌ
+
+Sebagian tumbuhan adalah buah.
+
+Pembalikannya:
+
+بَعْضُ الْفَاكِهَةِ نَبَاتٌ
+
+Sebagian buah adalah tumbuhan.
+
+Dosen menjelaskan bahwa kedua qadhiyyah tetap benar.
+
+Contoh lain dalam bentuk qadhiyyah syarṭiyyah:
+
+قَدْ يَكُونُ إِنْ كُنْتَ أَزْهَرِيًّا كُنْتَ شَافِعِيًّا
+
+Bisa jadi, jika kamu mahasiswa Al-Azhar, kamu bermazhab Syafi'i.
+
+Pembalikannya:
+
+قَدْ يَكُونُ إِنْ كُنْتَ شَافِعِيًّا كُنْتَ أَزْهَرِيًّا
+
+Bisa jadi, jika kamu bermazhab Syafi'i, kamu mahasiswa Al-Azhar.
+
+Dosen menggunakan contoh tersebut untuk menjelaskan bahwa juz'iyyah mūjabah dibalik menjadi bentuk yang sama.
+
+Akan tetapi, sebagaimana dijelaskan sebelumnya, bagian yang tidak disebutkan tetap merupakan al-maskūt ‘anhu dan tidak boleh otomatis diberikan hukum kebalikan.
+
+49. Juz'iyyah Sālibah Tidak Mempunyai Al-‘Aks al-Mustawī
+
+Kaidah keempat:
+
+جُزْئِيَّةٌ سَالِبَةٌ لَا تَنْعَكِسُ
+
+Juz'iyyah sālibah tidak mempunyai pembalikan dalam al-‘aks al-mustawī.
+
+Contoh:
+
+بَعْضُ الْحَيَوَانِ لَيْسَ بِإِنْسَانٍ
+
+Sebagian hewan bukan manusia.
+
+Qadhiyyah ini benar.
+
+Apabila dibalik menjadi:
+
+بَعْضُ الْإِنْسَانِ لَيْسَ بِحَيَوَانٍ
+
+Sebagian manusia bukan hewan.
+
+Pernyataan tersebut salah.
+
+Sebab, manusia merupakan hewan.
+
+Dengan demikian, kebenaran tidak tetap terpelihara apabila juz'iyyah sālibah dibalik.
+
+Dosen menjelaskan bahwa alasan lainnya berkaitan dengan kemungkinan bahwa mawḍū‘ atau muqaddam dalam qadhiyyah asal bersifat lebih umum.
+
+Apabila dilakukan pembalikan, hasilnya dapat menimbulkan penafian terhadap sesuatu yang umum dari sesuatu yang khusus, padahal sesuatu yang khusus termasuk dalam cakupan sesuatu yang umum.
+
+Karena itu, juz'iyyah sālibah tidak mempunyai al-‘aks al-mustawī.
+
+Dosen kembali menegaskan bahwa satu-satunya ukuran utama untuk menentukan apakah pembalikan dapat diterima adalah tetap terpeliharanya kebenaran.
+
+============================================================
+BAGIAN VIII
+HUKUM AL-‘AKS PADA QADHIYYAH MUHMALAH DAN SYAKHṢIYYAH
+============================================================
+
+50. Qadhiyyah Muhmalah
+
+Dosen menjelaskan bahwa qadhiyyah muhmalah berada dalam kekuatan juz'iyyah.
+
+Karena itu, hukum pembalikannya mengikuti hukum juz'iyyah.
+
+Jika muhmalah bersifat mūjabah, pembalikannya mengikuti hukum juz'iyyah mūjabah, yaitu dibalik menjadi juz'iyyah mūjabah.
+
+Jika muhmalah bersifat sālibah, pembalikannya mengikuti hukum juz'iyyah sālibah, yaitu tidak mempunyai al-‘aks al-mustawī.
+
+Jadi, dalam penerapan al-‘aks, muhmalah tidak mempunyai hukum tersendiri yang terpisah dari kedudukannya dalam kekuatan juz'iyyah.
+
+51. Qadhiyyah Syakhṣiyyah
+
+Dosen menjelaskan bahwa qadhiyyah syakhṣiyyah memiliki pembahasan yang lebih terperinci.
+
+Hukumnya bergantung kepada apakah maḥmūl yang digunakan bersifat juz'ī atau kullī.
+
+Jika maḥmūl-nya juz'ī, qadhiyyah syakhṣiyyah dibalik dengan mempertahankan bentuknya.
+
+Contohnya:
+
+هَذَا زَيْدٌ
+
+Ini adalah Zayd.
+
+Pembalikannya:
+
+زَيْدٌ هَذَا
+
+Zayd adalah ini.
+
+Demikian pula bentuk negatifnya:
+
+لَيْسَ هَذَا بِزَيْدٍ
+
+Ini bukan Zayd.
+
+Dibalik menjadi:
+
+زَيْدٌ لَيْسَ بِهَذَا
+
+Zayd bukan ini.
+
+Dalam contoh tersebut, kualitas tetap sama dan tidak diperlukan pengubahan kuantitas karena qadhiyyah asal bersifat personal.
+
+Dosen menegaskan bahwa contoh ini hanya menggambarkan kemungkinan bentuk pembalikan dan bukan contoh yang paling banyak digunakan dalam penerapan ilmu.
+
+Adapun apabila maḥmūl-nya kullī, hukum pembalikan mengikuti kedudukan kulliyyah.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zayd berdiri.
+
+Kata قائم diperlakukan sebagai maḥmūl kullī.
+
+Apabila dibalik, hasilnya:
+
+بَعْضُ الْقَائِمِ زَيْدٌ
+
+Sebagian orang yang berdiri adalah Zayd.
+
+Jadi, qadhiyyah syakhṣiyyah mūjabah dengan maḥmūl kullī dibalik menjadi juz'iyyah mūjabah.
+
+Apabila qadhiyyah asal berbentuk negatif, contohnya:
+
+زَيْدٌ لَيْسَ بِقَاعِدٍ
+
+Zayd tidak duduk.
+
+Karena maḥmūl-nya kullī dan qadhiyyah asalnya sālibah, pembalikannya menjadi bentuk kulliyyah sālibah:
+
+لَا وَاحِدَ مِنَ الْقَاعِدِ بِزَيْدٍ
+
+Tidak seorang pun dari golongan yang duduk adalah Zayd.
+
+Dosen menjelaskan bahwa hal ini berkaitan dengan prinsip bahwa qadhiyyah syakhṣiyyah dengan maḥmūl kullī berada dalam kekuatan qadhiyyah kulliyyah.
+
+Dengan demikian, pengaturan hukum pembalikan qadhiyyah syakhṣiyyah mempunyai dua keadaan. Jika maḥmūl bersifat juz'ī, dibalik dalam bentuk yang sama. Jika maḥmūl bersifat kullī, hukumnya mengikuti hukum qadhiyyah kulliyyah.
+
+52. Pengulangan Hukum Al-‘Aks al-Mustawī
+
+Dosen kemudian mengulang seluruh hukum pembalikan.
+
+Qadhiyyah kulliyyah mūjabah dibalik menjadi juz'iyyah mūjabah.
+
+Qadhiyyah kulliyyah sālibah dibalik menjadi kulliyyah sālibah.
+
+Qadhiyyah juz'iyyah mūjabah dibalik menjadi juz'iyyah mūjabah.
+
+Qadhiyyah juz'iyyah sālibah tidak mempunyai pembalikan.
+
+Qadhiyyah muhmalah mengikuti hukum juz'iyyah.
+
+Qadhiyyah syakhṣiyyah mengikuti keadaan maḥmūl-nya. Jika maḥmūl juz'ī, dibalik dalam bentuk yang sama. Jika maḥmūl kullī, pembalikannya mengikuti hukum kulliyyah.
+
+Dosen juga menegaskan kembali bahwa pembahasan al-‘aks al-mustawī dalam qadhiyyah syarṭiyyah terutama diarahkan pada qadhiyyah muttaṣilah.
+
+Qadhiyyah munfaṣilah secara bentuk dapat mengalami pertukaran kedua alternatifnya, tetapi pertukaran tersebut tidak memberikan manfaat istidlāl yang dimaksud dalam al-‘aks al-mustawī.
+
+Contohnya:
+
+الْعَدَدُ إِمَّا زَوْجٌ أَوْ فَرْدٌ
+
+Bilangan berupa genap atau ganjil.
+
+Apabila urutannya dibalik menjadi:
+
+الْعَدَدُ إِمَّا فَرْدٌ أَوْ زَوْجٌ
+
+Bilangan berupa ganjil atau genap.
+
+Tidak ada hasil pembuktian baru karena tidak terdapat urutan alami yang memberikan manfaat dalam proses pertukaran.
+
+Karena itu, pembahasan pembalikan yang berguna diarahkan kepada qadhiyyah yang mempunyai susunan alami, terutama qadhiyyah ḥamliyyah dan muttaṣilah.
+
+============================================================
+BAGIAN IX
+CATATAN DOSEN TENTANG KEGUNAAN ILMU MANṬIQ DAN CARA BELAJARNYA
+============================================================
+
+53. Logika Tidak Hanya untuk Menghafal
+
+Dalam salah satu percakapan kelas, mahasiswa bertanya mengenai kegunaan manṭiq dalam kehidupan atau kegiatan ilmiah.
+
+Dosen menjelaskan bahwa mahasiswa pemula terkadang belum merasakan manfaat manṭiq.
+
+Manfaatnya lebih jelas dirasakan oleh orang yang telah mendalami manṭiq atau orang yang telah mendalami ilmu-ilmu lainnya.
+
+Setelah seseorang memahami manṭiq, ia diharapkan mampu menjaga ketepatan perkataan, mengetahui batasan setiap istilah, dan menyusun perkataan secara lebih terukur.
+
+Dosen menjelaskan bahwa satu kata mempunyai makna dan fungsi tertentu. Karena itu, ketika berbicara atau menulis, seseorang perlu memperhatikan setiap kata yang digunakannya.
+
+Beliau memberikan gambaran mengenai pembahasan definisi.
+
+Terkadang ketika menjelaskan suatu definisi, dosen sengaja menghapus salah satu kata dari definisi tersebut karena kata tersebut berasal dari lafaz yang sedang didefinisikan.
+
+Hal tersebut berkaitan dengan aturan dalam pembahasan ta‘rīf, yaitu kehati-hatian agar definisi tidak menggunakan lafaz turunan dari sesuatu yang sedang didefinisikan.
+
+Menurut dosen, hal-hal seperti itu bukan sesuatu yang muncul tanpa alasan, melainkan hasil dari pembelajaran manṭiq.
+
+Beliau juga menghubungkan manṭiq dengan ilmu hadis, tafsir, dan ilmu-ilmu lainnya. Dosen menyebut bahwa para ulama dalam ilmu hadis, tafsir, dan bidang lainnya mempelajari manṭiq.
+
+Dalam percakapan tersebut, beliau menyampaikan ungkapan:
+
+مَنْ لَا عِلْمَ لَهُ بِالْمَنْطِقِ فَلَا ثِقَةَ بِعِلْمِهِ
+
+Ungkapan tersebut disampaikan sebagai penekanan mengenai pentingnya manṭiq dalam menjaga ketepatan berpikir ilmiah.
+
+Dosen juga menyebut bahwa hasil pembelajaran manṭiq harus dibuktikan melalui praktik, bukan sekadar klaim bahwa seseorang telah mempelajarinya.
+
+54. Hubungan Manṭiq dengan Ketelitian Berbahasa dan Berpikir
+
+Menurut penjelasan dosen, buah dari pembelajaran manṭiq adalah kemampuan seseorang untuk menghindari kesalahan.
+
+Ia dapat menggunakan kata-kata secara tepat, mengetahui pembatasan yang diperlukan, serta memahami kapan suatu pernyataan berlaku secara umum dan kapan hanya berlaku secara khusus.
+
+Hal ini berhubungan dengan pembahasan tentang al-a‘amm dan al-akhaṣṣ.
+
+Kesalahan dalam menggunakan sesuatu yang lebih umum atau lebih khusus dapat mengakibatkan kesalahan dalam penetapan suatu kesimpulan.
+
+Dosen menegaskan bahwa semua ini bukan hanya teori. Manṭiq harus menghasilkan ketelitian dalam berbicara, menulis, menyusun definisi, dan membangun argumentasi.
+
+55. Rencana Membahas Al-Muwajjihāt
+
+Dalam percakapan kelas, mahasiswa meminta dosen membahas al-muwajjihāt atau qadhiyyah bermodalitas.
+
+Dosen menyatakan bahwa beliau tidak keberatan memberikan gambaran mengenai al-muwajjihāt, tetapi pembahasan tersebut berada di luar kitab, di luar materi ujian, dan di luar kurikulum utama.
+
+Beliau terlebih dahulu ingin menyelesaikan kewajiban pembahasan kitab serta mengadakan pengulangan atas materi yang telah dipelajari.
+
+Setelah itu, apabila mahasiswa masih menginginkan pembahasan al-muwajjihāt, beliau bersedia memberikan pengantar, tetapi bukan penjelasan lengkap.
+
+Dosen juga menekankan bahwa pelaksanaan pengulangan dan penyelesaian materi wajib harus didahulukan sebelum memasuki pembahasan tambahan.
+
+56. Catatan Percakapan mengenai Mazhab
+
+Dalam percakapan setelah kelas, dosen menanyakan mazhab yang dipelajari oleh sejumlah mahasiswa.
+
+Dosen menanyakan siapa yang bermazhab Hanafi, Maliki, Syafi'i, dan Hanbali.
+
+Seorang mahasiswa menyampaikan bahwa dirinya berasal dari Nigeria dan mengikuti mazhab Hanbali. Dosen kemudian bertanya apakah mazhab Hanbali juga dipelajari di Nigeria.
+
+Dalam percakapan itu muncul istilah Wahhabi. Dosen menegaskan bahwa Wahhabi bukan salah satu dari empat mazhab fikih.
+
+Percakapan tersebut kemudian berlanjut kepada pembagian hukum menurut Hanafiyah, khususnya perbedaan antara farḍ dan wājib.
+
+Dosen menanyakan kepada mahasiswa yang mengikuti mazhab Hanafi mengenai asal pembagian tersebut dan apa perbedaan antara farḍ dan wājib.
+
+Namun, bagian percakapan ini tidak berkembang menjadi penjelasan fikih yang terperinci. Karena itu, tidak terdapat uraian lengkap mengenai perbedaan farḍ dan wājib dalam transkrip.
+
+============================================================
+BAGIAN X
+AL-ASHKĀL AL-MANṬIQIYYAH (الأشكال المنطقية)
+============================================================
+
+57. Pengantar Pembahasan Empat Bentuk Qiyās
+
+Dalam rangkaian perkuliahan berikutnya, dosen menyampaikan bahwa salah satu pembahasan terpenting dan paling tinggi kedudukannya dalam manṭiq adalah al-ashkāl al-manṭiqiyyah.
+
+Beliau memulai dengan meminta mahasiswa mengingat definisi al-syakl (الشكل).
+
+Definisinya adalah:
+
+الشَّكْلُ هُوَ الْهَيْئَةُ الْحَاصِلَةُ مِنْ وَضْعِ الْحَدِّ الْأَوْسَطِ بَيْنَ الْحَدِّ الْأَصْغَرِ وَالْحَدِّ الْأَكْبَرِ فِي الْقِيَاسِ
+
+Syakl adalah bentuk atau susunan yang terbentuk dari penempatan ḥadd awsaṭ di antara ḥadd aṣghar dan ḥadd akbar dalam qiyās.
+
+Untuk memahami definisi tersebut, dosen mengingatkan kembali susunan dasar qiyās.
+
+Setiap qiyās terdiri atas dua muqaddimah atau dua premis. Dari dua premis tersebut diperoleh satu natījah atau kesimpulan.
+
+Setiap muqaddimah tersusun dari dua ḥadd atau istilah.
+
+Dalam qiyās harus terdapat tiga ḥadd, yaitu ḥadd aṣghar, ḥadd akbar, dan ḥadd awsaṭ.
+
+Ḥadd awsaṭ merupakan istilah yang berulang pada kedua premis dan mempunyai fungsi menghubungkan ḥadd aṣghar dengan ḥadd akbar.
+
+Disebut ḥadd awsaṭ karena posisinya menjadi penghubung antara kedua ḥadd lainnya.
+
+Ḥadd aṣghar dan ḥadd akbar tidak langsung mempunyai hubungan dalam susunan premis tanpa adanya ḥadd awsaṭ sebagai perantara.
+
+Dosen menjelaskan bahwa penempatan ḥadd awsaṭ di antara dua ḥadd lainnya dapat menghasilkan beberapa kemungkinan susunan.
+
+Setiap kemungkinan susunan tersebut dinamakan syakl.
+
+58. Mengapa Bentuk Qiyās Hanya Empat?
+
+Dosen bertanya mengapa jumlah bentuk atau syakl dalam qiyās hanya empat.
+
+Beliau menjelaskan bahwa jawabannya berkaitan dengan kemungkinan penempatan ḥadd awsaṭ terhadap ḥadd aṣghar dan ḥadd akbar.
+
+Ḥadd awsaṭ dapat menempati posisi sebagai maḥmūl atau mawḍū‘ dalam masing-masing premis.
+
+Karena terdapat dua kemungkinan kedudukan dalam premis ṣugrā dan dua kemungkinan kedudukan dalam premis kubrā, diperoleh empat susunan yang mungkin.
+
+Dengan demikian, empat syakl bukan merupakan pembagian yang dibuat secara sembarangan, tetapi merupakan hasil dari pembatasan kemungkinan penempatan ḥadd awsaṭ.
+
+Dosen menjelaskan bahwa jika pembagiannya hanya tiga, berarti ada satu kemungkinan susunan yang belum dimasukkan. Sebaliknya, jika jumlahnya lima, berarti terdapat susunan yang tidak mempunyai dasar dalam kemungkinan penempatan tersebut.
+
+Karena itu, pembagiannya merupakan pembagian rasional yang lengkap.
+
+59. Syakl Pertama
+
+Definisi syakl pertama adalah:
+
+مَا كَانَ الْحَدُّ الْأَوْسَطُ فِيهِ مَحْمُولًا فِي الصُّغْرَى مَوْضُوعًا فِي الْكُبْرَى
+
+Syakl pertama adalah qiyās yang ḥadd awsaṭ-nya menjadi maḥmūl dalam muqaddimah ṣugrā dan menjadi mawḍū‘ dalam muqaddimah kubrā.
+
+Dalam bentuk ini, ḥadd awsaṭ menghubungkan kedua premis secara langsung.
+
+Dosen menyebut bahwa susunan ini mempunyai pola yang alami karena posisi ḥadd awsaṭ pada premis pertama secara langsung berhubungan dengan posisi ḥadd awsaṭ pada premis kedua.
+
+Dengan kata lain, ḥadd awsaṭ menjadi maḥmūl dalam ṣugrā, kemudian menjadi mawḍū‘ dalam kubrā.
+
+60. Syakl Kedua
+
+Syakl kedua adalah bentuk ketika ḥadd awsaṭ menjadi maḥmūl dalam kedua premis.
+
+Dosen menjelaskan bahwa penomoran syakl kedua berkaitan dengan hubungannya dengan syakl pertama.
+
+Syakl pertama dan syakl kedua sama-sama mempertahankan kedudukan tertentu pada muqaddimah ṣugrā. Karena muqaddimah ṣugrā dipandang sebagai bagian yang lebih utama dalam susunan argumentasi, syakl kedua ditempatkan setelah syakl pertama.
+
+Dosen menyebut muqaddimah ṣugrā sebagai أشرف المقدمات, yaitu premis yang memiliki kedudukan istimewa dalam susunan yang sedang dibicarakan.
+
+Karena terdapat kesamaan dengan syakl pertama dalam sisi muqaddimah ṣugrā, syakl kedua mendapatkan urutan setelahnya.
+
+61. Syakl Ketiga
+
+Syakl ketiga adalah bentuk ketika ḥadd awsaṭ menjadi mawḍū‘ dalam kedua premis.
+
+Dosen menjelaskan bahwa penomoran syakl ketiga didasarkan pada kedudukannya yang mempunyai kesamaan dengan syakl pertama dari sisi muqaddimah kubrā.
+
+Karena kesamaan tersebut berada pada premis kubrā, syakl ini ditempatkan sebagai syakl ketiga.
+
+62. Syakl Keempat
+
+Syakl keempat merupakan bentuk ketika ḥadd awsaṭ menjadi mawḍū‘ dalam ṣugrā dan menjadi maḥmūl dalam kubrā.
+
+Dosen menyebut bentuk ini sebagai bentuk yang paling jauh atau paling tidak alami dibandingkan bentuk-bentuk sebelumnya.
+
+Beliau menyebut al-Imam al-Ghazālī dan sebagian ahli manṭiq ketika menjelaskan bahwa bentuk keempat diperlakukan secara berbeda oleh sebagian ahli manṭiq.
+
+Akan tetapi, redaksi transkrip pada bagian tersebut kurang jelas sehingga tidak dapat dipastikan secara mutlak apakah yang dimaksud adalah tidak mengakui, tidak mempertimbangkan, atau tidak menggunakan syakl keempat dalam kerangka tertentu.
+
+63. Perbedaan Empat Syakl Berdasarkan Posisi Ḥadd Awsaṭ
+
+Setelah menjelaskan empat bentuk tersebut, dosen kembali mengulang definisinya.
+
+Syakl pertama: ḥadd awsaṭ menjadi maḥmūl dalam ṣugrā dan mawḍū‘ dalam kubrā.
+
+Syakl kedua: ḥadd awsaṭ menjadi maḥmūl dalam kedua premis.
+
+Syakl ketiga: ḥadd awsaṭ menjadi mawḍū‘ dalam kedua premis.
+
+Syakl keempat: ḥadd awsaṭ menjadi mawḍū‘ dalam ṣugrā dan maḥmūl dalam kubrā.
+
+Dengan demikian, empat syakl berasal dari empat kemungkinan susunan.
+
+Dosen menegaskan kembali bahwa alasan jumlahnya terbatas pada empat adalah karena hanya terdapat empat kemungkinan penempatan ḥadd awsaṭ di antara ḥadd aṣghar dan ḥadd akbar.
+
+64. Cara Membedakan Ḥadd Aṣghar, Ḥadd Akbar, dan Ḥadd Awsaṭ
+
+Seorang mahasiswa bertanya bagaimana membedakan ketiga ḥadd tersebut.
+
+Dosen menjawab bahwa ḥadd awsaṭ adalah unsur yang berulang dalam kedua muqaddimah.
+
+Ia menjadi penghubung antara dua ḥadd lainnya.
+
+Ḥadd aṣghar dan ḥadd akbar merupakan dua istilah yang dihubungkan oleh ḥadd awsaṭ.
+
+Karena ḥadd awsaṭ muncul pada kedua premis, ia mempunyai posisi khusus dalam susunan qiyās.
+
+Dosen juga menjelaskan bahwa ḥadd awsaṭ tidak terdapat dalam natījah. Ia hanya berfungsi sebagai penghubung dalam kedua premis.
+
+Dengan demikian, apabila ingin menemukan ḥadd awsaṭ, carilah istilah yang berulang di kedua premis.
+
+65. Penandaan Huruf dalam Susunan Qiyās
+
+Dosen mengingatkan mahasiswa mengenai simbol yang digunakan untuk menandai ketiga ḥadd.
+
+Ḥadd aṣghar dilambangkan dengan huruf:
+
+أ
+
+Ḥadd awsaṭ dilambangkan dengan huruf:
+
+ب
+
+Ḥadd akbar dilambangkan dengan huruf:
+
+ج
+
+Dengan menggunakan simbol tersebut, mahasiswa dapat mengenali susunan qiyās dan menentukan syakl-nya.
+
+Dosen mengingatkan bahwa ḥadd awsaṭ harus benar-benar menjadi unsur yang sama dalam kedua premis. Ia tidak boleh diganti dengan istilah lain sehingga struktur penghubungnya hilang.
+
+Beliau memberikan latihan dengan susunan huruf dan meminta mahasiswa menentukan termasuk syakl yang mana.
+
+Ketika terdapat susunan yang tidak memperlihatkan penempatan ḥadd awsaṭ sebagaimana mestinya, dosen mengingatkan bahwa susunan tersebut tidak dapat dinilai sebagai bentuk qiyās yang benar.
+
+Dosen kembali menegaskan bahwa yang terpenting adalah mengenali posisi ḥadd awsaṭ dan memastikan bahwa istilah tersebut berulang dengan tepat dalam kedua premis.
+
+============================================================
+BAGIAN XI
+AL-ḌURŪB (الضروب) DAN ENAM BELAS KEMUNGKINAN SUSUNAN PREMIS
+============================================================
+
+66. Pengertian Al-Ḍarb
+
+Setelah menyelesaikan pembahasan empat syakl, dosen beralih kepada istilah al-ḍarb (الضرب).
+
+Beliau menjelaskan bahwa al-ḍarb merupakan salah satu bentuk susunan yang menentukan cara suatu qiyās menghasilkan kesimpulan.
+
+Definisi yang disampaikan adalah:
+
+الضَّرْبُ هُوَ الْهَيْئَةُ الْحَاصِلَةُ مِنْ وَضْعِ الْكَمِّ وَالْكَيْفِ فِي الْقِيَاسِ
+
+Ḍarb adalah bentuk atau susunan yang terbentuk dari penempatan kuantitas dan kualitas dalam qiyās.
+
+Al-kamm adalah kuantitas qadhiyyah, yaitu kulliyyah atau juz'iyyah.
+
+Al-kayf adalah kualitas qadhiyyah, yaitu mūjabah atau sālibah.
+
+Dengan demikian, al-ḍarb berkaitan dengan bentuk kedua premis berdasarkan kuantitas dan kualitasnya.
+
+67. Empat Bentuk Dasar Qadhiyyah
+
+Dosen mengingatkan kembali bahwa qadhiyyah ḥamliyyah mempunyai empat bentuk berdasarkan al-kamm dan al-kayf.
+
+Pertama, kulliyyah mūjabah.
+
+Kedua, kulliyyah sālibah.
+
+Ketiga, juz'iyyah mūjabah.
+
+Keempat, juz'iyyah sālibah.
+
+Keempat bentuk tersebut menjadi dasar penyusunan al-ḍurūb dalam qiyās.
+
+Setiap premis mempunyai kemungkinan berupa salah satu dari empat bentuk tersebut.
+
+Karena qiyās terdiri atas dua premis, maka setiap bentuk premis pertama dapat digabungkan dengan empat kemungkinan bentuk premis kedua.
+
+Dengan demikian, terdapat:
+
+4 × 4 = 16
+
+Enam belas kemungkinan susunan al-ḍurūb.
+
+68. Mengapa Terdapat Enam Belas Ḍarb?
+
+Dosen menjelaskan bahwa jumlah enam belas berasal dari penggabungan empat kemungkinan pada muqaddimah ṣugrā dengan empat kemungkinan pada muqaddimah kubrā.
+
+Jika muqaddimah ṣugrā berupa kulliyyah mūjabah, muqaddimah kubrā dapat berupa salah satu dari empat bentuk.
+
+Jika muqaddimah ṣugrā berupa kulliyyah sālibah, muqaddimah kubrā juga dapat berupa salah satu dari empat bentuk.
+
+Hal yang sama berlaku ketika muqaddimah ṣugrā berupa juz'iyyah mūjabah atau juz'iyyah sālibah.
+
+Masing-masing dari empat bentuk premis pertama dipasangkan dengan empat bentuk premis kedua.
+
+Karena itu, keseluruhan kemungkinan adalah enam belas.
+
+Dosen menegaskan bahwa pembagian tersebut merupakan pembagian yang lengkap berdasarkan kuantitas dan kualitas kedua premis.
+
+69. Kumpulan Enam Belas Kemungkinan
+
+Dalam penjelasan kelas, dosen menyusun kemungkinan al-ḍurūb berdasarkan jenis muqaddimah ṣugrā.
+
+Jika muqaddimah ṣugrā berupa kulliyyah mūjabah, maka muqaddimah kubrā dapat berupa kulliyyah mūjabah, kulliyyah sālibah, juz'iyyah mūjabah, atau juz'iyyah sālibah.
+
+Jika muqaddimah ṣugrā berupa kulliyyah sālibah, maka muqaddimah kubrā juga dapat berupa empat bentuk tersebut.
+
+Jika muqaddimah ṣugrā berupa juz'iyyah mūjabah, maka muqaddimah kubrā dapat berupa empat bentuk tersebut pula.
+
+Jika muqaddimah ṣugrā berupa juz'iyyah sālibah, muqaddimah kubrā juga mempunyai empat kemungkinan yang sama.
+
+Dengan demikian, terdapat empat kelompok, dan setiap kelompok memiliki empat kombinasi.
+
+Keseluruhannya berjumlah enam belas ḍarb.
+
+Dosen mengingatkan bahwa keenam belas ḍarb ini merupakan jumlah kemungkinan secara umum. Belum tentu setiap ḍarb menghasilkan kesimpulan yang benar dalam setiap syakl.
+
+70. Ketentuan Umum Mengenai Natījah
+
+Dalam pembahasan al-ḍurūb, dosen mengingatkan dua kaidah penting mengenai natījah.
+
+Pertama, apabila terdapat muqaddimah sālibah dalam susunan qiyās, natījah harus berbentuk sālibah.
+
+Kedua, apabila terdapat muqaddimah juz'iyyah, natījah harus berbentuk juz'iyyah.
+
+Dosen menjelaskan bahwa natījah mengikuti kualitas dan kuantitas yang paling membatasi dari kedua premis.
+
+Sebagai contoh, kulliyyah mūjabah dengan kulliyyah mūjabah dapat menghasilkan kulliyyah mūjabah.
+
+Kulliyyah mūjabah dengan kulliyyah sālibah menghasilkan kesimpulan negatif.
+
+Kombinasi yang memuat juz'iyyah tidak boleh menghasilkan kesimpulan kulliyyah.
+
+Namun, dosen menegaskan bahwa kaidah umum mengenai hasil kesimpulan belum cukup untuk menentukan apakah suatu ḍarb benar-benar produktif. Masih harus diperhatikan syakl dan syarat-syarat produksinya.
+
+71. Perbedaan Al-Ḍarb al-Muntij dan Al-Ḍarb al-‘Aqīm
+
+Dosen membedakan antara:
+
+الضَّرْبُ الْمُنْتِجُ
+
+Ḍarb yang produktif atau menghasilkan natījah.
+
+Dan:
+
+الضَّرْبُ الْعَقِيمُ
+
+Ḍarb yang tidak produktif atau tidak menghasilkan natījah.
+
+Beliau menjelaskan bahwa suatu kombinasi premis dapat produktif pada satu syakl, tetapi tidak produktif pada syakl lainnya.
+
+Artinya, sebuah kombinasi kulliyyah mūjabah dan kulliyyah sālibah tidak otomatis produktif dalam semua bentuk qiyās.
+
+Produktivitasnya bergantung kepada definisi syakl dan syarat-syarat produksi yang berlaku pada syakl tersebut.
+
+Ada pula sebagian ḍarb yang produktif dalam beberapa syakl.
+
+Karena itu, mahasiswa tidak boleh hanya menghafal kombinasi kuantitas dan kualitas premis, tetapi harus memperhatikan kedudukan ḥadd awsaṭ serta syarat produksi.
+
+============================================================
+BAGIAN XII
+SYAKL PERTAMA DAN SYARAT PRODUKSINYA
+============================================================
+
+72. Syarat Produksi Syakl Pertama
+
+Setelah menjelaskan pengertian syakl dan ḍarb, dosen mengarahkan pembahasan kepada syakl pertama.
+
+Sebagaimana telah dijelaskan, syakl pertama adalah:
+
+مَا كَانَ الْحَدُّ الْأَوْسَطُ فِيهِ مَحْمُولًا فِي الصُّغْرَى مَوْضُوعًا فِي الْكُبْرَى
+
+Ḥadd awsaṭ menjadi maḥmūl pada premis ṣugrā dan mawḍū‘ pada premis kubrā.
+
+Dosen menjelaskan bahwa agar suatu qiyās produktif dalam syakl pertama, terdapat dua syarat.
+
+Pertama:
+
+إِيجَابُ الصُّغْرَى
+
+Muqaddimah ṣugrā harus mūjabah.
+
+Kedua:
+
+كُلِّيَّةُ الْكُبْرَى
+
+Muqaddimah kubrā harus kulliyyah.
+
+Jadi, setiap qiyās yang menggunakan syakl pertama harus memenuhi dua ketentuan tersebut.
+
+Dosen mengingatkan agar mahasiswa memperhatikan dua hal setiap kali menilai qiyās.
+
+Pertama, definisi syakl.
+
+Kedua, syarat produksi syakl.
+
+Seseorang tidak boleh langsung menilai suatu qiyās produktif hanya karena kedua premisnya tampak benar. Ia harus memeriksa apakah susunan ḥadd awsaṭ sesuai dengan definisi syakl dan apakah kedua premis memenuhi persyaratan produksinya.
+
+73. Empat Ḍarb Produktif dalam Syakl Pertama
+
+Dari enam belas kemungkinan al-ḍurūb, hanya empat yang produktif dalam syakl pertama menurut penjelasan dosen.
+
+Keempatnya adalah sebagai berikut.
+
+Pertama, kulliyyah mūjabah pada ṣugrā dan kulliyyah mūjabah pada kubrā.
+
+Kombinasi ini menghasilkan kulliyyah mūjabah.
+
+Kedua, kulliyyah mūjabah pada ṣugrā dan kulliyyah sālibah pada kubrā.
+
+Kombinasi ini menghasilkan kulliyyah sālibah.
+
+Ketiga, juz'iyyah mūjabah pada ṣugrā dan kulliyyah mūjabah pada kubrā.
+
+Kombinasi ini menghasilkan juz'iyyah mūjabah.
+
+Keempat, juz'iyyah mūjabah pada ṣugrā dan kulliyyah sālibah pada kubrā.
+
+Kombinasi ini menghasilkan juz'iyyah sālibah.
+
+Keempat kombinasi tersebut merupakan bentuk-bentuk produktif syakl pertama.
+
+Kombinasi lainnya yang tidak memenuhi syarat produksi syakl pertama disebut ḍarb ‘aqīm.
+
+74. Keistimewaan Syakl Pertama
+
+Dosen menjelaskan bahwa syakl pertama mempunyai beberapa keistimewaan yang tidak terdapat pada seluruh syakl lainnya.
+
+Pertama, syakl pertama merupakan satu-satunya syakl yang dapat menghasilkan natījah kulliyyah mūjabah.
+
+Tidak ada syakl lain yang memberikan hasil universal afirmatif sebagaimana syakl pertama.
+
+Kedua, syakl pertama merupakan satu-satunya syakl yang menghasilkan keempat bentuk natījah dalam pembagian qadhiyyah maḥṣūrah.
+
+Keempat bentuk tersebut adalah kulliyyah mūjabah, kulliyyah sālibah, juz'iyyah mūjabah, dan juz'iyyah sālibah.
+
+Syakl pertama dapat menghasilkan keempat bentuk kesimpulan tersebut melalui empat ḍarb produktifnya.
+
+Karena itulah dosen menyebut syakl pertama sebagai syakl yang paling kuat atau paling benar di antara bentuk-bentuk lainnya.
+
+75. Mengapa Syakl Pertama Lebih Kuat?
+
+Dosen menjelaskan bahwa keistimewaan syakl pertama terletak pada susunan ḥadd awsaṭ.
+
+Dalam syakl pertama, ḥadd awsaṭ menjadi maḥmūl dalam ṣugrā dan mawḍū‘ dalam kubrā.
+
+Karena itu, hubungan antara ḥadd aṣghar, ḥadd awsaṭ, dan ḥadd akbar terbentuk secara alami.
+
+Ḥadd aṣghar masuk dalam cakupan ḥadd awsaṭ, sedangkan ḥadd awsaṭ masuk dalam cakupan ḥadd akbar.
+
+Dengan demikian, ḥadd aṣghar dapat dimasukkan ke dalam cakupan ḥadd akbar melalui perantaraan ḥadd awsaṭ.
+
+Inilah yang membuat proses produksi dalam syakl pertama dinilai lebih jelas dan lebih alami.
+
+Dosen juga menyampaikan bahwa banyak argumentasi rasional mengenai persoalan akidah dalam Al-Qur'an disampaikan dalam bentuk qiyās manṭiqī, dan kebanyakannya menggunakan syakl pertama.
+
+Beliau menegaskan bahwa syakl pertama dijadikan ukuran atau standar untuk menguji kebenaran syakl lainnya.
+
+Apabila seseorang ingin membuktikan bahwa syakl kedua, ketiga, atau keempat benar, susunannya dapat dikembalikan kepada syakl pertama.
+
+Dengan demikian, syakl pertama berfungsi sebagai standar pengukuran terhadap bentuk-bentuk qiyās lainnya.
+
+76. Hubungan Syakl Pertama dengan Syakl Lainnya
+
+Dosen kembali mengingatkan bahwa setiap qiyās harus diperiksa melalui dua hal, yaitu definisi syakl dan syarat produksi.
+
+Apabila ingin mengetahui apakah bentuk syakl kedua, ketiga, atau keempat benar, dosen menyatakan bahwa bentuk-bentuk tersebut dikembalikan kepada syakl pertama.
+
+Hal ini karena syakl pertama memiliki bentuk produksi yang paling langsung dan jelas.
+
+Dengan demikian, syakl pertama menjadi mi‘yār atau ukuran bagi penilaian bentuk syakl lainnya.
+
+============================================================
+BAGIAN XIII
+CONTOH PENERAPAN SYAKL PERTAMA DAN PEMERIKSAAN KEBENARAN QIYĀS
+============================================================
+
+77. Contoh Pertama: Kulliyyah Mūjabah dengan Kulliyyah Mūjabah
+
+Dosen meminta mahasiswa memberikan contoh untuk kombinasi pertama.
+
+Bentuknya adalah:
+
+كُلِّيَّةٌ مُوجَبَةٌ + كُلِّيَّةٌ مُوجَبَةٌ
+
+Natījah-nya:
+
+كُلِّيَّةٌ مُوجَبَةٌ
+
+Contoh yang diberikan:
+
+كُلُّ حَدِيدٍ مَعْدِنٌ
+
+Setiap besi adalah logam.
+
+Dan:
+
+كُلُّ مَعْدِنٍ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+Setiap logam memuai karena panas.
+
+Kesimpulannya:
+
+كُلُّ حَدِيدٍ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+Setiap besi memuai karena panas.
+
+Dosen menjelaskan bahwa ḥadd awsaṭ dalam contoh ini adalah معدن.
+
+Dalam premis pertama, معدن menjadi maḥmūl.
+
+Dalam premis kedua, معدن menjadi mawḍū‘.
+
+Karena kedua premis sesuai dengan definisi syakl pertama dan memenuhi syarat produksinya, natījah dapat dihasilkan.
+
+78. Contoh Kedua: Kulliyyah Mūjabah dengan Kulliyyah Sālibah
+
+Kombinasi kedua adalah:
+
+كُلِّيَّةٌ مُوجَبَةٌ + كُلِّيَّةٌ سَالِبَةٌ
+
+Hasilnya adalah kulliyyah sālibah.
+
+Contoh:
+
+كُلُّ حَدِيدٍ مَعْدِنٌ
+
+Setiap besi adalah logam.
+
+Dan:
+
+لَا شَيْءَ مِنَ الْمَعْدِنِ بِخَشَبٍ
+
+Tidak ada logam yang merupakan kayu.
+
+Natījah:
+
+لَا شَيْءَ مِنَ الْحَدِيدِ بِخَشَبٍ
+
+Tidak ada besi yang merupakan kayu.
+
+Dosen juga mengingatkan bahwa bentuk negasi universal dapat dinyatakan dengan beberapa ṣūrah dalam pembahasan qadhiyyah ḥamliyyah, termasuk penggunaan لا واحد dan لا شيء.
+
+79. Contoh Ketiga: Juz'iyyah Mūjabah dengan Kulliyyah Mūjabah
+
+Kombinasi ketiga adalah:
+
+جُزْئِيَّةٌ مُوجَبَةٌ + كُلِّيَّةٌ مُوجَبَةٌ
+
+Natījah-nya berupa juz'iyyah mūjabah.
+
+Dosen meminta mahasiswa memberikan contoh.
+
+Contoh:
+
+بَعْضُ الْمَعْدِنِ حَدِيدٌ
+
+Sebagian logam adalah besi.
+
+Dan:
+
+كُلُّ حَدِيدٍ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+Setiap besi memuai karena panas.
+
+Natījah:
+
+بَعْضُ الْمَعْدِنِ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+Sebagian logam memuai karena panas.
+
+Dosen mengingatkan bahwa penyusunan contoh harus memperhatikan tiga ḥadd.
+
+Qiyās tidak cukup hanya mempunyai dua istilah yang berulang. Harus terdapat ḥadd aṣghar, ḥadd akbar, dan ḥadd awsaṭ.
+
+Ḥadd awsaṭ berfungsi menghubungkan kedua premis dan tidak boleh muncul sebagai unsur yang sama dalam natījah.
+
+Dalam contoh tersebut, besi menjadi penghubung antara logam dan sesuatu yang memuai karena panas.
+
+80. Contoh Keempat: Juz'iyyah Mūjabah dengan Kulliyyah Sālibah
+
+Kombinasi keempat adalah:
+
+جُزْئِيَّةٌ مُوجَبَةٌ + كُلِّيَّةٌ سَالِبَةٌ
+
+Natījah-nya berupa juz'iyyah sālibah.
+
+Contoh yang diberikan dalam pembelajaran adalah:
+
+بَعْضُ الْمَعْدِنِ حَدِيدٌ
+
+Sebagian logam adalah besi.
+
+Dan:
+
+لَا وَاحِدَ مِنَ الْحَدِيدِ بِخَشَبٍ
+
+Tidak satu pun besi merupakan kayu.
+
+Natījah:
+
+بَعْضُ الْمَعْدِنِ لَيْسَ بِخَشَبٍ
+
+Sebagian logam bukan kayu.
+
+Dosen menggunakan contoh ini untuk menjelaskan bahwa kombinasi premis tersebut menghasilkan kesimpulan juz'iyyah sālibah.
+
+81. Membedakan Kebenaran Bentuk dan Kebenaran Materi
+
+Dalam proses latihan, dosen berulang kali mengingatkan bahwa keberhasilan suatu qiyās tidak hanya bergantung pada bentuk susunannya.
+
+Ada dua aspek yang harus diperhatikan.
+
+Pertama, kebenaran bentuk atau struktur qiyās.
+
+Kedua, kebenaran materi atau isi premis yang digunakan.
+
+Suatu susunan dapat memenuhi bentuk syakl tertentu, tetapi jika materi atau premisnya tidak benar, maka hasil akhirnya juga tidak dapat diterima.
+
+Dosen menggunakan beberapa contoh yang diajukan mahasiswa untuk menunjukkan bahwa kesalahan dapat terjadi karena bentuk qiyās maupun karena materinya.
+
+Dalam salah satu contoh, mahasiswa menyusun qiyās menggunakan kata besi, logam, dan sesuatu yang memuai karena panas.
+
+Dosen menunjukkan bahwa ada susunan yang tidak termasuk syakl pertama karena posisi ḥadd awsaṭ tidak sesuai dengan definisinya.
+
+Dalam contoh lain, terdapat penggunaan istilah yang hanya menghasilkan dua ḥadd, bukan tiga ḥadd yang diperlukan.
+
+Dosen menegaskan bahwa setiap qiyās harus mempunyai tiga ḥadd yang berbeda secara fungsi.
+
+Jika susunannya hanya mempunyai dua istilah, maka penghubung antara kedua premis tidak terbentuk dengan benar.
+
+82. Contoh Mengenai Mahasiswa yang Hadir dan Orang yang Rajin
+
+Dosen mengajak mahasiswa membuat contoh lain menggunakan istilah mahasiswa, orang yang hadir, dan orang yang rajin.
+
+Contoh yang dibicarakan meliputi pernyataan bahwa sebagian mahasiswa hadir, dan bahwa semua orang yang hadir rajin.
+
+Dari kedua premis tersebut dapat dibuat kesimpulan bahwa sebagian mahasiswa rajin.
+
+Bentuknya:
+
+بَعْضُ الطُّلَّابِ حَاضِرُونَ
+
+Sebagian mahasiswa hadir.
+
+كُلُّ الْحَاضِرِينَ مُجْتَهِدُونَ
+
+Semua orang yang hadir rajin.
+
+بَعْضُ الطُّلَّابِ مُجْتَهِدُونَ
+
+Sebagian mahasiswa rajin.
+
+Dosen juga mengingatkan bahwa istilah yang digunakan tidak boleh menjadi sinonim yang menyebabkan dua ḥadd berbeda kehilangan fungsi pembedaannya.
+
+Dalam transkrip terdapat bagian percakapan yang kurang jelas mengenai kata الحاضرون dan الطلاب. Akan tetapi, substansi koreksi dosen adalah bahwa setiap contoh harus benar-benar mempunyai susunan tiga ḥadd dan tidak boleh membentuk qiyās yang kehilangan fungsi ḥadd awsaṭ.
+
+83. Kaidah Mengenai Istighrāq Al-Ḥadd
+
+Dalam memberikan koreksi terhadap beberapa contoh, dosen kembali mengingatkan kaidah umum qiyās:
+
+لَا يُسْتَغْرَقُ حَدٌّ فِي النَّتِيجَةِ إِذَا لَمْ يَكُنْ مُسْتَغْرَقًا فِي الْمُقَدِّمَةِ الَّتِي وَرَدَ فِيهَا
+
+Suatu ḥadd tidak boleh menjadi mustaghrāq dalam natījah apabila sebelumnya tidak mustaghrāq dalam premis tempat ia disebutkan.
+
+Dosen menjelaskan bahwa aturan tersebut harus diperhatikan agar kesimpulan tidak memberikan cakupan yang lebih luas daripada premis yang mendukungnya.
+
+Karena itu, ketika memeriksa contoh qiyās, mahasiswa harus memperhatikan bukan hanya posisi ḥadd awsaṭ, tetapi juga hubungan cakupan dan istighrāq dari masing-masing istilah.
+
+84. Perbedaan Antara Bentuk yang Produktif dan Materi yang Benar
+
+Dosen kembali menegaskan bahwa sebuah contoh harus memenuhi dua hal.
+
+Pertama, bentuknya harus benar. Artinya, susunan ḥadd aṣghar, ḥadd awsaṭ, dan ḥadd akbar harus sesuai dengan syakl, serta kedua premis harus memenuhi syarat produksi.
+
+Kedua, materinya juga harus benar. Artinya, premis yang digunakan harus dapat diterima kebenarannya.
+
+Oleh karena itu, suatu qiyās mungkin mempunyai susunan bentuk yang benar tetapi tetap menghasilkan kesimpulan yang salah karena materi premisnya keliru.
+
+Dosen mengingatkan mahasiswa agar tidak menganggap semua contoh yang memiliki susunan serupa otomatis benar.
+
+Setiap contoh harus diperiksa berdasarkan bentuk dan materinya.
+
+85. Latihan Lisan dan Pengulangan Definisi
+
+Pada bagian akhir pertemuan, dosen meminta salah satu mahasiswa datang ke depan untuk menjelaskan kembali materi yang telah dipelajari.
+
+Mahasiswa tersebut diminta menjelaskan definisi syakl, pengertian ḥadd awsaṭ, ḥadd aṣghar, dan ḥadd akbar.
+
+Mahasiswa menjelaskan bahwa ḥadd awsaṭ adalah istilah yang terdapat dalam dua premis, sedangkan dua ḥadd lainnya merupakan istilah yang dihubungkan.
+
+Mahasiswa juga mengulangi bahwa terdapat empat bentuk syakl berdasarkan kedudukan ḥadd awsaṭ.
+
+Setelah itu, mahasiswa menjelaskan bahwa qadhiyyah mempunyai empat bentuk menurut kuantitas dan kualitasnya. Karena setiap premis dapat mempunyai empat bentuk, dua premis menghasilkan enam belas kemungkinan ḍarb.
+
+Dosen mengarahkan agar mahasiswa juga memperhatikan syarat produksi pada setiap syakl.
+
+Dengan latihan tersebut, dosen ingin memastikan bahwa mahasiswa tidak sekadar menghafal nama, tetapi mampu menjelaskan kembali struktur qiyās.
+
+============================================================
+BAGIAN XIV
+PENGULANGAN SYAKL DAN ḌARB DALAM REKAMAN PERKULIAHAN BAGIAN AKHIR
+============================================================
+
+86. Pengulangan Definisi Syakl
+
+Pada bagian akhir transkrip, pembahasan al-ashkāl al-manṭiqiyyah kembali muncul dalam rekaman perkuliahan yang mengulang materi yang sama.
+
+Dosen kembali membuka pelajaran dengan mengingatkan bahwa pembahasan bentuk-bentuk qiyās merupakan salah satu pembahasan penting dalam manṭiq.
+
+Definisi syakl kembali diulang:
+
+الشَّكْلُ هُوَ الْهَيْئَةُ الْحَاصِلَةُ مِنْ وَضْعِ الْحَدِّ الْأَوْسَطِ بَيْنَ الْحَدِّ الْأَصْغَرِ وَالْحَدِّ الْأَكْبَرِ فِي الْقِيَاسِ
+
+Dosen kembali mengingatkan bahwa setiap qiyās tersusun dari dua premis, dan setiap premis mempunyai dua ḥadd.
+
+Dari keseluruhan susunan tersebut, harus terdapat tiga ḥadd yang berbeda fungsi, yakni aṣghar, akbar, dan awsaṭ.
+
+Ḥadd awsaṭ merupakan penghubung yang berulang dalam kedua premis.
+
+87. Pengulangan Alasan Empat Syakl
+
+Dosen kembali menekankan bahwa jumlah empat syakl berasal dari empat kemungkinan penempatan ḥadd awsaṭ.
+
+Beliau meminta mahasiswa menjelaskan kembali mengapa bentuk qiyās hanya empat.
+
+Jawabannya adalah karena ḥadd awsaṭ dapat menjadi maḥmūl atau mawḍū‘ dalam masing-masing premis.
+
+Dengan empat kemungkinan tersebut, terbentuklah empat syakl.
+
+Beliau kembali mengulang susunannya.
+
+Syakl pertama: ḥadd awsaṭ menjadi maḥmūl dalam ṣugrā dan mawḍū‘ dalam kubrā.
+
+Syakl kedua: ḥadd awsaṭ menjadi maḥmūl dalam kedua premis.
+
+Syakl ketiga: ḥadd awsaṭ menjadi mawḍū‘ dalam kedua premis.
+
+Syakl keempat: ḥadd awsaṭ menjadi mawḍū‘ dalam ṣugrā dan maḥmūl dalam kubrā.
+
+Dosen kembali menyebutkan bahwa syakl keempat merupakan susunan yang paling jauh dibandingkan ketiga bentuk lainnya.
+
+88. Pengulangan Definisi Al-Ḍarb
+
+Pada bagian selanjutnya, dosen mengajak mahasiswa mengingat definisi al-ḍarb:
+
+الضَّرْبُ هُوَ الْهَيْئَةُ الْحَاصِلَةُ مِنْ وَضْعِ الْكَمِّ وَالْكَيْفِ فِي الْقِيَاسِ
+
+Ḍarb adalah susunan yang terbentuk dari penempatan kuantitas dan kualitas dalam qiyās.
+
+Dosen mengingatkan bahwa setiap qadhiyyah mempunyai kuantitas dan kualitas.
+
+Kuantitas mencakup kulliyyah dan juz'iyyah.
+
+Kualitas mencakup mūjabah dan sālibah.
+
+Dari empat jenis tersebut, setiap premis mempunyai empat kemungkinan.
+
+Karena terdapat dua premis, terdapat enam belas kemungkinan kombinasi.
+
+89. Pengulangan Enam Belas Kombinasi
+
+Dosen kembali menerangkan bahwa apabila muqaddimah ṣugrā kulliyyah mūjabah, maka muqaddimah kubrā mempunyai empat kemungkinan, yaitu kulliyyah mūjabah, kulliyyah sālibah, juz'iyyah mūjabah, dan juz'iyyah sālibah.
+
+Hal yang sama berlaku apabila muqaddimah ṣugrā kulliyyah sālibah.
+
+Begitu pula jika muqaddimah ṣugrā juz'iyyah mūjabah atau juz'iyyah sālibah.
+
+Karena setiap bentuk premis pertama mempunyai empat kemungkinan pasangan, maka jumlahnya kembali menjadi enam belas.
+
+Dosen juga mengingatkan bahwa aturan umum kesimpulan tetap harus diperhatikan.
+
+Apabila terdapat premis sālibah, natījah berbentuk sālibah.
+
+Apabila terdapat premis juz'iyyah, natījah berbentuk juz'iyyah.
+
+Akan tetapi, belum tentu seluruh enam belas kombinasi tersebut produktif dalam setiap syakl.
+
+90. Pengulangan Syarat Produksi Syakl Pertama
+
+Dosen kemudian meminta mahasiswa kembali mengingat syakl pertama.
+
+Definisinya tetap:
+
+مَا كَانَ الْحَدُّ الْأَوْسَطُ فِيهِ مَحْمُولًا فِي الصُّغْرَى مَوْضُوعًا فِي الْكُبْرَى
+
+Syarat produksinya tetap dua:
+
+إِيجَابُ الصُّغْرَى
+
+وَكُلِّيَّةُ الْكُبْرَى
+
+Artinya, premis ṣugrā harus afirmatif dan premis kubrā harus universal.
+
+Dosen meminta mahasiswa memeriksa enam belas kombinasi untuk mengetahui mana yang memenuhi kedua syarat tersebut.
+
+Beliau menjelaskan bahwa kombinasi yang memenuhi kedua syarat merupakan ḍarb muntij, sedangkan yang tidak memenuhi kedua syarat disebut ḍarb ‘aqīm dalam syakl pertama.
+
+91. Pengulangan Empat Bentuk Produktif
+
+Dosen kembali menyebutkan empat kombinasi produktif dalam syakl pertama.
+
+Kombinasi pertama adalah kulliyyah mūjabah dengan kulliyyah mūjabah, menghasilkan kulliyyah mūjabah.
+
+Kombinasi kedua adalah kulliyyah mūjabah dengan kulliyyah sālibah, menghasilkan kulliyyah sālibah.
+
+Kombinasi ketiga adalah juz'iyyah mūjabah dengan kulliyyah mūjabah, menghasilkan juz'iyyah mūjabah.
+
+Kombinasi keempat adalah juz'iyyah mūjabah dengan kulliyyah sālibah, menghasilkan juz'iyyah sālibah.
+
+Dosen kembali menegaskan bahwa keempat bentuk tersebut merupakan ḍurūb muntijah dalam syakl pertama.
+
+92. Contoh Penerapan dan Koreksi Mahasiswa
+
+Dalam latihan, mahasiswa diminta membuat contoh dari keempat ḍarb tersebut.
+
+Dosen mengulangi contoh besi dan logam untuk kombinasi dua premis afirmatif universal.
+
+Contoh:
+
+كُلُّ حَدِيدٍ مَعْدِنٌ
+
+كُلُّ مَعْدِنٍ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+النتيجة:
+
+كُلُّ حَدِيدٍ يَتَمَدَّدُ بِالْحَرَارَةِ
+
+Beliau kemudian mengulangi contoh kedua dengan premis universal negatif:
+
+كُلُّ حَدِيدٍ مَعْدِنٌ
+
+لَا شَيْءَ مِنَ الْمَعْدِنِ بِخَشَبٍ
+
+النتيجة:
+
+لَا شَيْءَ مِنَ الْحَدِيدِ بِخَشَبٍ
+
+Untuk kombinasi ketiga, digunakan premis partikular afirmatif dan premis universal afirmatif.
+
+Untuk kombinasi keempat, digunakan premis partikular afirmatif dengan premis universal negatif.
+
+Dalam latihan tersebut, dosen beberapa kali mengoreksi contoh mahasiswa yang tidak memenuhi bentuk syakl pertama.
+
+Ada contoh yang hanya mempunyai dua istilah berbeda, ada susunan yang ḥadd awsaṭ-nya tidak ditempatkan sebagaimana mestinya, dan ada contoh yang bentuknya tampak sesuai tetapi materinya tidak benar.
+
+Dosen terus mengingatkan bahwa suatu contoh harus dinilai melalui dua aspek, yaitu ṣihḥat al-syakl dan ṣihḥat al-māddah.
+
+Artinya, bentuknya harus benar dan materi premisnya juga harus benar.
+
+Beliau juga mengingatkan kembali bahwa tiga ḥadd dalam qiyās harus dibedakan secara fungsi, dan ḥadd awsaṭ tidak boleh masuk ke dalam natījah.
+
+============================================================
+BAGIAN XV
+ISTIDLĀL LANGSUNG DAN TIDAK LANGSUNG
+============================================================
+
+93. Pertanyaan Mengenai Klasifikasi Istidlāl
+
+Pada bagian terakhir, dosen menanyakan kembali kepada mahasiswa mengenai pembagian istidlāl.
+
+Seorang mahasiswa menjawab bahwa terdapat istidlāl mubāsyir dan istidlāl ghayr mubāsyir.
+
+Dosen kemudian bertanya bentuk mana yang termasuk istidlāl mubāsyir dan bentuk mana yang termasuk istidlāl ghayr mubāsyir.
+
+Dalam penjelasan yang diberikan, al-‘aks al-mustawī merupakan istidlāl mubāsyir karena pembalikan dilakukan langsung terhadap suatu qadhiyyah.
+
+Tidak diperlukan dua premis yang kemudian menghasilkan natījah sebagaimana dalam qiyās.
+
+Seseorang cukup mengambil satu qadhiyyah dan membalik kedua sisinya sesuai kaidah yang berlaku.
+
+Dosen kembali menggunakan analogi cermin: seseorang melihat suatu qadhiyyah, kemudian melakukan pembalikan, dan langsung mengetahui apakah pembalikan tersebut dapat diterima berdasarkan syarat kebenarannya.
+
+Adapun qiyās termasuk istidlāl ghayr mubāsyir karena memerlukan premis-premis dan menghasilkan natījah melalui hubungan antara kedua premis tersebut.
+
+Dengan demikian, perbedaan utama keduanya terletak pada cara memperoleh hasil.
+
+Istidlāl mubāsyir dilakukan secara langsung dari suatu qadhiyyah, sedangkan istidlāl ghayr mubāsyir menggunakan susunan premis dan menghasilkan kesimpulan.
+
+============================================================
+PENUTUP KESELURUHAN MATERI
+============================================================
+
+Seluruh rangkaian materi ini menunjukkan hubungan antara pembahasan qadhiyyah, hukum-hukum qadhiyyah, dan qiyās.
+
+Pembahasan dimulai dengan klasifikasi qadhiyyah syarṭiyyah berdasarkan keadaan muqaddam. Klasifikasi tersebut menghasilkan empat jenis, yaitu kulliyyah, juz'iyyah, syakhṣiyyah, dan muhmalah.
+
+Untuk mengenali masing-masing jenis, mahasiswa harus memahami ṣuwar atau penanda kuantitas, baik dalam qadhiyyah ḥamliyyah maupun qadhiyyah syarṭiyyah.
+
+Setelah itu, dijelaskan bahwa qadhiyyah syarṭiyyah pada asalnya tersusun dari dua qadhiyyah, yaitu muqaddam dan tālī. Keduanya dapat berupa ḥamliyyah, muttaṣilah, munfaṣilah, atau susunan campuran.
+
+Pembahasan kemudian beralih kepada aḥkām al-qaḍāyā, khususnya al-tanāquḍ dan al-‘aks al-mustawī.
+
+Al-tanāquḍ adalah hubungan antara dua qadhiyyah yang menyebabkan kebenaran salah satunya mengharuskan kesalahan qadhiyyah lainnya. Agar kontradiksi benar-benar terjadi, harus ada perbedaan dalam kuantitas dan kualitas serta kesamaan dalam unsur-unsur yang menentukan nisbah ḥukmiyyah.
+
+Dalam menjelaskan syarat kesamaan tersebut, dosen mengemukakan tiga pendekatan: delapan waḥdah menurut ulama terdahulu, dua waḥdah menurut ulama belakangan, dan satu kesatuan nisbah ḥukmiyyah yang dinisbatkan kepada al-Fārābī.
+
+Selanjutnya, al-‘aks al-mustawī dijelaskan sebagai pertukaran kedua sisi qadhiyyah dengan tetap mempertahankan kebenaran dan kualitasnya. Tidak semua qadhiyyah dapat dibalik dalam bentuk yang sama. Kulliyyah mūjabah dibalik menjadi juz'iyyah mūjabah, kulliyyah sālibah dibalik menjadi kulliyyah sālibah, juz'iyyah mūjabah dibalik menjadi juz'iyyah mūjabah, sedangkan juz'iyyah sālibah tidak mempunyai pembalikan dalam al-‘aks al-mustawī.
+
+Setelah hukum-hukum qadhiyyah dibahas, materi berpindah kepada al-ashkāl al-manṭiqiyyah dan al-ḍurūb.
+
+Syakl menjelaskan susunan ḥadd awsaṭ terhadap ḥadd aṣghar dan ḥadd akbar, sedangkan ḍarb menjelaskan susunan kuantitas dan kualitas kedua premis.
+
+Empat kemungkinan penempatan ḥadd awsaṭ menghasilkan empat syakl. Sementara itu, empat bentuk qadhiyyah yang dapat menempati masing-masing premis menghasilkan enam belas kemungkinan ḍarb.
+
+Setiap syakl mempunyai persyaratan produksi tersendiri. Dalam syakl pertama, syaratnya adalah ijāb al-ṣugrā dan kulliyyat al-kubrā. Hanya empat ḍarb yang produktif dalam syakl pertama. Syakl pertama juga mempunyai keistimewaan karena merupakan satu-satunya syakl yang menghasilkan kulliyyah mūjabah dan dapat menghasilkan keempat bentuk natījah maḥṣūrah.
+
+Dosen berulang kali mengingatkan bahwa kebenaran suatu qiyās tidak hanya bergantung kepada bentuknya, melainkan juga kepada kebenaran materi kedua premis. Karena itu, mahasiswa harus memeriksa definisi syakl, syarat produksi, hubungan ketiga ḥadd, dan kebenaran materi premis sebelum menetapkan suatu natījah.
+
+Pada akhirnya, seluruh pembahasan ini dihubungkan kembali dengan tujuan ilmu manṭiq, yakni menjaga ketepatan berpikir, membantu seseorang menggunakan istilah secara cermat, serta menghindarkan kesalahan dalam menyusun definisi, pernyataan, dan argumentasi.
+
+CATATAN MENGENAI BAGIAN TRANSKRIP YANG TIDAK JELAS
+
+Beberapa bagian rekaman menggunakan pengenalan suara otomatis yang menghasilkan lafaz tidak utuh atau susunan kalimat yang rusak. Bagian-bagian tersebut terutama terdapat pada sejumlah contoh qadhiyyah syarṭiyyah, pengucapan sebagian istilah dalam penjelasan al-tanāquḍ, dan beberapa contoh latihan qiyās yang diberikan mahasiswa.
+
+Nama tokoh yang paling jelas disebut dalam pembahasan adalah al-Fārābī dan al-Imam al-Ghazālī. Pada penyebutan al-Ghazālī, pernyataan dosen mengenai sikap sebagian ahli manṭiq terhadap syakl keempat tidak terdengar cukup jelas untuk memastikan maksud tepatnya.
+
+Beberapa ungkapan dan contoh dalam materi modalitas juga disampaikan sebagai tambahan di luar pembahasan utama. Penjelasan tersebut dipertahankan sesuai substansi yang terdengar, tanpa memperluasnya menjadi teori tersendiri.
+
+Pembicaraan mengenai perbedaan farḍ dan wājib menurut Hanafiyah, percakapan mengenai mazhab mahasiswa, dan beberapa percakapan setelah kelas tidak dikembangkan menjadi pembahasan ilmiah lengkap dalam sumber. Karena itu, bagian-bagian tersebut tidak diberi uraian tambahan yang tidak disampaikan dosen.

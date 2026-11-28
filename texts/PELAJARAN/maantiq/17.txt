@@ -1,0 +1,666 @@
+# PEMBAGIAN QADIYYAH SYARṬIYYAH BERDASARKAN KEADAAN MUQADDAM DAN BENTUK-BENTUKNYA (ṢUWAR)
+
+## 1. Mengapa Pembagian Qadiyyah Syarṭiyyah Berjumlah Empat?
+
+Pembahasan dimulai dengan pertanyaan mengenai alasan mengapa pembagian qadiyyah syarṭiyyah berdasarkan keadaan muqaddam berjumlah empat. Dalam istilah ilmu manṭiq, alasan yang menjelaskan mengapa suatu pembagian terbatas pada jumlah tertentu disebut وَجْهُ الْحَصْرِ (wajh al-ḥaṣr), yaitu dasar atau alasan pembatasan suatu pembagian.
+
+Dengan demikian, ketika ditanyakan mengapa pembagian tersebut hanya berjumlah empat, yang harus dijelaskan adalah wajh al-ḥaṣr-nya: bagaimana proses pembagian itu dilakukan sehingga menghasilkan tepat empat kategori.
+
+Pembahasan ini berkaitan dengan hukum yang terdapat dalam qadiyyah syarṭiyyah, baik متصلة (muttaṣilah) maupun منفصلة (munfaṣilah). Dalam qadiyyah muttaṣilah, hukum berkaitan dengan اللزوم (al-luzūm), yakni hubungan kemestian atau keterkaitan antara muqaddam dan tālī. Adapun dalam qadiyyah munfaṣilah, hukum berkaitan dengan العناد (al-‘inād), yakni hubungan pertentangan atau pemisahan antara beberapa kemungkinan.
+
+Jadi, istilah al-luzūm digunakan untuk mencakup pembahasan qadiyyah muttaṣilah, sedangkan al-‘inād digunakan untuk mencakup qadiyyah munfaṣilah. Karena keduanya sedang dibicarakan, definisi yang digunakan harus mencakup kedua istilah tersebut.
+
+Untuk mengetahui mengapa pembagiannya berjumlah empat, kita harus memperhatikan bagaimana hukum dalam qadiyyah syarṭiyyah berlaku terhadap keadaan-keadaan muqaddam.
+
+Secara umum, hukum tersebut dapat berlaku dalam tiga kemungkinan awal:
+
+1. Berlaku pada seluruh keadaan, kemungkinan, waktu, dan kondisi.
+2. Berlaku hanya pada sebagian keadaan, kemungkinan, waktu, dan kondisi.
+3. Tidak terdapat keterangan yang menjelaskan apakah hukum itu berlaku pada seluruh keadaan atau hanya pada sebagian keadaan.
+
+Kemungkinan kedua, yaitu berlaku pada sebagian keadaan, masih dapat dibagi lagi menjadi dua: berlaku pada sebagian keadaan secara mutlak tanpa menentukan bagian yang dimaksud, atau berlaku pada sebagian keadaan tertentu yang sudah ditentukan.
+
+Dari sinilah muncul empat pembagian:
+
+- كلية (kulliyyah): hukum berlaku pada seluruh keadaan.
+- جزئية (juz’iyyah): hukum berlaku pada sebagian keadaan tanpa penentuan bagian tertentu.
+- شخصية (syakhṣiyyah): hukum berlaku pada sebagian keadaan tertentu yang telah ditentukan.
+- مهملة (muhmalah): tidak ada keterangan yang menunjukkan apakah hukum berlaku pada seluruh keadaan atau hanya sebagian keadaan.
+
+Inilah wajh al-ḥaṣr, yaitu alasan mengapa pembagian qadiyyah syarṭiyyah berdasarkan keadaan muqaddam terbatas pada empat kategori tersebut.
+
+## 2. Definisi Umum Qadiyyah Syarṭiyyah
+
+Sebelum menjelaskan keempat pembagian tersebut satu per satu, dosen terlebih dahulu mengarahkan agar definisi umum dirumuskan sedemikian rupa sehingga mencakup qadiyyah muttaṣilah dan munfaṣilah sekaligus.
+
+Definisi yang disampaikan adalah:
+
+قَضِيَّةٌ يَكُونُ الْحُكْمُ فِيهَا بِاللُّزُومِ وَالْعِنَادِ
+
+Artinya, suatu proposisi yang di dalamnya terdapat hukum berupa al-luzūm dan al-‘inād.
+
+Definisi ini menggunakan dua istilah sekaligus. Kata اللزوم (al-luzūm) memasukkan pengertian qadiyyah muttaṣilah, sedangkan kata العناد (al-‘inād) memasukkan pengertian qadiyyah munfaṣilah.
+
+Dengan demikian, pembahasan tidak terbatas pada proposisi bersyarat yang menunjukkan hubungan keterkaitan antara muqaddam dan tālī, tetapi juga mencakup proposisi bersyarat yang menunjukkan pertentangan atau pemisahan antara beberapa kemungkinan.
+
+Keempat pembagian berikutnya merupakan pengembangan dari definisi umum tersebut. Perbedaannya terletak pada cakupan keadaan yang menjadi tempat berlakunya hukum.
+
+## 3. Qadiyyah Syarṭiyyah Kulliyyah (القضية الشرطية الكلية)
+
+Pertama adalah qadiyyah syarṭiyyah kulliyyah.
+
+Definisinya adalah:
+
+مَا كَانَ الْحُكْمُ فِيهَا بِاللُّزُومِ وَالْعِنَادِ ثَابِتًا لِلْمُقَدَّمِ فِي جَمِيعِ الْأَحْوَالِ وَالتَّقَادِيرِ
+
+Artinya, proposisi yang di dalamnya hukum berupa al-luzūm atau al-‘inād berlaku terhadap muqaddam dalam seluruh keadaan dan kemungkinan.
+
+Dosen menjelaskan bahwa penyebutan seluruh keadaan atau seluruh kemungkinan sudah cukup untuk menunjukkan cakupan universal. Oleh karena itu, tidak harus selalu disebutkan seluruh istilah seperti keadaan, waktu, tempat, dan kemungkinan secara terpisah. Satu ungkapan yang menunjukkan keseluruhan sudah dapat mencukupi.
+
+Inti dari qadiyyah kulliyyah adalah bahwa hukum tersebut berlaku dalam semua keadaan yang relevan, bukan hanya pada sebagian keadaan tertentu.
+
+Contohnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Artinya: Setiap kali matahari terbit, siang pasti ada.
+
+Pada contoh ini, keberadaan siang dihubungkan dengan terbitnya matahari. Hubungan tersebut dinyatakan berlaku pada seluruh keadaan yang dimaksud, bukan hanya pada sebagian keadaan.
+
+Contoh lainnya adalah:
+
+كُلَّمَا كَانَ الْإِنْسَانُ كَانَ حَيَوَانًا
+
+Artinya: Setiap kali sesuatu merupakan manusia, ia merupakan hewan.
+
+Dosen juga memberikan contoh berupa:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Artinya: Selalu, suatu bilangan itu pasti genap atau ganjil.
+
+Contoh-contoh tersebut memperlihatkan bahwa hukum berlaku secara menyeluruh.
+
+Dosen menekankan bahwa salah satu penanda penting qadiyyah kulliyyah adalah penggunaan ungkapan yang menunjukkan keseluruhan. Misalnya, kata كلما (kullamā), yang dalam contoh-contoh yang diberikan berfungsi menunjukkan bahwa hubungan tersebut berlaku secara menyeluruh.
+
+Dengan demikian, ukuran untuk mengenali qadiyyah kulliyyah bukan sekadar keberadaan hubungan antara dua bagian proposisi, melainkan cakupan hubungan tersebut: apakah berlaku pada seluruh keadaan atau tidak.
+
+## 4. Qadiyyah Syarṭiyyah Juz’iyyah (القضية الشرطية الجزئية)
+
+Pembagian kedua adalah qadiyyah syarṭiyyah juz’iyyah.
+
+Definisinya mengikuti definisi sebelumnya, tetapi cakupan hukum tidak lagi meliputi seluruh keadaan. Hukum hanya berlaku pada sebagian keadaan, waktu, kondisi, dan kemungkinan.
+
+Rumusan definisinya adalah:
+
+مَا كَانَ الْحُكْمُ فِيهَا بِاللُّزُومِ وَالْعِنَادِ ثَابِتًا لِلْمُقَدَّمِ فِي بَعْضِ الْأَحْوَالِ وَالْأَزْمَانِ وَالْأَوْضَاعِ وَالتَّقَادِيرِ مُطْلَقًا
+
+Artinya, proposisi yang di dalamnya hukum berupa al-luzūm atau al-‘inād berlaku terhadap muqaddam hanya pada sebagian keadaan, waktu, kondisi, dan kemungkinan, secara mutlak tanpa penentuan bagian tertentu.
+
+Dosen menambahkan kata مُطْلَقًا (muṭlaqan), yakni secara mutlak atau tanpa penentuan, agar kategori juz’iyyah dapat dibedakan dari kategori syakhṣiyyah.
+
+Sebab, qadiyyah syakhṣiyyah juga berbicara tentang sebagian keadaan, bukan seluruh keadaan. Akan tetapi, dalam qadiyyah syakhṣiyyah, sebagian keadaan yang dimaksud sudah ditentukan secara spesifik. Adapun dalam qadiyyah juz’iyyah, sebagian keadaan tersebut tidak ditentukan secara spesifik.
+
+Dengan demikian, perbedaan mendasar antara juz’iyyah dan syakhṣiyyah bukan terletak pada apakah hukum berlaku pada sebagian keadaan atau tidak. Keduanya sama-sama berlaku pada sebagian keadaan. Perbedaannya adalah apakah sebagian keadaan tersebut ditentukan atau dibiarkan tanpa penentuan.
+
+Contoh pertama yang diberikan dosen adalah:
+
+قَدْ يَكُونُ إِنْ كَانَ الطَّالِبُ أَزْهَرِيًّا كَانَ شَافِعِيًّا
+
+Artinya, mungkin saja, apabila seorang mahasiswa merupakan mahasiswa Al-Azhar, ia bermazhab Syafi‘i.
+
+Contoh tersebut menunjukkan hubungan yang tidak dinyatakan berlaku dalam seluruh keadaan. Akan tetapi, tidak pula disebutkan keadaan tertentu yang secara khusus menjadi tempat berlakunya hubungan tersebut.
+
+Dosen menekankan bahwa kata قد يكون (qad yakūnu) menunjukkan kemungkinan atau keberlakuan pada sebagian keadaan. Namun, sebagian keadaan itu tidak ditentukan secara spesifik.
+
+Contoh lain yang disampaikan adalah:
+
+قَدْ يَكُونُ إِنْ جِئْتَنِي نَجَحْتَ
+
+Artinya: Mungkin saja, apabila kamu datang kepadaku, kamu akan berhasil.
+
+Dalam contoh tersebut, hubungan antara kedatangan dan keberhasilan tidak diklaim berlaku pada seluruh keadaan, tetapi juga tidak dibatasi pada keadaan tertentu yang disebutkan secara khusus.
+
+Untuk memperjelas perbedaannya, dosen mengajukan ilustrasi mengenai pernyataan:
+
+بَعْضُ الطُّلَّابِ يَفْهَمُونَ
+
+Artinya: Sebagian mahasiswa memahami.
+
+Ketika seseorang mengatakan bahwa sebagian mahasiswa memahami, ia memang menyatakan adanya sebagian individu yang memiliki sifat memahami. Akan tetapi, ia tidak menyebutkan secara spesifik siapa mahasiswa yang dimaksud.
+
+Apakah mahasiswa tertentu yang bernama Fulan? Tidak. Pernyataan tersebut hanya menunjukkan sebagian tanpa menentukan individu tertentu.
+
+Inilah yang dimaksud dengan juz’iyyah: ada pembatasan pada sebagian, tetapi tidak ada penentuan spesifik mengenai bagian yang dimaksud.
+
+## 5. Perbedaan Juz’iyyah dan Syakhṣiyyah
+
+Dosen secara khusus menekankan bahwa kedua kategori ini tidak boleh dicampuradukkan.
+
+Qadiyyah juz’iyyah menyatakan hukum berlaku pada sebagian keadaan tanpa menentukan keadaan tersebut secara spesifik.
+
+Sebaliknya, qadiyyah syakhṣiyyah menyatakan hukum berlaku pada sebagian keadaan yang telah ditentukan.
+
+Dengan demikian:
+
+- Dalam juz’iyyah terdapat keberlakuan pada sebagian keadaan, tetapi tanpa penentuan secara spesifik.
+- Dalam syakhṣiyyah terdapat keberlakuan pada sebagian keadaan yang telah ditentukan.
+
+Perbedaan tersebut dapat dipahami melalui cara kita membatasi suatu keadaan.
+
+Misalnya, seseorang mengatakan:
+
+إِنْ جِئْتَنِي رَاكِبًا
+
+Artinya: Jika kamu datang kepadaku dalam keadaan sedang berkendara.
+
+Keterangan رَاكِبًا (rākiban) menunjukkan keadaan atau kondisi tertentu.
+
+Contoh berikutnya:
+
+إِنْ جِئْتَنِي الْيَوْمَ
+
+Artinya: Jika kamu datang kepadaku hari ini.
+
+Keterangan الْيَوْمَ (al-yawm) menunjukkan waktu tertentu.
+
+Contoh lainnya:
+
+إِنْ جِئْتَنِي فِي الْبَيْتِ
+
+Artinya: Jika kamu datang kepadaku di rumah.
+
+Keterangan فِي الْبَيْتِ (fī al-bayt) menunjukkan tempat tertentu.
+
+Dalam contoh-contoh tersebut, keadaan yang menjadi tempat berlakunya hukum telah ditentukan. Penentuannya dapat berupa keadaan, waktu, atau tempat.
+
+Itulah yang membedakan qadiyyah syakhṣiyyah dari qadiyyah juz’iyyah.
+
+## 6. Qadiyyah Syarṭiyyah Syakhṣiyyah (القضية الشرطية الشخصية)
+
+Pembagian ketiga adalah qadiyyah syakhṣiyyah.
+
+Definisinya adalah:
+
+مَا كَانَ الْحُكْمُ فِيهَا بِاللُّزُومِ وَالْعِنَادِ ثَابِتًا لِلْمُقَدَّمِ فِي بَعْضِ الْأَحْوَالِ وَالْأَزْمَانِ وَالْأَوْضَاعِ وَالتَّقَادِيرِ مُعَيَّنًا
+
+Artinya, proposisi yang di dalamnya hukum berupa al-luzūm atau al-‘inād berlaku terhadap muqaddam pada sebagian keadaan, waktu, kondisi, dan kemungkinan tertentu yang telah ditentukan.
+
+Kata مُعَيَّنًا (mu‘ayyanan) menjadi unsur penting dalam definisi tersebut. Kata ini menunjukkan adanya penentuan atau spesifikasi terhadap sebagian keadaan yang menjadi tempat berlakunya hukum.
+
+Penentuan tersebut dapat dilakukan melalui penyebutan keadaan tertentu, waktu tertentu, atau tempat tertentu.
+
+Karena itu, ketika seseorang mengatakan:
+
+إِنْ جِئْتَنِي رَاكِبًا أَكْرَمْتُكَ
+
+Artinya: Jika kamu datang kepadaku dalam keadaan berkendara, aku akan memuliakanmu.
+
+Keadaan yang disebutkan sudah ditentukan, yaitu datang dalam keadaan berkendara.
+
+Begitu pula apabila dikatakan:
+
+إِنْ جِئْتَنِي الْيَوْمَ أَكْرَمْتُكَ
+
+Artinya: Jika kamu datang kepadaku hari ini, aku akan memuliakanmu.
+
+Di sini, penentuan dilakukan melalui waktu, yaitu hari ini.
+
+Apabila dikatakan:
+
+إِنْ جِئْتَنِي فِي الْبَيْتِ أَكْرَمْتُكَ
+
+Artinya: Jika kamu datang kepadaku di rumah, aku akan memuliakanmu.
+
+Di sini, penentuan dilakukan melalui tempat, yaitu rumah.
+
+Jadi, ukuran untuk mengenali qadiyyah syakhṣiyyah adalah adanya keterangan yang menentukan sebagian keadaan secara spesifik.
+
+## 7. Qadiyyah Syarṭiyyah Muhmalah (القضية الشرطية المهملة)
+
+Pembagian keempat adalah qadiyyah syarṭiyyah muhmalah.
+
+Berbeda dari ketiga kategori sebelumnya, qadiyyah muhmalah tidak menyebutkan keterangan yang menunjukkan apakah hukum berlaku pada seluruh keadaan atau hanya pada sebagian keadaan.
+
+Dengan kata lain, tidak terdapat penjelasan mengenai cakupan hukum.
+
+Dosen menjelaskan bahwa muhmalah adalah proposisi yang tidak memberikan keterangan mengenai keseluruhan maupun sebagian. Jadi, tidak ada penjelasan bahwa hukum berlaku pada semua keadaan, tidak pula ada penjelasan bahwa hukum hanya berlaku pada sebagian keadaan tertentu.
+
+Contohnya:
+
+إِنْ جِئْتَنِي أَكْرَمْتُكَ
+
+Artinya: Jika kamu datang kepadaku, aku akan memuliakanmu.
+
+Dalam contoh ini tidak terdapat kata كلما (kullamā) atau kata lain yang menunjukkan keberlakuan universal. Tidak pula terdapat kata قد يكون (qad yakūnu) yang dalam pembahasan dosen digunakan sebagai penanda juz’iyyah.
+
+Selain itu, tidak terdapat keterangan yang secara khusus menentukan keadaan, waktu, atau tempat seperti رَاكِبًا (dalam keadaan berkendara), الْيَوْمَ (hari ini), atau فِي الْبَيْتِ (di rumah).
+
+Karena tidak ada keterangan yang menentukan cakupan hukum, proposisi tersebut disebut muhmalah.
+
+Dosen juga menyebutkan contoh:
+
+لَوْ ذَاكَرْتَ لَنَجَحْتَ
+
+Artinya: Seandainya kamu belajar, niscaya kamu akan berhasil.
+
+Contoh ini disampaikan sebagai bentuk yang menunjukkan pengabaian atau tidak adanya keterangan cakupan dalam proposisi.
+
+Dengan demikian, qadiyyah muhmalah adalah proposisi yang tidak menyebutkan secara eksplisit apakah hukumnya berlaku secara universal atau hanya pada sebagian keadaan, serta tidak memberikan penentuan spesifik terhadap keadaan tertentu.
+
+## 8. Cara Membedakan Keempat Jenis Qadiyyah Syarṭiyyah
+
+Setelah menjelaskan keempat pembagian tersebut, dosen merangkum cara mengenalinya.
+
+Pertama, qadiyyah kulliyyah dikenali melalui keterangan yang menunjukkan bahwa hukum berlaku pada seluruh keadaan dan seluruh kemungkinan. Dengan demikian, cakupannya bersifat universal.
+
+Kedua, qadiyyah juz’iyyah menunjukkan bahwa hukum hanya berlaku pada sebagian keadaan. Namun, sebagian keadaan yang dimaksud tidak ditentukan secara spesifik.
+
+Ketiga, qadiyyah syakhṣiyyah menunjukkan bahwa hukum hanya berlaku pada sebagian keadaan yang sudah ditentukan. Penentuan tersebut dapat dilakukan melalui penyebutan kondisi, waktu, atau tempat tertentu.
+
+Keempat, qadiyyah muhmalah tidak memberikan keterangan mengenai apakah hukum berlaku secara universal atau hanya pada sebagian keadaan. Tidak ada penentuan cakupan secara eksplisit.
+
+Dosen menegaskan bahwa qadiyyah kulliyyah dan syakhṣiyyah termasuk dalam kelompok yang disebut مُصَوَّرَة (muṣawwarah) atau مَحْصُورَة (maḥṣūrah), sedangkan pembahasan mengenai muhmalah berkaitan dengan ketiadaan keterangan cakupan.
+
+Pada bagian ini dosen juga membicarakan istilah ṣūrah dan sūr. Dalam rekaman, terdapat penjelasan bahwa ungkapan atau penanda yang memberikan keterangan mengenai bentuk proposisi disebut ṣūrah, sedangkan keterangan mengenai kuantitas berkaitan dengan sūr. Namun, redaksi penjelasan lisan pada bagian ini tidak sepenuhnya jelas.
+
+## 9. Pentingnya Menghafal Ṣuwar atau Penanda Bentuk Qadiyyah
+
+Setelah menjelaskan pembagian berdasarkan keadaan muqaddam, dosen beralih kepada pembahasan mengenai صُوَر (ṣuwar), yaitu bentuk-bentuk atau ungkapan penanda yang digunakan untuk mengenali jenis suatu proposisi.
+
+Dosen mengingatkan bahwa pembahasan mengenai penanda proposisi sebenarnya telah dibahas sebelumnya dalam qadiyyah ḥamliyyah.
+
+Dalam qadiyyah ḥamliyyah terdapat istilah السُّور (al-sūr), yaitu penanda yang menunjukkan kuantitas individu dalam suatu proposisi. Dosen sebelumnya juga pernah menyebut penanda-penanda tersebut sebagai kata kunci atau keywords yang membantu menentukan jenis proposisi.
+
+Dalam qadiyyah syarṭiyyah, terdapat pula ṣuwar atau penanda yang digunakan untuk mengenali bentuk proposisi.
+
+Menghafal penanda-penanda ini sangat penting. Alasannya, pengetahuan mengenai bentuk dan kuantitas suatu proposisi akan berpengaruh terhadap cara menerapkan hukum-hukum proposisi, terutama ketika mempelajari التناقض (al-tanāquḍ) dan العكس المستوي (al-‘aks al-mustawī).
+
+Keduanya merupakan pembahasan yang akan dipelajari setelah materi klasifikasi proposisi selesai. Tanpa memahami dan menghafal penanda masing-masing proposisi, seseorang akan kesulitan menerapkan hukum pertentangan antaraproposisi maupun pembalikan proposisi.
+
+Karena itu, dosen menekankan agar mahasiswa memahami sekaligus menghafal ṣuwar dalam qadiyyah ḥamliyyah dan qadiyyah syarṭiyyah.
+
+## 10. Pembagian Bentuk Qadiyyah Syarṭiyyah: Muttaṣilah dan Munfaṣilah
+
+Sebagaimana telah dipelajari sebelumnya, qadiyyah syarṭiyyah terbagi menjadi dua:
+
+1. قَضِيَّةٌ شَرْطِيَّةٌ مُتَّصِلَةٌ (qadiyyah syarṭiyyah muttaṣilah).
+2. قَضِيَّةٌ شَرْطِيَّةٌ مُنْفَصِلَةٌ (qadiyyah syarṭiyyah munfaṣilah).
+
+Masing-masing dari keduanya memiliki empat pembagian berdasarkan dua aspek, yaitu keberlakuan universal atau parsial serta afirmasi atau negasi.
+
+Dengan demikian, dalam qadiyyah muttaṣilah terdapat:
+
+- كلية موجبة (kulliyyah mūjabah).
+- كلية سالبة (kulliyyah sālibah).
+- جزئية موجبة (juz’iyyah mūjabah).
+- جزئية سالبة (juz’iyyah sālibah).
+
+Hal yang sama juga berlaku pada qadiyyah munfaṣilah. Di dalamnya terdapat:
+
+- كلية موجبة (kulliyyah mūjabah).
+- كلية سالبة (kulliyyah sālibah).
+- جزئية موجبة (juz’iyyah mūjabah).
+- جزئية سالبة (juz’iyyah sālibah).
+
+Jadi, setiap jenis qadiyyah syarṭiyyah, baik muttaṣilah maupun munfaṣilah, mempunyai empat bentuk.
+
+## 11. Ṣuwar Qadiyyah Muttaṣilah dan Munfaṣilah
+
+### A. Kulliyyah Mūjabah
+
+Pertama adalah proposisi universal afirmatif atau kulliyyah mūjabah.
+
+Pada qadiyyah muttaṣilah, penanda yang disebutkan dosen adalah:
+
+كُلَّمَا (kullamā), مَتَى (matā), مَهْمَا (mahmā).
+
+Ketiganya merupakan ungkapan yang menunjukkan keberlakuan universal dalam proposisi bersyarat yang bersambung.
+
+Contohnya:
+
+كُلَّمَا كَانَ الْإِنْسَانُ كَانَ حَيَوَانًا
+
+Artinya: Setiap kali sesuatu merupakan manusia, ia merupakan hewan.
+
+Contoh berikutnya:
+
+مَتَى مَا كُنْتَ مُؤَدَّبًا كُنْتَ مَحْبُوبًا
+
+Artinya: Setiap kali kamu bersikap sopan, kamu akan dicintai.
+
+Contoh lainnya:
+
+مَهْمَا تَكُنْ مُجْتَهِدًا تَكُنْ مُتَفَوِّقًا
+
+Artinya: Bagaimanapun kamu bersungguh-sungguh, kamu akan menjadi unggul.
+
+Menurut penjelasan dosen, kata-kata kullamā, matā, dan mahmā berfungsi sebagai penanda cakupan universal dalam qadiyyah muttaṣilah.
+
+Adapun pada qadiyyah munfaṣilah, penanda kulliyyah mūjabah yang disebutkan adalah:
+
+دَائِمًا (dā’iman).
+
+Contohnya:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Artinya: Selalu, suatu bilangan pasti genap atau ganjil.
+
+Dosen menekankan perbedaan penanda universal afirmatif pada kedua jenis proposisi tersebut. Dalam muttaṣilah digunakan kullamā, matā, atau mahmā, sedangkan dalam munfaṣilah digunakan dā’iman.
+
+Dengan demikian, apabila ditemukan kata kullamā dalam konteks yang sedang dibahas, hal itu menunjukkan kulliyyah mūjabah pada qadiyyah muttaṣilah. Apabila ditemukan kata dā’iman dalam qadiyyah munfaṣilah, hal itu menunjukkan kulliyyah mūjabah pada qadiyyah munfaṣilah.
+
+### B. Kulliyyah Sālibah
+
+Kedua adalah proposisi universal negatif atau kulliyyah sālibah.
+
+Menurut penjelasan dosen, penanda yang digunakan untuk bentuk ini pada qadiyyah muttaṣilah maupun munfaṣilah adalah:
+
+لَيْسَ الْبَتَّةَ (laysa al-battah).
+
+Dalam penjelasan lisan, ungkapan tersebut juga disebut dengan redaksi yang mendekati لَيْسَ الْبِتَّةَ atau لَيْسَ بِالْبَتَّةِ. Intinya, ungkapan ini menunjukkan penafian secara menyeluruh atau penolakan yang bersifat universal.
+
+Dosen memberikan contoh dalam qadiyyah munfaṣilah:
+
+لَيْسَ الْبَتَّةَ إِمَّا أَنْ يَكُونَ اللَّوْنُ أَبْيَضَ أَوْ أَسْوَدَ
+
+Artinya: Sama sekali tidak benar bahwa warna itu hanya putih atau hitam.
+
+Maksud contoh tersebut adalah menolak pembatasan bahwa warna hanya mungkin berupa putih atau hitam. Bisa saja terdapat warna lain.
+
+Contoh berikutnya:
+
+لَيْسَ الْبَتَّةَ إِمَّا أَنْ يَكُونَ النَّبَاتُ قَمْحًا أَوْ أَرُزًّا
+
+Artinya: Sama sekali tidak benar bahwa tumbuhan hanya mungkin berupa gandum atau beras.
+
+Alasannya, suatu tumbuhan tidak harus termasuk salah satu dari dua jenis tersebut. Bisa jadi terdapat jenis lainnya.
+
+Dari contoh tersebut, dosen menjelaskan fungsi penanda laysa al-battah: meniadakan atau menolak keberlakuan hubungan yang sedang dinyatakan secara universal.
+
+Penanda kulliyyah sālibah ini disebutkan berlaku untuk kedua jenis qadiyyah syarṭiyyah, yaitu muttaṣilah dan munfaṣilah.
+
+### C. Juz’iyyah Mūjabah
+
+Ketiga adalah proposisi partikular afirmatif atau juz’iyyah mūjabah.
+
+Penanda yang disebutkan dosen untuk qadiyyah muttaṣilah dan munfaṣilah adalah:
+
+قَدْ يَكُونُ (qad yakūnu).
+
+Artinya, mungkin saja atau bisa jadi.
+
+Pada qadiyyah munfaṣilah, contohnya adalah:
+
+قَدْ يَكُونُ إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Artinya: Mungkin saja seorang mahasiswa bermazhab Syafi‘i atau Hanafi.
+
+Ungkapan qad yakūnu menunjukkan bahwa proposisi itu tidak memberikan ketetapan universal, tetapi menyatakan adanya kemungkinan atau keberlakuan pada sebagian keadaan.
+
+Pada qadiyyah muttaṣilah, dosen memberikan contoh:
+
+قَدْ يَكُونُ إِنْ ذَكَرْتَنِي نَجَحْتَ
+
+Redaksi contoh dalam rekaman terdengar sebagai bentuk yang mendekati ungkapan tersebut. Maknanya secara umum adalah: mungkin saja, apabila kamu mengingat atau menyebutku, kamu akan berhasil.
+
+Contoh ini digunakan untuk menunjukkan bentuk juz’iyyah mūjabah pada qadiyyah muttaṣilah.
+
+Dosen menegaskan bahwa apabila ditemukan ungkapan qad yakūnu, mahasiswa harus mengenalinya sebagai juz’iyyah mūjabah, baik dalam qadiyyah muttaṣilah maupun munfaṣilah.
+
+### D. Juz’iyyah Sālibah
+
+Keempat adalah proposisi partikular negatif atau juz’iyyah sālibah.
+
+Pada qadiyyah muttaṣilah, penanda yang disebutkan dosen adalah:
+
+قَدْ لَا يَكُونُ (qad lā yakūnu).
+
+Dalam qadiyyah munfaṣilah, dosen juga menyebutkan penanda yang sama, yaitu qad lā yakūnu.
+
+Akan tetapi, dosen menjelaskan adanya perbedaan dalam sebagian kitab. Pada beberapa kitab lain, penanda untuk juz’iyyah sālibah dalam qadiyyah munfaṣilah disebut:
+
+لَيْسَ دَائِمًا (laysa dā’iman).
+
+Jadi, terdapat perbedaan penyebutan penanda dalam sebagian kitab, khususnya untuk juz’iyyah sālibah pada qadiyyah munfaṣilah.
+
+Namun, dosen memutuskan untuk mengikuti pendapat atau redaksi kitab yang sedang dipakai dalam perkuliahan. Karena itu, dalam pembelajaran ini, penanda juz’iyyah sālibah untuk kedua bentuk qadiyyah syarṭiyyah, baik muttaṣilah maupun munfaṣilah, akan menggunakan qad lā yakūnu.
+
+Dengan demikian, mahasiswa diminta mengikuti susunan dan istilah yang digunakan dalam kitab perkuliahan, meskipun terdapat penyebutan berbeda dalam kitab-kitab lain.
+
+## 12. Rangkuman Seluruh Ṣuwar Qadiyyah Syarṭiyyah
+
+Setelah menerangkan setiap bentuk beserta contohnya, dosen menyusun seluruh penanda qadiyyah syarṭiyyah sebagai berikut.
+
+Pada qadiyyah muttaṣilah:
+
+Pertama, kulliyyah mūjabah menggunakan penanda:
+كُلَّمَا، مَتَى، مَهْمَا
+(kullamā, matā, mahmā).
+
+Kedua, kulliyyah sālibah menggunakan:
+لَيْسَ الْبَتَّةَ
+(laysa al-battah).
+
+Ketiga, juz’iyyah mūjabah menggunakan:
+قَدْ يَكُونُ
+(qad yakūnu).
+
+Keempat, juz’iyyah sālibah menggunakan:
+قَدْ لَا يَكُونُ
+(qad lā yakūnu).
+
+Pada qadiyyah munfaṣilah:
+
+Pertama, kulliyyah mūjabah menggunakan:
+دَائِمًا
+(dā’iman).
+
+Kedua, kulliyyah sālibah menggunakan:
+لَيْسَ الْبَتَّةَ
+(laysa al-battah).
+
+Ketiga, juz’iyyah mūjabah menggunakan:
+قَدْ يَكُونُ
+(qad yakūnu).
+
+Keempat, juz’iyyah sālibah menggunakan:
+قَدْ لَا يَكُونُ
+(qad lā yakūnu).
+
+Untuk juz’iyyah sālibah pada munfaṣilah, dosen mengingatkan kembali bahwa beberapa kitab lain menggunakan laysa dā’iman. Akan tetapi, perkuliahan ini mengikuti kitab yang menjadikan qad lā yakūnu sebagai penandanya.
+
+Dengan demikian, susunan penanda yang dipakai dalam perkuliahan dapat dipahami melalui hubungan berikut:
+
+- Kulliyyah mūjabah pada muttaṣilah: kullamā, matā, mahmā.
+- Kulliyyah mūjabah pada munfaṣilah: dā’iman.
+- Kulliyyah sālibah pada keduanya: laysa al-battah.
+- Juz’iyyah mūjabah pada keduanya: qad yakūnu.
+- Juz’iyyah sālibah pada keduanya menurut kitab perkuliahan: qad lā yakūnu.
+
+Dosen menyebut bahwa jumlah bentuk dalam keseluruhan pembagian ini adalah delapan, karena masing-masing dari dua jenis qadiyyah syarṭiyyah mempunyai empat bentuk. Pada bagian rekaman, angka yang muncul ketika pertanyaan mengenai jumlah bentuk disampaikan tertulis sebagai "80". Angka tersebut tidak dapat dipastikan dari transkripsi, tetapi susunan materi yang dijelaskan dosen memang memuat empat bentuk pada masing-masing jenis.
+
+## 13. Penanda untuk Qadiyyah Muhmalah
+
+Setelah menjelaskan bentuk-bentuk yang memiliki penanda kuantitas, dosen kembali membicarakan qadiyyah muhmalah.
+
+Dosen menyebutkan bahwa penggunaan ungkapan tertentu, seperti:
+
+لَوْ (law),
+إِنْ (in),
+إِمَّا (immā),
+
+dalam konteks yang dibahas dapat menunjukkan bentuk pengabaian atau muhmalah, yaitu ketika tidak terdapat keterangan yang secara eksplisit menjelaskan cakupan universal atau partikular.
+
+Dalam qadiyyah muttaṣilah, contoh yang diberikan adalah:
+
+لَوْ ذَاكَرْتَ لَنَجَحْتَ
+
+Artinya: Seandainya kamu belajar, niscaya kamu akan berhasil.
+
+Contoh lainnya:
+
+إِنْ جِئْتَنِي أَكْرَمْتُكَ
+
+Artinya: Jika kamu datang kepadaku, aku akan memuliakanmu.
+
+Kedua contoh tersebut tidak menggunakan penanda universal seperti kullamā, matā, atau mahmā, dan tidak pula secara eksplisit menggunakan penanda partikular seperti qad yakūnu.
+
+Dalam qadiyyah munfaṣilah, dosen menyebut bentuk:
+
+إِمَّا كَذَا أَوْ كَذَا
+
+Artinya: Adakalanya begini atau begitu.
+
+Ungkapan tersebut juga disebut dalam konteks penjelasan mengenai pengabaian atau muhmalah. Penjelasan lisan pada bagian ini tidak memberikan uraian yang lebih terperinci mengenai seluruh kemungkinan penggunaan ungkapan-ungkapan tersebut.
+
+Karena itu, inti yang ditekankan dosen adalah bahwa ketika sebuah proposisi tidak memberikan penjelasan tentang apakah hukumnya berlaku pada seluruh keadaan atau hanya sebagian keadaan, proposisi itu termasuk muhmalah.
+
+## 14. Latihan Mengenali Ṣuwar Qadiyyah
+
+Setelah menerangkan seluruh penanda, dosen menyampaikan bahwa mahasiswa akan diberi latihan untuk menentukan jenis proposisi berdasarkan contoh-contoh yang diberikan.
+
+Namun, latihan tersebut belum dilakukan pada pertemuan ini. Dosen menyampaikan bahwa latihan mengenai qadiyyah secara umum akan dilakukan setelah pembahasan التناقض (al-tanāquḍ) dan العكس المستوي (al-‘aks al-mustawī) selesai.
+
+Sebagai gambaran, dosen memberikan beberapa contoh untuk dikenali bentuknya.
+
+Misalnya:
+
+إِنْ جَاءَنِي مُحَمَّدٌ الْيَوْمَ أَعْطَيْتُهُ الْكِتَابَ
+
+Artinya: Jika Muhammad datang kepadaku hari ini, aku akan memberinya buku.
+
+Contoh ini diajukan kepada mahasiswa sebagai latihan untuk mengidentifikasi jenis proposisi. Keterangan الْيَوْمَ (hari ini) merupakan penentuan waktu tertentu, sehingga bagian tersebut perlu diperhatikan ketika mengklasifikasikan proposisi berdasarkan keadaan muqaddam.
+
+Dosen juga menyebut beberapa contoh lain dan meminta mahasiswa mengenali penanda seperti qad yakūnu dan qad lā yakūnu.
+
+Dalam interaksi tersebut, terdapat pertanyaan mengenai perbedaan antara penanda muttaṣilah dan munfaṣilah. Dosen menjelaskan bahwa keduanya pada dasarnya menggunakan susunan yang sama untuk beberapa bentuk, sedangkan perbedaan yang paling jelas tampak pada kulliyyah mūjabah.
+
+Kulliyyah mūjabah pada muttaṣilah menggunakan kullamā, matā, dan mahmā. Sementara itu, kulliyyah mūjabah pada munfaṣilah menggunakan dā’iman.
+
+Dosen juga kembali menjelaskan perbedaan penanda juz’iyyah sālibah dalam sebagian kitab. Ada kitab yang menggunakan qad lā yakūnu, sedangkan kitab lainnya menggunakan laysa dā’iman untuk munfaṣilah. Dalam perkuliahan ini tetap digunakan penanda yang sesuai dengan kitab yang sedang dipelajari, yaitu qad lā yakūnu pada kedua jenis qadiyyah.
+
+## 15. Penjelasan Tambahan Mengenai Penanda Kulliyyah Mūjabah
+
+Dalam dialog kelas, mahasiswa kembali menanyakan apakah penanda dā’iman hanya digunakan pada munfaṣilah atau juga digunakan pada muttaṣilah.
+
+Dosen menjelaskan bahwa kedua jenis tersebut memiliki penanda yang berbeda pada bentuk kulliyyah mūjabah.
+
+Pada muttaṣilah digunakan:
+
+كُلَّمَا، مَتَى، مَهْمَا
+
+Sedangkan pada munfaṣilah digunakan:
+
+دَائِمًا
+
+Jadi, perbedaan tersebut bukan berarti bahwa bentuk universal afirmatif hanya ada pada salah satu jenis qadiyyah. Keduanya tetap mempunyai kulliyyah mūjabah, tetapi ungkapan yang digunakan untuk menunjukkan cakupan universalnya berbeda.
+
+Dosen lalu menegaskan bahwa untuk bentuk-bentuk lainnya, penanda yang digunakan dalam kitab perkuliahan adalah sama, yaitu laysa al-battah untuk kulliyyah sālibah, qad yakūnu untuk juz’iyyah mūjabah, dan qad lā yakūnu untuk juz’iyyah sālibah.
+
+Mahasiswa diminta mengikuti susunan kitab tersebut agar tidak mengalami kebingungan akibat perbedaan redaksi dalam kitab-kitab lain.
+
+## 16. Peralihan dari Pembahasan Jenis Proposisi ke Aḥkām al-Qaḍāyā
+
+Setelah seluruh pembahasan mengenai qadiyyah selesai, dosen menyampaikan bahwa materi berikutnya adalah أَحْكَامُ الْقَضَايَا (aḥkām al-qaḍāyā), yaitu hukum-hukum proposisi.
+
+Pembahasan ini berkaitan dengan الاستدلال (al-istidlāl), yaitu proses penarikan kesimpulan atau penalaran.
+
+Dosen menyebutkan bahwa istidlāl terbagi menjadi dua:
+
+1. استدلال مباشر (istidlāl mubāsyir), yaitu penalaran langsung.
+2. استدلال غير مباشر (istidlāl ghayr mubāsyir), yaitu penalaran tidak langsung.
+
+Pada bagian rekaman, penyebutan hubungan antara al-tanāquḍ, al-‘aks al-mustawī, dan jenis istidlāl terdengar kurang jelas. Namun, dosen kemudian secara eksplisit menyatakan bahwa aḥkām al-qaḍāyā yang akan dipelajari dalam bagian ini mencakup dua pembahasan utama, yaitu al-tanāquḍ dan al-‘aks al-mustawī.
+
+Adapun القياس (al-qiyās) juga disebutkan dalam konteks pembahasan mengenai istidlāl.
+
+Dosen kemudian menjelaskan bahwa dalam setiap pembahasan tersebut terdapat tiga unsur yang perlu dipelajari:
+
+- Definisi.
+- Syarat-syarat.
+- Hukum atau ketentuan penerapannya.
+
+Dengan demikian, ketika mempelajari al-tanāquḍ, mahasiswa akan mempelajari definisi al-tanāquḍ, syarat-syaratnya, dan hukum-hukum proposisi yang berkaitan dengannya.
+
+Hal yang sama berlaku pada al-‘aks al-mustawī. Mahasiswa harus mengetahui definisinya, syarat-syarat penerapannya, serta hukum-hukum proposisi yang berkaitan dengan pembalikan tersebut.
+
+Dosen menekankan bahwa kedua pembahasan ini sangat berkaitan dengan materi sebelumnya. Itulah sebabnya mahasiswa harus memahami pembagian qadiyyah dan menghafal ṣuwar atau penanda setiap bentuk proposisi. Pengetahuan tersebut diperlukan agar dapat menentukan hubungan antarproposisi ketika mempelajari al-tanāquḍ dan al-‘aks al-mustawī.
+
+## 17. Penutup Perkuliahan
+
+Karena waktu perkuliahan telah berakhir, dosen memutuskan untuk menghentikan pembahasan sampai pada materi tersebut.
+
+Materi berikutnya akan dimulai pada pertemuan mendatang, yaitu pembahasan mengenai al-tanāquḍ dan al-‘aks al-mustawī.
+
+Dosen juga menyampaikan permohonan maaf karena sempat harus turun ke majelis atau مجلس الكلية (majlis al-kulliyyah), yaitu suatu forum di lingkungan fakultas yang memang harus beliau hadiri.
+
+Dengan demikian, materi pertemuan ini ditutup setelah pembahasan tentang pembagian qadiyyah syarṭiyyah berdasarkan keadaan muqaddam, penanda-penanda bentuk proposisi, dan pengantar mengenai aḥkām al-qaḍāyā.
+
+Dalam dialog penutup, dosen juga kembali mengulangi salah satu penanda yang baru dibahas, yaitu:
+
+لَيْسَ دَائِمًا
+
+Ungkapan tersebut muncul dalam konteks penjelasan mengenai penanda juz’iyyah sālibah pada sebagian kitab. Dosen menegaskan kembali bahwa dalam perkuliahan ini mahasiswa tetap mengikuti redaksi kitab yang dipakai.
+
+## 18. Percakapan Selingan Mengenai Suara dan Majelis Fakultas
+
+Di tengah pembahasan, terdapat interupsi karena dosen mendengar suara dari tempat lain. Beliau bertanya dari mana suara tersebut berasal dan menyebut bahwa suara itu terdengar dari arah depan atau dari tempat salat.
+
+Dosen sempat mengira suara tersebut berasal dari Doktor ‘Awwād, kemudian menyadari bahwa suara itu terdengar dari tempat lain. Beliau menjelaskan bahwa dirinya tidak ingin sampai salah mengira atau mencampuradukkan suara orang yang sedang berbicara.
+
+Dalam percakapan tersebut, ada pembicaraan mengenai keberadaan seseorang di majelis fakultas. Dosen mengatakan bahwa beliau harus menghadiri majelis tersebut, tetapi akan menyelesaikan sedikit urusan dengan mahasiswa terlebih dahulu sebelum turun.
+
+Kemudian terdapat percakapan mengenai seseorang yang hendak turun ke kantor. Dosen menyuruh orang tersebut mengambil kunci dan menjelaskan bahwa tempatnya sudah terbuka.
+
+Bagian ini merupakan interupsi percakapan selama perkuliahan, bukan pembahasan substantif mengenai materi manṭiq.
+
+## 19. Percakapan Setelah Perkuliahan Mengenai Kitab dan Mazhab Māturīdiyyah
+
+Setelah pembahasan manṭiq berakhir, terdapat percakapan singkat mengenai sebuah kitab yang membahas المدرسة الماتريدية (al-madrasah al-Māturīdiyyah), yaitu aliran atau mazhab Māturīdiyyah.
+
+Salah satu orang bertanya mengenai kitab tersebut, khususnya apakah kitab itu membahas mazhab Māturīdiyyah secara keseluruhan.
+
+Dijelaskan bahwa kitab tersebut memang membicarakan ilmu kalam Māturīdiyyah dari awal hingga akhir. Kitab itu disebut sebagai تلخيص للمدرسة الماتريدية, yaitu ringkasan atau ikhtisar mengenai mazhab Māturīdiyyah.
+
+Dalam percakapan tersebut juga muncul pertanyaan yang redaksinya kurang jelas mengenai apakah seseorang mengikuti mazhab Māturīdiyyah. Jawabannya adalah bahwa keduanya sama-sama dibicarakan atau dianggap sama dalam konteks percakapan tersebut. Akan tetapi, transkripsi tidak cukup jelas untuk memastikan maksud tepat dari dialog singkat itu.
+
+## 20. Penjelasan Tambahan Mengenai al-Mawḍū‘ dan al-Maḥmūl
+
+Pada bagian akhir percakapan, salah seorang mahasiswa bertanya mengenai maksud ungkapan yang berkaitan dengan الموضوع والمحمول مفهومًا (al-mawḍū‘ wa al-maḥmūl mafhūman), yaitu subjek dan predikat dari segi konsep atau pengertiannya.
+
+Dosen menanggapi bahwa bagian tersebut tidak perlu diperdalam melalui berbagai cabang penjelasan yang lebih rumit. Beliau mengatakan bahwa penjelasannya sudah disampaikan pada awal perkuliahan dan bahwa rincian-rincian tersebut bukan bagian yang perlu dikuasai dalam tingkat pembelajaran mahasiswa saat ini. Menurut beliau, rincian itu lebih sesuai untuk pembahasan tingkat lanjut atau الدراسات العليا (al-dirāsāt al-‘ulyā).
+
+Hal terpenting yang harus dipahami adalah:
+
+- Yang dimaksud dengan al-mawḍū‘ adalah أفراد الموضوع (afrād al-mawḍū‘), yaitu individu-individu atau objek-objek yang termasuk dalam cakupan subjek.
+- Yang dimaksud dengan al-maḥmūl adalah مفهوم المحمول (mafhūm al-maḥmūl), yaitu konsep atau pengertian predikat.
+
+Dosen kemudian memberikan contoh:
+
+الطُّلَّابُ فَاهِمُونَ
+
+Artinya: Para mahasiswa memahami.
+
+Dalam proposisi tersebut, الطُّلَّابُ (al-ṭullāb) merupakan al-mawḍū‘ atau subjek, sedangkan فَاهِمُونَ (fāhimūn) merupakan al-maḥmūl atau predikat.
+
+Ketika mengatakan bahwa para mahasiswa memahami, yang dinyatakan bukanlah bahwa konsep mahasiswa memiliki konsep pemahaman. Maksudnya adalah bahwa konsep memahami atau pengertian pemahaman diterapkan kepada individu-individu yang termasuk dalam kelompok mahasiswa.
+
+Dengan kata lain, dosen menjelaskan bahwa hukum atau predikat berupa konsep pemahaman diberikan kepada individu-individu yang menjadi anggota kelompok mahasiswa, bukan kepada konsep mahasiswa itu sendiri.
+
+Jadi, yang harus diingat adalah bahwa al-mawḍū‘ berkaitan dengan individu-individu yang termasuk dalam cakupan subjek, sedangkan al-maḥmūl berkaitan dengan konsep atau pengertian predikat.
+
+Dosen meminta mahasiswa agar tidak terlalu mempersulit pembahasan dengan berbagai rincian yang belum diperlukan. Untuk tingkat pembelajaran saat ini, cukup dipahami bahwa subjek menunjuk kepada individu-individunya, sedangkan predikat menunjuk kepada konsep atau pengertiannya.
+
+# KESIMPULAN ALUR MATERI
+
+Pembahasan perkuliahan ini dimulai dari pertanyaan mengenai alasan pembagian qadiyyah syarṭiyyah berdasarkan keadaan muqaddam menjadi empat. Jawabannya adalah bahwa hukum dalam proposisi bersyarat dapat berlaku pada seluruh keadaan, pada sebagian keadaan tanpa penentuan, pada sebagian keadaan yang telah ditentukan, atau tanpa keterangan mengenai cakupannya. Dari empat kemungkinan inilah muncul kategori kulliyyah, juz’iyyah, syakhṣiyyah, dan muhmalah.
+
+Setelah menjelaskan definisi dan perbedaan keempat kategori tersebut, dosen beralih kepada ṣuwar atau penanda bentuk proposisi. Qadiyyah syarṭiyyah sendiri terbagi menjadi muttaṣilah dan munfaṣilah. Masing-masing mempunyai empat bentuk: kulliyyah mūjabah, kulliyyah sālibah, juz’iyyah mūjabah, dan juz’iyyah sālibah.
+
+Penanda yang digunakan dalam kitab perkuliahan adalah kullamā, matā, dan mahmā untuk kulliyyah mūjabah pada muttaṣilah; dā’iman untuk kulliyyah mūjabah pada munfaṣilah; laysa al-battah untuk kulliyyah sālibah pada keduanya; qad yakūnu untuk juz’iyyah mūjabah pada keduanya; dan qad lā yakūnu untuk juz’iyyah sālibah pada keduanya. Dosen juga menyebutkan bahwa sebagian kitab lain menggunakan laysa dā’iman untuk juz’iyyah sālibah pada munfaṣilah, tetapi mahasiswa diminta mengikuti redaksi kitab yang sedang dipelajari.
+
+Menghafal seluruh penanda tersebut penting karena akan digunakan ketika mempelajari hukum-hukum proposisi, khususnya al-tanāquḍ dan al-‘aks al-mustawī. Setelah materi klasifikasi dan penanda proposisi selesai, pembahasan berikutnya akan diarahkan kepada definisi, syarat, dan hukum penerapan kedua pembahasan tersebut.
+
+Pada bagian akhir, dosen menambahkan penjelasan singkat mengenai al-mawḍū‘ dan al-maḥmūl. Al-mawḍū‘ berkaitan dengan individu-individu yang termasuk dalam cakupan subjek, sedangkan al-maḥmūl berkaitan dengan konsep predikat yang diterapkan kepada individu-individu tersebut.

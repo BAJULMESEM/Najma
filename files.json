@@ -349,9 +349,39 @@
               "path": "texts/LITERAL MUHADOROH/MANTIQ/15.txt"
             },
             {
+              "name": "16.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/16.txt"
+            },
+            {
+              "name": "17.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/17.txt"
+            },
+            {
+              "name": "18.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/18.txt"
+            },
+            {
+              "name": "19.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/19.txt"
+            },
+            {
               "name": "2.txt",
               "type": "file",
               "path": "texts/LITERAL MUHADOROH/MANTIQ/2.txt"
+            },
+            {
+              "name": "20.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/20.txt"
+            },
+            {
+              "name": "21.txt",
+              "type": "file",
+              "path": "texts/LITERAL MUHADOROH/MANTIQ/21.txt"
             },
             {
               "name": "3.txt",
@@ -851,9 +881,44 @@
               "path": "texts/PELAJARAN/maantiq/14.txt"
             },
             {
+              "name": "15.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/15.txt"
+            },
+            {
+              "name": "16.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/16.txt"
+            },
+            {
+              "name": "17.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/17.txt"
+            },
+            {
+              "name": "18.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/18.txt"
+            },
+            {
+              "name": "19.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/19.txt"
+            },
+            {
               "name": "2.txt",
               "type": "file",
               "path": "texts/PELAJARAN/maantiq/2.txt"
+            },
+            {
+              "name": "20.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/20.txt"
+            },
+            {
+              "name": "21.txt",
+              "type": "file",
+              "path": "texts/PELAJARAN/maantiq/21.txt"
             },
             {
               "name": "3.txt",

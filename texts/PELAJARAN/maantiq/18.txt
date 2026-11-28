@@ -1,0 +1,1557 @@
+# PENJELASAN LENGKAP MATERI KULIAH MANṬIQ
+## تركيب القضية الشرطية (Penyusunan Proposisi Kondisional), التناقض (Kontradiksi), Syarat-Syarat Kontradiksi, dan Bentuk-Bentuk Pertentangan Proposisi
+
+## 1. Pengantar Perkuliahan dan Keterangan tentang Materi Tambahan
+
+Pada awal perkuliahan, dosen menyampaikan bahwa setelah pembahasan materi utama, ia tetap bersedia mengadakan مراجعات (murāja‘āt), yaitu sesi pengulangan dan peninjauan kembali materi. Mahasiswa juga dipersilakan mengajukan pertanyaan mengenai bagian yang belum dipahami. Dosen menegaskan bahwa dirinya tidak mempunyai masalah dalam menjelaskan materi; persoalan yang sebenarnya justru terletak pada mahasiswa, yaitu apakah mereka mampu memahami penjelasan tersebut atau tidak. Dengan nada bercanda, ia beberapa kali menekankan harapannya agar mahasiswa benar-benar memahami pelajaran.
+
+Dosen kemudian menyampaikan bahwa mereka mungkin akan mengambil sedikit gambaran mengenai الموجهات (al-muwajjihāt), yaitu proposisi-proposisi modal atau proposisi yang memuat جهة الحكم (aspek modalitas suatu putusan). Akan tetapi, pembahasan tersebut hanya berupa pengenalan, bukan penjelasan secara menyeluruh. Ia juga menegaskan bahwa pembahasan al-muwajjihāt berada di luar مقرر (kurikulum resmi mata kuliah), di luar الكتاب (materi buku yang menjadi pegangan), dan di luar الامتحان (ujian). Materi tersebut baru mungkin dibicarakan setelah seluruh kewajiban dalam pembelajaran buku selesai.
+
+Mahasiswa kemudian menyinggung urutan pembahasan mengenai الواجب (wajib), السنة المؤكدة (sunnah muakkadah), dan المستحب (mustahab). Dalam percakapan itu juga muncul pertanyaan mengenai pembagian hukum menurut mazhab Hanafi, khususnya perbedaan antara الفرض (farḍ) dan الواجب (wājib). Dosen bertanya kepada mahasiswa apakah ia bermazhab Hanafi, lalu menanyakan dari mana mereka memperoleh pembagian tersebut dan apa perbedaan antara farḍ dan wajib. Namun, percakapan itu tidak berkembang menjadi penjelasan mengenai perbedaan kedua istilah tersebut dalam perkuliahan kali ini.
+
+Dosen kemudian menanyakan mazhab fikih yang dianut para mahasiswa. Ada yang menjawab Maliki, Syafi‘i, dan Hanbali. Ia juga menanyakan asal negara mahasiswa yang menganut mazhab Hanbali. Seorang mahasiswa menjawab bahwa ia berasal dari Nigeria dan mempelajari mazhab Hanbali di sana. Ketika ditanya apakah ada mahasiswa lain yang bermazhab Hanbali, jawabannya menunjukkan bahwa tidak banyak atau tidak ada yang lain.
+
+Dalam percakapan tersebut muncul pula istilah Wahhabi. Dosen menegaskan bahwa الوهابية (Wahhabiyah) bukanlah sebuah mazhab fikih. Dengan demikian, bagian awal perkuliahan berisi percakapan ringan mengenai sesi pengulangan, kemungkinan pembahasan materi tambahan, dan latar belakang mazhab fikih para mahasiswa.
+
+Setelah percakapan tersebut, dosen memulai pelajaran dengan basmalah, hamdalah, serta selawat dan salam kepada Nabi Muhammad ﷺ, keluarga, sahabat, dan orang-orang yang mengikuti petunjuk beliau.
+
+## 2. Posisi Pembahasan تركيب القضية الشرطية dalam Perkuliahan
+
+Dosen menjelaskan bahwa materi utama yang akan dipelajari adalah أحكام القضايا (aḥkām al-qaḍāyā), yaitu hukum-hukum atau hubungan-hubungan yang berlaku pada proposisi. Akan tetapi, sebelum masuk ke pembahasan utama tersebut, ia terlebih dahulu akan menjelaskan satu bagian kecil mengenai تركيب القضية الشرطية (tarkīb al-qaḍiyyah al-syarṭiyyah), yaitu penyusunan proposisi kondisional.
+
+Dosen menegaskan beberapa kali bahwa pembahasan تركيب القضية الشرطية ini bukan bagian utama yang akan diujikan. Ia menyebutnya sebagai bagian tambahan atau pelengkap pembahasan, bukan materi wajib yang harus dikuasai untuk ujian. Namun, karena bagian tersebut tercantum dalam kitab yang dipelajari, tepatnya pada halaman 73, ia merasa perlu menjelaskannya sebagai bentuk الوفاء بحق المصنف والشارح, yaitu memenuhi hak atau menghargai karya penulis kitab dan pensyarahnya yang telah memasukkan pembahasan tersebut.
+
+Dengan demikian, tujuan pembahasan ini adalah memberikan pengetahuan tambahan agar mahasiswa memahami struktur proposisi kondisional secara lebih utuh. Setelah pembahasan tersebut selesai, barulah mereka memasuki pokok pelajaran, yaitu التناقض (al-tanāquḍ), kemudian العكس المستوي (al-‘aks al-mustawī), dan pembahasan mengenai bentuk-bentuk pembalikan proposisi lainnya.
+
+## 3. Pengertian Dasar القضية الشرطية dan Susunannya
+
+Untuk memahami tarkīb al-qaḍiyyah al-syarṭiyyah, dosen terlebih dahulu mengingatkan kembali pengertian القضية الشرطية (proposisi kondisional).
+
+قضية شرطيّة adalah proposisi yang terdiri atas dua bagian, yaitu المقدم (al-muqaddam) dan التالي (al-tālī). Kedua bagian tersebut pada asalnya merupakan dua proposisi tersendiri. Namun, setelah dimasukkan أداة الشرط (adāt al-syarṭ), yaitu perangkat atau kata penghubung kondisional, keduanya tergabung menjadi satu proposisi kondisional.
+
+Dosen menggunakan contoh:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Artinya: Setiap kali matahari terbit, siang hari pun ada.
+
+Proposisi tersebut, setelah disusun dengan perangkat kondisional كُلَّمَا (kullamā), menjadi satu القضية الشرطية. Akan tetapi, sebelum proses penyusunan itu dilakukan, sebenarnya terdapat dua proposisi yang berbeda, yaitu:
+
+الشَّمْسُ طَالِعَةٌ
+
+Artinya: Matahari sedang terbit.
+
+النَّهَارُ مَوْجُودٌ
+
+Artinya: Siang hari itu ada.
+
+Masing-masing kalimat tersebut merupakan قضية حملية (qaḍiyyah ḥamliyyah), yaitu proposisi kategoris yang mempunyai موضوع (mawḍū‘) dan محمول (maḥmūl). Dalam contoh pertama, matahari merupakan subjek dan keadaan terbit merupakan predikat. Dalam contoh kedua, siang hari merupakan subjek dan keberadaan merupakan predikat.
+
+Dengan demikian, sebelum dimasukkan perangkat kondisional, terdapat dua proposisi kategoris. Setelah keduanya digabungkan melalui أداة الشرط, terbentuk satu proposisi kondisional.
+
+Hal ini menunjukkan perbedaan antara jumlah bagian penyusun sebuah proposisi dan jumlah proposisi yang terbentuk setelah penyusunan. Pada asalnya, proposisi kondisional tersusun dari dua proposisi, tetapi setelah تركيب (tarkīb) dilakukan, hasilnya merupakan satu proposisi.
+
+Dosen kemudian menjelaskan bahwa proposisi secara umum dalam pembahasan ini dapat berupa tiga bentuk, yaitu:
+
+Pertama, القضية الحملية (al-qaḍiyyah al-ḥamliyyah), yaitu proposisi kategoris.
+
+Kedua, القضية الشرطية المتصلة (al-qaḍiyyah al-syarṭiyyah al-muttaṣilah), yaitu proposisi kondisional bersambung atau proposisi kondisional yang menunjukkan hubungan keterkaitan antara مقدم dan تالي.
+
+Ketiga, القضية الشرطية المنفصلة (al-qaḍiyyah al-syarṭiyyah al-munfaṣilah), yaitu proposisi kondisional terpisah atau disjungtif, yang menunjukkan hubungan pemisahan antara dua bagian.
+
+Karena suatu proposisi kondisional pada asalnya dibentuk dari dua proposisi, maka kedua bagiannya dapat tersusun dari tiga jenis proposisi tersebut. Berdasarkan kemungkinan penyusunan itu, terdapat enam bentuk utama.
+
+## 4. Enam Bentuk تركيب القضية الشرطية
+
+Dosen membagi kemungkinan penyusunan proposisi kondisional menjadi dua kelompok besar. Kelompok pertama adalah bentuk yang kedua bagiannya berasal dari jenis proposisi yang sama. Kelompok kedua adalah bentuk yang kedua bagiannya berasal dari jenis proposisi yang berbeda.
+
+Secara keseluruhan, terdapat enam kemungkinan, yaitu tiga bentuk pertama yang komponennya sejenis dan tiga bentuk berikutnya yang komponennya berbeda.
+
+### A. Proposisi Kondisional yang Tersusun dari Dua Proposisi Kategoris
+
+Bentuk pertama adalah proposisi kondisional yang مقدم dan تالي-nya sama-sama berupa قضية حملية.
+
+Contohnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Artinya: Setiap kali matahari terbit, siang hari pun ada.
+
+Sebagaimana telah dijelaskan, sebelum penyusunan kondisional dilakukan, terdapat dua proposisi kategoris:
+
+الشَّمْسُ طَالِعَةٌ
+
+النَّهَارُ مَوْجُودٌ
+
+Keduanya merupakan proposisi kategoris karena masing-masing mempunyai subjek dan predikat. Proposisi pertama menyatakan bahwa matahari terbit, sedangkan proposisi kedua menyatakan bahwa siang hari ada.
+
+Setelah dimasukkan perangkat kondisional كُلَّمَا, kedua proposisi tersebut menjadi مقدم dan تالي dari satu proposisi kondisional. Jadi, bentuk pertama ini disebut sebagai proposisi kondisional yang tersusun dari dua proposisi kategoris.
+
+### B. Proposisi Kondisional yang Tersusun dari Dua Proposisi Kondisional Bersambung
+
+Bentuk kedua adalah proposisi kondisional yang kedua bagiannya sama-sama berupa قضية شرطية متصلة, yaitu dua proposisi kondisional bersambung.
+
+Dosen memberikan contoh:
+
+كُلَّمَا كَانَ الشَّيْءُ إِنْسَانًا كَانَ حَيَوَانًا، وَكُلَّمَا لَمْ يَكُنْ حَيَوَانًا لَمْ يَكُنْ إِنْسَانًا
+
+Artinya kurang lebih: Setiap kali sesuatu merupakan manusia, sesuatu itu merupakan hewan; dan setiap kali sesuatu bukan hewan, sesuatu itu bukan manusia.
+
+Bagian pertama berbentuk proposisi kondisional bersambung:
+
+كُلَّمَا كَانَ الشَّيْءُ إِنْسَانًا كَانَ حَيَوَانًا
+
+Bagian kedua juga berbentuk proposisi kondisional bersambung:
+
+كُلَّمَا لَمْ يَكُنْ حَيَوَانًا لَمْ يَكُنْ إِنْسَانًا
+
+Jadi, kedua bagian penyusunnya sama-sama berupa proposisi متصلة.
+
+Dosen menjelaskan bahwa penyebutan kedua kalimat tersebut dimaksudkan untuk menegaskan makna yang sama melalui penggabungan bentuk afirmasi dan negasi. Kalimat pertama menyebutkan hubungan manusia dan hewan melalui bentuk penetapan, sedangkan kalimat kedua menyebutkannya melalui bentuk penafian. Penjelasan dosen menggambarkan bahwa hubungan yang pertama ditegaskan kembali melalui ungkapan yang memadukan penetapan dan penafian.
+
+Dalam penjelasan tersebut, dosen menghubungkannya dengan pembahasan sebelumnya mengenai المفهوم (al-mafhūm) dan الماصداق (al-māṣdaq), khususnya kaidah bahwa semakin bertambah المفهوم, semakin sedikit الماصداق, dan sebaliknya: semakin sedikit المفهوم, semakin banyak الماصداق.
+
+Ia menggunakan contoh manusia dan hewan untuk mengingatkan kembali hubungan antara keluasan konsep dan cakupan objek. Pembahasan tersebut disampaikan sebagai pengingat terhadap materi sebelumnya, bukan sebagai pembahasan baru yang berdiri sendiri.
+
+Dengan demikian, ciri bentuk kedua adalah kedua unsur penyusun proposisi kondisional sama-sama berupa proposisi متصلة.
+
+### C. Proposisi Kondisional yang Tersusun dari Dua Proposisi Disjungtif
+
+Bentuk ketiga adalah proposisi kondisional yang kedua bagiannya sama-sama berupa قضية شرطية منفصلة (qaḍiyyah syarṭiyyah munfaṣilah).
+
+Dosen memberikan contoh:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْعَدَدُ زَوْجًا أَوْ فَرْدًا
+
+Artinya: Selalu, suatu bilangan itu pasti genap atau ganjil.
+
+Kemudian, proposisi tersebut diikuti oleh:
+
+فَدَائِمًا إِمَّا أَنْ يَكُونَ مُنْقَسِمًا بِمُتَسَاوِيَيْنِ أَوْ غَيْرَ مُنْقَسِمٍ بِمُتَسَاوِيَيْنِ
+
+Artinya kurang lebih: Maka, selalu, bilangan itu pasti dapat dibagi menjadi dua bagian yang sama atau tidak dapat dibagi menjadi dua bagian yang sama.
+
+Bagian pertama menyatakan bahwa bilangan itu termasuk زوج (zawj), yaitu genap, atau فرد (fard), yaitu ganjil. Bagian kedua menjelaskan konsekuensi tersebut melalui pengertian masing-masing:
+
+Makna bilangan genap adalah bilangan yang dapat dibagi menjadi dua bagian yang sama.
+
+Makna bilangan ganjil adalah bilangan yang tidak dapat dibagi menjadi dua bagian yang sama.
+
+Dosen menjelaskan bahwa bagian kedua bukanlah pembicaraan baru yang tidak berhubungan dengan bagian pertama. Bagian kedua merupakan نتيجة (natījah), yaitu hasil atau konsekuensi dari penjelasan sebelumnya. Huruf فَ pada فَدَائِمًا dipahami sebagai fa yang menunjukkan hubungan akibat atau konsekuensi.
+
+Dengan kata lain, ketika dikatakan bahwa suatu bilangan selalu genap atau ganjil, penjelasan berikutnya menyebutkan karakteristik masing-masing: genap berarti dapat dibagi menjadi dua bagian yang sama, sedangkan ganjil berarti tidak dapat dibagi menjadi dua bagian yang sama.
+
+Kedua bagian itu sama-sama berupa proposisi منفصلة. Oleh sebab itu, contoh ini merupakan bentuk proposisi kondisional yang tersusun dari dua proposisi disjungtif.
+
+Dosen juga menegaskan bahwa contoh-contoh tersebut menunjukkan penguatan makna yang telah disebutkan sebelumnya. Penjelasan mengenai pembagian bilangan genap dan ganjil tidak dimaksudkan untuk memperkenalkan makna yang sama sekali baru, tetapi untuk memperjelas kandungan proposisi pertama melalui karakteristik masing-masing bagian.
+
+### D. Proposisi Kondisional yang Tersusun dari Proposisi Kategoris dan Proposisi Bersambung
+
+Bentuk keempat adalah proposisi kondisional yang kedua bagiannya berasal dari jenis yang berbeda, yaitu satu قضية حملية dan satu قضية شرطية متصلة.
+
+Dosen memberikan contoh:
+
+مُحَمَّدٌ أَزْهَرِيٌّ، فَكُلَّمَا اجْتَهَدَ فِي دَرْسِهِ نَجَحَ فِي الِامْتِحَانِ
+
+Artinya: Muhammad adalah mahasiswa Al-Azhar; maka, setiap kali ia bersungguh-sungguh dalam pelajarannya, ia berhasil dalam ujian.
+
+Bagian pertama, yaitu محمد أزهري, merupakan proposisi kategoris. Bagian kedua, yaitu كلما اجتهد في درسه نجح في الامتحان, merupakan proposisi kondisional bersambung.
+
+Karena kedua unsur tersebut berbeda jenis, bentuk ini termasuk salah satu bentuk تركيب القضية الشرطية المختلفتين, yakni penyusunan dua bagian yang tidak sejenis.
+
+Dalam contoh lain yang disampaikan dosen, terdapat kalimat:
+
+مُحَمَّدٌ الْأَزْهَرِيُّ فَإِمَّا أَنْ يَكُونَ شَافِعِيًّا أَوْ شَافِعِيًّا
+
+Contoh tersebut dijelaskan sebagai bentuk yang menggabungkan proposisi kategoris dengan proposisi منفصلة. Namun, dalam rekaman, kata yang muncul pada kedua alternatif sama-sama terdengar شافعيًا. Karena itu, bunyi contoh tersebut tidak dapat dipastikan apakah memang demikian atau terdapat kesalahan dalam perekaman. Yang jelas dari penjelasan dosen adalah bahwa bentuk ini dimaksudkan sebagai gabungan antara قضية حملية dan قضية منفصلة.
+
+### E. Proposisi Kondisional yang Tersusun dari Proposisi Kategoris dan Proposisi Disjungtif
+
+Bentuk kelima juga termasuk kelompok proposisi yang kedua bagiannya berbeda jenis. Dalam kategori ini, satu bagian berupa قضية حملية, sedangkan bagian lainnya berupa قضية منفصلة.
+
+Contoh yang disebutkan sebelumnya adalah:
+
+مُحَمَّدٌ أَزْهَرِيٌّ، فَإِمَّا أَنْ يَكُونَ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Artinya: Muhammad adalah mahasiswa Al-Azhar; maka, ia mungkin seorang pengikut mazhab Syafi‘i atau mazhab Hanafi.
+
+Contoh tersebut memperlihatkan penggabungan proposisi kategoris, yaitu Muhammad adalah mahasiswa Al-Azhar, dengan proposisi disjungtif, yaitu ia termasuk salah satu dari dua kemungkinan mazhab yang disebutkan.
+
+Dalam bagian rekaman, pengucapan contoh tersebut tidak sepenuhnya konsisten. Pada satu bagian dosen terdengar mengulang kata شافعيًا untuk kedua alternatif, sedangkan pada bagian lain ia menyebutkan شافعيًا أو حنفيًا. Karena ketidakjelasan tersebut berasal dari rekaman, contoh yang pasti adalah struktur yang dijelaskan dosen: satu proposisi kategoris digabungkan dengan satu proposisi disjungtif.
+
+### F. Proposisi Kondisional yang Tersusun dari Proposisi Bersambung dan Proposisi Disjungtif
+
+Bentuk keenam adalah proposisi kondisional yang kedua bagiannya masing-masing berupa jenis proposisi kondisional yang berbeda, yaitu satu متصلة dan satu منفصلة.
+
+Dosen menyebutkan bentuk ini sebagai salah satu kemungkinan penyusunan proposisi kondisional, tetapi tidak menguraikan contoh khusus secara panjang. Ia mengatakan bahwa contoh-contohnya tidak tersembunyi bagi orang yang mau merenungkan susunan tersebut.
+
+Dengan demikian, enam kemungkinan penyusunan proposisi kondisional dapat dirangkum berdasarkan jenis kedua bagian penyusunnya:
+
+Pertama, dua proposisi kategoris.
+
+Kedua, dua proposisi kondisional bersambung.
+
+Ketiga, dua proposisi disjungtif.
+
+Keempat, proposisi kategoris dan proposisi bersambung.
+
+Kelima, proposisi kategoris dan proposisi disjungtif.
+
+Keenam, proposisi bersambung dan proposisi disjungtif.
+
+Pembagian tersebut menunjukkan bahwa penyusunan proposisi kondisional tidak terbatas pada penggabungan dua proposisi kategoris. Kedua bagian yang membentuknya dapat berasal dari jenis proposisi yang sama ataupun berbeda.
+
+## 5. Perubahan Status Dua Proposisi Setelah Diberi أداة الاتصال dan أداة الانفصال
+
+Setelah menjelaskan keenam bentuk penyusunan tersebut, dosen mengajak mahasiswa kembali membaca penjelasan kitab.
+
+Dalam kitab dijelaskan bahwa طرفا الشرطية, yaitu dua bagian proposisi kondisional yang terdiri atas مقدم dan تالي, meskipun setelah penyusunan menjadi satu proposisi, pada asalnya merupakan dua proposisi tersendiri.
+
+Kedua bagian tersebut sebelum digabungkan merupakan قضيتان تامتان, yaitu dua proposisi yang telah sempurna dari segi penyampaiannya. Akan tetapi, setelah ditambahkan أداة الاتصال atau أداة الانفصال, keduanya keluar dari keadaan sebagai proposisi yang berdiri sendiri secara sempurna.
+
+Dosen memberikan contoh:
+
+الشَّمْسُ طَالِعَةٌ
+
+Kalimat tersebut merupakan proposisi lengkap karena sudah menyampaikan suatu putusan.
+
+Namun, ketika dimasukkan ke dalam susunan kondisional dan diberi perangkat penghubung, bentuknya menjadi:
+
+إِنْ كَانَتِ الشَّمْسُ طَالِعَةً
+
+Artinya: Jika matahari sedang terbit ...
+
+Kalimat tersebut belum menyampaikan putusan yang lengkap apabila berdiri sendiri. Ia membutuhkan bagian berikutnya sebagai تالي, misalnya:
+
+إِنْ كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Artinya: Jika matahari sedang terbit, maka siang hari ada.
+
+Jadi, tambahan أداة الاتصال menyebabkan bagian pertama menjadi مقدم yang menunggu penyempurnaan melalui bagian berikutnya.
+
+Hal yang sama berlaku dalam proposisi disjungtif. Kalimat:
+
+الْعَدَدُ زَوْجٌ
+
+Artinya: Bilangan itu genap.
+
+Merupakan proposisi yang lengkap. Namun, ketika dimasukkan ke dalam susunan dengan perangkat pemisah, misalnya:
+
+الْعَدَدُ زَوْجٌ أَوْ فَرْدٌ
+
+Artinya: Bilangan itu genap atau ganjil.
+
+Kalimat pertama tidak lagi diperlakukan sebagai satu putusan tersendiri yang berdiri sendiri dalam susunan tersebut, tetapi menjadi bagian dari proposisi disjungtif.
+
+Dengan demikian, dua bagian proposisi kondisional pada asalnya merupakan dua proposisi yang sempurna. Akan tetapi, setelah dimasukkan perangkat اتصال atau انفصال, keduanya menjadi unsur-unsur penyusun dari satu proposisi kondisional.
+
+Setelah menyelesaikan pembahasan tambahan ini, dosen menghapus papan tulis dan mengakhiri bagian pendahuluan. Ia kemudian menyatakan bahwa pembahasan mengenai definisi proposisi dan pembagiannya telah selesai, sehingga sekarang tiba waktunya memasuki أحكام القضايا.
+
+Dosen menyebutkan bahwa pembahasan utama akan dimulai dengan hukum pertama, yaitu التناقض.
+
+# BAGIAN KEDUA
+# التناقض (KONTRADIKSI)
+
+## 6. Mengapa التناقض Didahulukan daripada Hukum-Hukum Proposisi Lainnya?
+
+Dosen menjelaskan bahwa أحكام القضايا (hukum-hukum proposisi) tidak hanya terdiri atas التناقض. Masih ada pembahasan lain, seperti:
+
+العَكْسُ الْمُسْتَوِي (al-‘aks al-mustawī), yaitu pembalikan sederhana atau konversi proposisi.
+
+عَكْسُ النَّقِيضِ الْمُوَافِق (‘aks al-naqīḍ al-muwāfiq).
+
+عَكْسُ النَّقِيضِ الْمُخَالِف (‘aks al-naqīḍ al-mukhālif).
+
+Meskipun demikian, dosen memulai pembahasan hukum-hukum proposisi dengan التناقض. Menurutnya, ada dua alasan mengapa pembahasan ini layak didahulukan.
+
+Alasan pertama adalah karena pembahasan العكس المستوي terkadang membutuhkan التناقض. Ketika membahas العكس المستوي, mahasiswa akan memerlukan konsep kontradiksi untuk menjelaskan atau membuktikan kebenaran bentuk pembalikan tertentu.
+
+Dengan kata lain, التناقض menjadi salah satu dasar yang diperlukan ketika seseorang ingin menunjukkan صحة العكس, yaitu kebenaran suatu pembalikan proposisi. Oleh karena itu, pembahasan kontradiksi harus didahulukan agar mahasiswa mempunyai bekal ketika memasuki pembahasan berikutnya.
+
+Alasan kedua adalah bahwa التناقض lebih umum daripada العكس. Kontradiksi mencakup seluruh proposisi. Tidak ada satu pun proposisi yang keluar dari kemungkinan mempunyai نقيض (naqīḍ), yaitu proposisi yang berlawanan dengannya dalam hubungan kontradiktif.
+
+Sebaliknya, tidak semua proposisi mempunyai bentuk pembalikan. Ada proposisi tertentu yang tidak dapat dibalik melalui العكس المستوي atau bentuk عكس النقيض tertentu.
+
+Dosen memberikan contoh bahwa الجزئية السالبة, yaitu proposisi partikular negatif, tidak mempunyai pembalikan dalam pembahasan العكس المستوي. Ia juga menyebutkan bahwa الجزئية الموجبة, yaitu proposisi partikular afirmatif, tidak mempunyai pembalikan dalam bentuk العكس النقيض الموافق sebagaimana diterangkan dalam pelajaran.
+
+Artinya, terdapat sejumlah proposisi yang tidak mempunyai bentuk pembalikan tertentu. Akan tetapi, tidak ada proposisi yang tidak mempunyai نقيض.
+
+Karena التناقض lebih luas cakupannya dan diperlukan dalam pembahasan lain, maka ia dianggap حقيق بالتقديم, yaitu layak dan pantas didahulukan daripada hukum-hukum proposisi lainnya.
+
+Dosen juga mengingatkan bahwa apabila mahasiswa ditanya dalam ujian mengapa التناقض didahulukan, jawabannya sudah terdapat dalam ungkapan kitab:
+
+لِتَوَقُّفِ غَيْرِهِ عَلَيْهِ أَحْيَانًا
+
+Artinya: Karena pembahasan lainnya terkadang bergantung kepadanya.
+
+Jadi, alasan pertama yang secara eksplisit disebut dalam kitab adalah ketergantungan sebagian pembahasan lainnya kepada التناقض. Alasan kedua yang dijelaskan dosen adalah keluasan cakupan التناقض dibandingkan dengan pembalikan proposisi.
+
+## 7. Definisi التناقض
+
+Dosen kemudian menjelaskan definisi التناقض:
+
+التَّنَاقُضُ اخْتِلَافُ قَضِيَّتَيْنِ بِحَيْثُ يَلْزَمُ مِنْ صِدْقِ كُلٍّ مِنْهُمَا كَذِبُ الْأُخْرَى وَبِالْعَكْسِ لِذَاتِهِ
+
+Artinya: Kontradiksi adalah perbedaan antara dua proposisi dengan keadaan yang mengharuskan bahwa apabila salah satunya benar, yang lainnya pasti salah, dan sebaliknya, karena hakikat perbedaan itu sendiri.
+
+Definisi tersebut terdiri atas beberapa unsur penting yang harus dipahami secara terpisah.
+
+Pertama, اختلاف قضيتين, yaitu perbedaan antara dua proposisi.
+
+Kedua, بحيث يلزم من صدق كل منهما كذب الأخرى وبالعكس, yaitu perbedaan yang menyebabkan apabila salah satu proposisi benar, proposisi lainnya harus salah, dan sebaliknya.
+
+Ketiga, لذاته, yaitu akibat tersebut harus berasal dari hakikat perbedaan kedua proposisi itu sendiri, bukan karena faktor lain yang berada di luar hakikat perbedaan tersebut.
+
+Dosen menegaskan bahwa التناقض merupakan salah satu باب من أبواب الاستدلال, yaitu salah satu jalan atau metode dalam proses pengambilan kesimpulan dan pembuktian.
+
+Karena itu, kontradiksi bukan sekadar hubungan antara dua kalimat yang berbeda. Kontradiksi merupakan hubungan khusus yang dapat digunakan untuk membuktikan suatu kesimpulan.
+
+Dalam hubungan kontradiksi yang sempurna, kedua proposisi tidak mungkin sama-sama benar dan tidak mungkin sama-sama salah. Dengan kata lain:
+
+لَا يَجْتَمِعَانِ وَلَا يَرْتَفِعَانِ
+
+Keduanya tidak dapat berkumpul dalam kebenaran dan tidak dapat sama-sama terangkat atau sama-sama tidak benar.
+
+Apabila proposisi pertama benar, proposisi kedua harus salah. Sebaliknya, apabila proposisi pertama salah, proposisi kedua harus benar.
+
+Sifat inilah yang menjadikan kontradiksi dapat digunakan dalam pembuktian.
+
+## 8. Penggunaan التناقض dalam Dalil الخلف
+
+Dosen menjelaskan bahwa التناقض dapat digunakan dalam proses pembuktian melalui metode yang dikenal dengan دليل الخلف (dalīl al-khalf).
+
+Dalil al-khalf merupakan metode pembuktian dengan cara mengandaikan kebalikan dari suatu kesimpulan yang ingin dibuktikan, kemudian menunjukkan bahwa anggapan tersebut menghasilkan sesuatu yang mustahil atau tidak dapat diterima.
+
+Sebagai contoh, seseorang ingin membuktikan bahwa العالم حادث, yaitu alam bersifat baru atau memiliki permulaan.
+
+Dalam proses pembuktian, ia dapat mengandaikan kebalikan dari kesimpulan tersebut. Setelah itu, ia menunjukkan bahwa anggapan tersebut menghasilkan konsekuensi yang mustahil. Apabila kebalikan tersebut terbukti mustahil, maka proposisi yang menjadi lawannya harus diterima.
+
+Dosen juga memberikan contoh yang berkaitan dengan sifat Tuhan. Misalnya, apabila dikatakan bahwa Tuhan tidak memiliki sifat القدرة (qudrah atau kekuasaan), maka konsekuensinya adalah Tuhan mempunyai sifat yang berlawanan dengan kemampuan atau kekuasaan. Padahal, sifat yang berlawanan tersebut merupakan نقص (kekurangan), sedangkan kekurangan mustahil bagi Tuhan.
+
+Dengan demikian, anggapan bahwa Tuhan tidak memiliki kemampuan menghasilkan konsekuensi yang mustahil. Karena itu, anggapan tersebut ditolak dan ditetapkan lawannya, yaitu bahwa Tuhan memiliki القدرة.
+
+Dosen juga menyampaikan pola argumentasi lain dengan ungkapan:
+
+لَوْ لَمْ يَكُنْ قَدِيمًا لَكَانَ حَادِثًا
+
+Artinya: Seandainya Dia tidak bersifat qadim, tentu Dia bersifat baru.
+
+Kemudian dijelaskan bahwa الحدوث (ḥudūth) dalam konteks tersebut dianggap mustahil karena menimbulkan persoalan الدور (daur) atau التسلسل (tasalsul). Sesuatu yang mengarah kepada kemustahilan juga dianggap mustahil.
+
+Karena itu, untuk membuktikan suatu sifat atau kesimpulan, seseorang terkadang cukup menunjukkan bahwa lawannya akan mengakibatkan sesuatu yang mustahil. Melalui hubungan kontradiksi, penolakan terhadap salah satu proposisi membawa kepada penetapan proposisi yang berlawanan dengannya.
+
+Dosen menekankan bahwa inilah salah satu alasan penting mempelajari التناقض dalam ilmu manṭiq. Kontradiksi menjadi alat dalam pembuktian, terutama ketika seseorang menggunakan دليل الخلف.
+
+Namun, agar metode tersebut dapat diandalkan, hubungan antara kedua proposisi harus benar-benar memenuhi syarat kontradiksi. Tidak cukup hanya terdapat perbedaan antara dua kalimat. Harus dipastikan bahwa kebenaran salah satunya mengharuskan kesalahan yang lain.
+
+## 9. Unsur Pertama Definisi: اختلاف قضيتين
+
+Setelah menyampaikan definisi secara keseluruhan, dosen mulai menguraikan setiap bagian definisi.
+
+Ungkapan pertama adalah:
+
+اخْتِلَافُ قَضِيَّتَيْنِ
+
+Artinya: Perbedaan antara dua proposisi.
+
+Ungkapan ini menunjukkan bahwa kontradiksi harus terjadi antara dua قضية, bukan antara dua مفرد (kata tunggal) dan bukan pula antara satu kata tunggal dengan satu proposisi.
+
+Misalnya, apabila seseorang mengatakan:
+
+زَيْدٌ وَمُحَمَّدٌ
+
+Artinya: Zaid dan Muhammad.
+
+Kedua nama tersebut memang berbeda. Akan tetapi, perbedaan antara Zaid dan Muhammad bukanlah تناقض dalam pengertian teknis ilmu manṭiq. Keduanya hanya merupakan dua مفرد yang berbeda, bukan dua proposisi.
+
+Begitu pula apabila seseorang mengatakan:
+
+مُحَمَّدٌ
+
+dan:
+
+زَيْدٌ قَائِمٌ
+
+Kalimat pertama hanya berupa kata tunggal, sedangkan kalimat kedua merupakan proposisi yang menyatakan bahwa Zaid berdiri. Memang terdapat perbedaan antara keduanya, tetapi tidak dapat disebut kontradiksi karena tidak ada dua proposisi yang saling berlawanan.
+
+Dengan demikian, frasa اختلاف قضيتين berfungsi mengeluarkan dua bentuk perbedaan yang bukan kontradiksi, yaitu perbedaan antara dua kata tunggal dan perbedaan antara satu kata tunggal dengan satu proposisi.
+
+Syarat awal kontradiksi adalah bahwa yang dibandingkan harus benar-benar dua proposisi.
+
+## 10. Unsur Kedua Definisi: بحيث يلزم من صدق كل منهما كذب الأخرى وبالعكس
+
+Bagian selanjutnya dari definisi berbunyi:
+
+بِحَيْثُ يَلْزَمُ مِنْ صِدْقِ كُلٍّ مِنْهُمَا كَذِبُ الْأُخْرَى وَبِالْعَكْسِ
+
+Artinya: Dengan keadaan bahwa kebenaran salah satunya mengharuskan kesalahan yang lainnya, dan sebaliknya.
+
+Bagian ini merupakan inti dari definisi kontradiksi. Tidak semua perbedaan antara dua proposisi menghasilkan kontradiksi. Hanya perbedaan yang menyebabkan hubungan saling meniadakan dalam kebenaran dan kesalahan yang dapat disebut التناقض.
+
+Dosen memberikan contoh:
+
+هَذَا الْجِسْمُ مُتَحَرِّكٌ
+
+Artinya: Benda ini bergerak.
+
+Kemudian:
+
+هَذَا الْجِسْمُ لَيْسَ بِسَاكِنٍ
+
+Artinya: Benda ini tidak diam.
+
+Kedua proposisi tersebut memang berbeda dalam bentuknya. Proposisi pertama berbentuk afirmatif, sedangkan proposisi kedua berbentuk negatif.
+
+Akan tetapi, menurut dosen, keduanya dapat benar secara bersamaan. Apabila suatu benda bergerak, benda tersebut juga tidak diam. Jadi, kebenaran proposisi pertama tidak mengharuskan kesalahan proposisi kedua.
+
+Dengan demikian, keduanya bukan proposisi yang saling bertentangan dalam pengertian teknis.
+
+Dosen juga memberikan contoh lain:
+
+زَيْدٌ سَاكِنٌ
+
+Artinya: Zaid sedang diam.
+
+Kemudian:
+
+زَيْدٌ لَيْسَ بِمُتَحَرِّكٍ
+
+Artinya: Zaid tidak bergerak.
+
+Kedua kalimat tersebut berbeda dalam bentuk afirmasi dan negasi. Namun, keduanya dapat benar secara bersamaan. Seseorang yang sedang diam berarti juga tidak bergerak. Karena itu, hubungan antara kedua kalimat tersebut tidak memenuhi syarat التناقض.
+
+Jadi, perbedaan bentuk bahasa saja tidak cukup. Harus diperiksa apakah hubungan antara kedua proposisi benar-benar mengharuskan salah satu benar dan yang lainnya salah.
+
+Di sinilah pentingnya ungkapan يلزم من صدق كل منهما كذب الأخرى. Jika kedua proposisi ternyata dapat benar secara bersamaan, berarti perbedaan tersebut bukan kontradiksi.
+
+## 11. Unsur Ketiga Definisi: لذاته
+
+Bagian terakhir dari definisi adalah:
+
+لِذَاتِهِ
+
+Artinya: Karena hakikat perbedaan itu sendiri.
+
+Dosen menjelaskan bahwa bagian ini mengeluarkan perbedaan yang memang dapat menyebabkan salah satu proposisi benar dan yang lain salah, tetapi hubungan tersebut tidak muncul karena hakikat pertentangan antara kedua proposisi itu sendiri. Akibat tersebut justru muncul karena adanya faktor lain yang berada di luar hakikat perbedaan tersebut.
+
+Untuk menjelaskan hal ini, dosen memberikan contoh yang dalam rekaman terdengar sebagai berikut:
+
+مُحَمَّدٌ نَاطِقٌ
+
+مُحَمَّدٌ لَيْسَ بِإِنْسَانٍ
+
+Artinya kurang lebih: Muhammad adalah nāṭiq, sedangkan Muhammad bukan manusia.
+
+Menurut penjelasan dosen, jika predikat pada kedua proposisi dianggap sama atau setara, maka hubungan benar-salah yang timbul bukan semata-mata akibat perbedaan antara afirmasi dan negasi. Hubungan tersebut berkaitan dengan kesetaraan atau kesepadanan kedua predikat.
+
+Dosen menyebut persoalan tersebut sebagai sesuatu yang berkaitan dengan المساواة, yaitu kesetaraan.
+
+Ia kemudian menghubungkannya dengan pembahasan قياس المساواة (qiyās al-musāwāh) yang pernah dipelajari mahasiswa dalam pembahasan القياس.
+
+Sebagai contoh, apabila dikatakan:
+
+مُحَمَّدٌ مُسَاوٍ لِعَمْرٍو
+
+Artinya: Muhammad setara dengan Amr.
+
+Kemudian:
+
+عَمْرٌ مُسَاوٍ لِبَقْرٍ
+
+Artinya: Amr setara dengan Baqr.
+
+Maka diperoleh:
+
+مُحَمَّدٌ مُسَاوٍ لِبَقْرٍ
+
+Artinya: Muhammad setara dengan Baqr.
+
+Dosen menjelaskan bahwa susunan tersebut bukan القياس dalam pengertian yang sedang dibahas, karena hubungan kesimpulan tidak diperoleh semata-mata dari susunan formal dua premis sebagaimana struktur القياس yang telah dipelajari. Kesimpulan tersebut bergantung pada faktor lain, yaitu hubungan kesetaraan atau المساواة.
+
+Dengan cara yang sama, dosen menjelaskan bahwa dalam contoh sebelumnya, hubungan kebenaran dan kesalahan tidak kembali kepada hakikat perbedaan antara kedua proposisi, melainkan kepada kesetaraan atau kesepadanan antara predikat-predikat yang digunakan.
+
+Oleh karena itu, ungkapan لذاته berfungsi membatasi definisi agar tidak memasukkan setiap perbedaan yang menghasilkan hubungan benar-salah karena faktor lain.
+
+## 12. Perbedaan yang Terjadi karena خصوص المادة
+
+Dosen kemudian menjelaskan bentuk lain dari perbedaan yang tidak memenuhi syarat لذاته, yaitu perbedaan yang kebenaran dan kesalahannya muncul karena خصوص المادة (kekhususan materi atau kandungan proposisi).
+
+Ia memberikan contoh:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+Artinya: Setiap manusia adalah hewan.
+
+Proposisi tersebut benar.
+
+Kemudian:
+
+لَا شَيْءَ مِنَ الْإِنْسَانِ بِحَيَوَانٍ
+
+Artinya: Tidak satu pun manusia merupakan hewan.
+
+Proposisi tersebut salah.
+
+Sepintas, kedua proposisi itu seolah-olah menunjukkan hubungan ketika satu proposisi benar dan yang lain salah. Namun, dosen menegaskan bahwa hubungan tersebut tidak serta-merta menunjukkan التناقض yang kembali kepada hakikat perbedaan.
+
+Menurut penjelasannya, hal itu berkaitan dengan خصوص المادة, yakni kandungan atau materi yang membentuk proposisi, khususnya hubungan antara materi الموضوع dan محمول.
+
+Dalam contoh tersebut, manusia merupakan objek pembicaraan, sedangkan hewan merupakan predikat. Dosen mengarahkan perhatian mahasiswa kepada keluasan dan kekhususan konsep. Ia menanyakan mana yang lebih umum, الإنسان atau الحيوان. Mahasiswa menjawab bahwa الحيوان lebih umum, sedangkan الإنسان lebih khusus.
+
+Dengan demikian, hubungan benar dan salah yang muncul dalam contoh tersebut dikaitkan dengan kandungan materi proposisi, bukan hanya dengan bentuk perbedaan antara proposisi afirmatif dan negatif.
+
+Dosen kemudian menjelaskan bahwa apabila kebenaran dan kesalahan dalam contoh tersebut benar-benar hanya berasal dari bentuk perbedaan antara dua proposisi, maka semua pasangan proposisi universal afirmatif dan universal negatif atau semua pasangan proposisi partikular afirmatif dan partikular negatif akan selalu mempunyai pola kebenaran dan kesalahan yang sama.
+
+Namun, hal itu tidak terjadi. Ada pasangan proposisi universal yang sama-sama benar, dan terdapat pula pasangan proposisi yang dapat mempunyai nilai kebenaran yang berbeda sesuai dengan materinya.
+
+Dosen memberikan contoh lain berupa dua proposisi universal yang sama-sama benar. Dalam rekaman, contoh kedua terdengar kurang jelas, tetapi bunyinya kurang lebih:
+
+كُلُّ إِنْسَانٍ حَيَوَانٌ
+
+dan:
+
+لَا وَاحِدَ مِنَ الْإِنْسَانِ بِحَجَرٍ
+
+Artinya: Setiap manusia adalah hewan, dan tidak seorang pun manusia merupakan batu.
+
+Contoh kedua dalam rekaman tidak sepenuhnya jelas pada bagian kata terakhirnya. Karena itu, penjelasan tidak dapat memastikan secara mutlak apakah yang dimaksud adalah حجر atau kata lain. Namun, maksud penjelasan dosen adalah memperlihatkan bahwa dua proposisi universal dapat sama-sama benar apabila materi atau predikat yang digunakan berbeda.
+
+Dosen juga menyebutkan bentuk partikular:
+
+بَعْضُ الْإِنْسَانِ حَيَوَانٌ
+
+dan:
+
+بَعْضُ الْإِنْسَانِ لَيْسَ بِحَيَوَانٍ
+
+Bagian rekaman yang menjelaskan nilai kebenaran pasangan partikular ini tidak sepenuhnya jelas. Yang dapat dipastikan adalah bahwa dosen menggunakan pasangan proposisi partikular afirmatif dan partikular negatif untuk menunjukkan bahwa kebenaran dan kesalahan dalam pasangan semacam itu tidak boleh langsung dianggap bersumber dari hakikat perbedaan formal semata.
+
+Ia menegaskan kembali bahwa apabila materi proposisi berubah, hubungan kebenaran dan kesalahannya juga dapat berubah. Jadi, faktor yang menentukan dalam contoh tersebut adalah خصوص المادة, bukan semata-mata perbedaan antara dua bentuk proposisi.
+
+Dari seluruh penjelasan mengenai definisi, dosen ingin menegaskan tiga hal. Pertama, harus ada dua proposisi. Kedua, perbedaan keduanya harus menghasilkan hubungan bahwa kebenaran salah satunya mengharuskan kesalahan yang lain. Ketiga, hubungan tersebut harus timbul karena hakikat perbedaan antara kedua proposisi, bukan karena faktor eksternal seperti kesetaraan predikat atau kekhususan materi.
+
+# BAGIAN KETIGA
+# SYARAT-SYARAT TERJADINYA التناقض
+
+## 13. Keharusan Adanya اختلاف dan اتحاد dalam Dua Proposisi
+
+Setelah menjelaskan definisi, dosen memasuki pembahasan syarat-syarat التناقض.
+
+Ia menjelaskan bahwa agar dua proposisi benar-benar mempunyai hubungan kontradiksi, harus terdapat dua hal sekaligus, yaitu اختلاف (perbedaan) dan اتحاد (kesatuan).
+
+Dengan kata lain, kedua proposisi harus berbeda dalam beberapa aspek, tetapi harus sama dalam aspek-aspek lainnya.
+
+Apabila kedua proposisi sama dalam semua aspek, tidak akan terbentuk hubungan kontradiksi. Sebaliknya, apabila keduanya berbeda dalam hal-hal yang semestinya disatukan, maka keduanya juga tidak dapat disebut saling bertentangan dalam pengertian teknis.
+
+Dosen membagi penjelasan syarat ini menjadi dua bagian: syarat اختلاف dan syarat اتحاد.
+
+## 14. Syarat اختلاف: Perbedaan dalam الكم dan الكيف
+
+Dosen menyatakan bahwa dua proposisi harus berbeda dalam الكم (kuantitas) dan الكيف (kualitas).
+
+Perbedaan dalam الكيف berarti perbedaan dari segi الإيجاب والسلب, yaitu afirmasi dan negasi.
+
+Salah satu proposisi harus berbentuk afirmatif (موجبة), sedangkan yang lainnya harus berbentuk negatif (سالبة).
+
+Adapun perbedaan dalam الكم berarti perbedaan dari segi الكلية والجزئية, yaitu universal dan partikular.
+
+Salah satu proposisi harus bersifat كلية (kulliyyah), sedangkan yang lain bersifat جزئية (juz’iyyah).
+
+Dari sini dosen memberikan pola dasar kontradiksi pada proposisi kategoris:
+
+الْكُلِّيَّةُ الْمُوجَبَةُ ↔ الْجُزْئِيَّةُ السَّالِبَةُ
+
+Artinya, proposisi universal afirmatif merupakan kontradiksi bagi proposisi partikular negatif.
+
+Demikian pula:
+
+الْكُلِّيَّةُ السَّالِبَةُ ↔ الْجُزْئِيَّةُ الْمُوجَبَةُ
+
+Artinya, proposisi universal negatif merupakan kontradiksi bagi proposisi partikular afirmatif.
+
+Dengan demikian, kedua proposisi kontradiktif harus berbeda dalam kualitas dan kuantitas.
+
+Namun, dosen memberikan pengecualian bagi القضية الشخصية (proposisi singular atau personal). Proposisi singular tidak mempunyai kuantitas universal atau partikular sebagaimana proposisi yang menggunakan penanda kuantitas. Karena itu, dalam proposisi singular, perbedaan yang diperlukan adalah perbedaan dalam الكيف, yaitu satu afirmatif dan yang lain negatif.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zaid sedang berdiri.
+
+Nقيض-nya:
+
+زَيْدٌ لَيْسَ بِقَائِمٍ
+
+Zaid tidak sedang berdiri.
+
+Kedua proposisi tersebut mempunyai subjek yang sama, tetapi berbeda dalam kualitas: yang pertama afirmatif dan yang kedua negatif.
+
+Dosen juga menjelaskan bahwa القضية المهملة (proposisi tak terkuantifikasi secara eksplisit) berada dalam حكم الجزئية, yaitu diperlakukan seperti proposisi partikular. Karena itu, ketika menentukan kontradiksinya, proposisi مهملة mengikuti hukum proposisi partikular.
+
+Adapun dalam proposisi محصورة (proposisi yang dibatasi secara eksplisit oleh kuantor), harus terdapat perbedaan dalam kuantitas dan kualitas sekaligus.
+
+## 15. Pembahasan Tambahan tentang الجهة dalam Proposisi Modal
+
+Setelah menjelaskan perbedaan dalam الكم dan الكيف, dosen menyebutkan bahwa dalam proposisi-proposisi modal, terdapat aspek lain yang perlu diperhatikan, yaitu الجهة (jihah atau modalitas).
+
+Akan tetapi, ia menegaskan bahwa pembahasan الجهة bukan pokok pelajaran saat ini karena mahasiswa belum memasuki pembahasan الموجهات secara menyeluruh. Penjelasan yang diberikan hanya berupa pengenalan tambahan agar mahasiswa mengetahui bahwa dalam proposisi modal, aspek جهة juga mempunyai peranan.
+
+Dosen menyebutkan empat bentuk جهات:
+
+الضَّرُورَة (al-ḍarūrah), yaitu keniscayaan atau keharusan.
+
+الدَّوَام (al-dawām), yaitu keberlangsungan atau keadaan yang terus berlaku.
+
+الْإِطْلَاق (al-iṭlāq), yaitu kemutlakan.
+
+الْإِمْكَان (al-imkān), yaitu kemungkinan.
+
+Ia kemudian menjelaskan bahwa الضرورة yang dimaksud adalah الضرورة بمعنى الوجوب, yakni keharusan atau keniscayaan.
+
+Sebagai contoh, dosen mengatakan:
+
+بِالضَّرُورَةِ اللّٰهُ قَادِرٌ
+
+Artinya: Tuhan pasti memiliki kekuasaan.
+
+Kemudian:
+
+بِالضَّرُورَةِ الْإِلٰهُ وَاحِدٌ
+
+Artinya: Tuhan pasti Esa.
+
+Dan:
+
+بِالضَّرُورَةِ اللّٰهُ لَا أَوَّلَ لَهُ
+
+Artinya: Tuhan pasti tidak mempunyai permulaan.
+
+Dosen menyebutkan bahwa proposisi-proposisi yang membicarakan penetapan sifat bagi Allah atau penafian kekurangan dari-Nya berada dalam جهة الضرورة.
+
+Setelah الضرورة, ia menjelaskan الدوام. Dosen menggunakan contoh:
+
+كُلَّمَا كَانَ الْإِنْسَانُ كَاتِبًا تَحَرَّكَتْ أَصَابِعُهُ
+
+Artinya: Setiap kali seseorang sedang menulis, jari-jarinya bergerak.
+
+Ia juga mengungkapkan bentuk:
+
+كُلُّ كَاتِبٍ مُتَحَرِّكُ الْأَصَابِعِ مَا دَامَ كَاتِبًا
+
+Artinya: Setiap orang yang menulis, jari-jarinya bergerak selama ia sedang menulis.
+
+Menurut penjelasan dosen, hubungan tersebut bukan sesuatu yang wajib atau niscaya dalam pengertian الضرورة, tetapi merupakan دوام, yaitu berlangsung selama kondisi yang disebutkan terpenuhi.
+
+Berikutnya adalah الإطلاق. Dosen memberikan contoh:
+
+كُلُّ إِنْسَانٍ ضَحِكَ
+
+Artinya: Setiap manusia pernah tertawa.
+
+Penjelasan dosen menunjukkan bahwa apabila seseorang pernah tertawa satu kali, maka predikat tersebut telah berlaku padanya dalam pengertian الإطلاق yang sedang dijelaskan.
+
+Terakhir adalah الإمكان. Dosen menggunakan contoh:
+
+كُلُّ نَارٍ مُحْرِقَةٌ بِالْإِمْكَانِ الْعَامِّ
+
+Artinya: Setiap api mempunyai kemungkinan untuk membakar dalam pengertian imkan umum.
+
+Ia menanyakan apakah sifat membakar pada api merupakan sesuatu yang wajib atau niscaya. Untuk menjelaskan bahwa hal itu tidak dipandang sebagai keharusan mutlak, dosen menyebutkan kisah Nabi Ibrahim عليه السلام yang dilemparkan ke dalam api, tetapi tidak terbakar.
+
+Contoh tersebut digunakan untuk menunjukkan bahwa pembahasan mengenai api dan pembakaran dalam kerangka yang sedang dibicarakan tidak dapat begitu saja disamakan dengan keharusan mutlak.
+
+Setelah menyebutkan keempat جهات tersebut, dosen menyatakan bahwa الضرورة berlawanan dengan الإمكان dalam penjelasan yang sedang diberikan. Ia mengatakan:
+
+الضَّرُورَةُ تُنَافِي الْإِمْكَانَ
+
+Artinya: Keniscayaan berlawanan dengan kemungkinan.
+
+Menurut penjelasan tersebut, tidak terjadi kontradiksi apabila dua proposisi sama-sama mempunyai جهة الضرورة, atau apabila keduanya sama-sama mempunyai جهة الإمكان. Harus terdapat perbedaan جهة agar hubungan yang dimaksud dapat terbentuk.
+
+Namun, dosen kembali mengingatkan agar mahasiswa tidak terlalu jauh memasuki pembahasan الجهة karena materi الموجهات belum menjadi pokok pelajaran sekarang. Ia bahkan menyampaikan bahwa pembukaan pembahasan tersebut dapat menjadi pembahasan panjang yang sulit dihentikan apabila tidak dibatasi.
+
+Karena itu, bagian mengenai الجهة hanya dicatat sebagai tambahan: dalam pembahasan kontradiksi terhadap proposisi modal, bukan hanya الكم dan الكيف yang perlu diperhatikan, tetapi juga جهة proposisi sebagaimana diterangkan dosen.
+
+## 16. Syarat اتحاد: Kesamaan dalam Aspek-Aspek Selain yang Menjadi Objek Perbedaan
+
+Setelah menjelaskan syarat اختلاف, dosen membahas syarat اتحاد.
+
+Jika dua proposisi harus berbeda dalam aspek tertentu, keduanya harus sama dalam aspek-aspek lain yang diperlukan agar benar-benar membicarakan satu hubungan putusan yang sama.
+
+Dosen menyatakan bahwa para ulama manṭiq berbeda pendapat mengenai jumlah syarat اتحاد.
+
+Sebagian ulama terdahulu menyebutkan delapan bentuk kesatuan. Sementara itu, para ulama yang datang kemudian menyederhanakannya menjadi dua. Adapun para muḥaqqiqūn menjadikannya kembali kepada satu prinsip, yaitu kesatuan النسبة الحكمية.
+
+Dosen menegaskan bahwa penyebutan delapan bentuk tersebut tidak dimaksudkan sebagai pembatasan mutlak. Bahkan, bentuk-bentuk kesatuan yang diperlukan dapat lebih banyak daripada delapan. Para ulama terdahulu menyebutkan delapan bentuk yang dianggap paling dikenal atau paling sering dibicarakan, bukan karena tidak ada bentuk lain sama sekali.
+
+## 17. Pendapat Pertama: Delapan Syarat اتحاد Menurut Ulama Terdahulu
+
+Menurut penjelasan dosen, ulama terdahulu mensyaratkan kesamaan pada delapan hal, yaitu:
+
+الموضوع (al-mawḍū‘), yaitu subjek.
+
+المحمول (al-maḥmūl), yaitu predikat.
+
+الزمان (al-zamān), yaitu waktu.
+
+المكان (al-makān), yaitu tempat.
+
+الإضافة (al-iḍāfah), yaitu hubungan atau relasi.
+
+الشرط (al-syarṭ), yaitu syarat.
+
+القوة والفعل (al-quwwah wa al-fi‘l), yaitu potensi dan aktualitas.
+
+الكل والجزء (al-kull wa al-juz’), yaitu keseluruhan dan sebagian.
+
+Dosen menjelaskan setiap unsur dengan contoh untuk menunjukkan bahwa apabila salah satu unsur tersebut berbeda, kedua proposisi tidak dapat disebut saling berkontradiksi.
+
+### A. Kesatuan الموضوع
+
+Kesatuan الموضوع berarti kedua proposisi harus membicarakan subjek yang sama.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zaid berdiri.
+
+Kemudian:
+
+عَمْرٌو لَيْسَ بِقَائِمٍ
+
+Amr tidak berdiri.
+
+Kedua proposisi itu tidak bertentangan karena subjeknya berbeda. Proposisi pertama berbicara tentang Zaid, sedangkan proposisi kedua berbicara tentang Amr.
+
+Karena itu, meskipun keduanya berbeda dalam afirmasi dan negasi, perbedaan subjek menghalangi terbentuknya kontradiksi.
+
+### B. Kesatuan المحمول
+
+Kesatuan المحمول berarti kedua proposisi harus mempunyai predikat yang sama.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zaid berdiri.
+
+Kemudian:
+
+زَيْدٌ لَيْسَ بِقَاعِدٍ
+
+Zaid tidak duduk.
+
+Kedua proposisi tersebut tidak merupakan kontradiksi karena predikatnya berbeda. Proposisi pertama membicarakan berdiri, sedangkan proposisi kedua membicarakan duduk.
+
+Dengan demikian, kesatuan subjek saja belum cukup. Predikat yang dibicarakan juga harus sama.
+
+### C. Kesatuan الزمان
+
+Kesatuan waktu berarti kedua proposisi harus membicarakan waktu yang sama.
+
+Contohnya:
+
+مُحَمَّدٌ صَائِمٌ الْيَوْمَ
+
+Muhammad berpuasa hari ini.
+
+Kemudian:
+
+مُحَمَّدٌ لَيْسَ بِصَائِمٍ أَمْسِ
+
+Muhammad tidak berpuasa kemarin.
+
+Kedua proposisi tersebut tidak bertentangan karena yang satu berbicara tentang hari ini, sedangkan yang lain berbicara tentang kemarin.
+
+Seseorang mungkin berpuasa hari ini dan tidak berpuasa kemarin. Karena waktu yang dimaksud berbeda, tidak ada kontradiksi.
+
+### D. Kesatuan المكان
+
+Kesatuan tempat berarti kedua proposisi harus berbicara tentang tempat yang sama.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ فِي الْمَسْجِدِ
+
+Zaid berdiri di masjid.
+
+Kemudian:
+
+زَيْدٌ لَيْسَ بِقَائِمٍ فِي السُّوقِ
+
+Zaid tidak berdiri di pasar.
+
+Kedua proposisi tersebut tidak bertentangan karena tempatnya berbeda. Zaid dapat berdiri di masjid tetapi tidak berdiri di pasar.
+
+Dengan demikian, tempat juga menjadi salah satu syarat kesatuan.
+
+### E. Kesatuan الإضافة
+
+Kesatuan الإضافة berarti hubungan atau relasi yang menjadi dasar putusan harus sama.
+
+Dosen memberikan contoh:
+
+مُحَمَّدٌ أَبٌ لِعَمْرٍو
+
+Muhammad adalah ayah bagi Amr.
+
+Kemudian:
+
+مُحَمَّدٌ لَيْسَ بِأَبٍ لِزَيْدٍ
+
+Muhammad bukan ayah bagi Zaid.
+
+Kedua proposisi itu tidak bertentangan karena hubungan yang dibicarakan berbeda. Proposisi pertama membicarakan hubungan Muhammad dengan Amr, sedangkan proposisi kedua membicarakan hubungan Muhammad dengan Zaid.
+
+Seseorang dapat menjadi ayah bagi seseorang, tetapi bukan ayah bagi orang lain. Karena itu, perbedaan relasi menghalangi terjadinya kontradiksi.
+
+### F. Kesatuan الشرط
+
+Kesatuan الشرط berarti syarat yang menyertai suatu predikat harus sama.
+
+Dosen memberikan contoh:
+
+الْجِسْمُ مُفَرِّقٌ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَبْيَضَ
+
+Artinya: Benda tersebut menyebabkan penglihatan terpecah atau terurai dengan syarat benda itu berwarna putih.
+
+Kemudian:
+
+الْجِسْمُ لَيْسَ بِمُفَرِّقٍ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَسْوَدَ
+
+Artinya: Benda tersebut tidak menyebabkan penglihatan terpecah dengan syarat benda itu berwarna hitam.
+
+Kedua proposisi tersebut tidak bertentangan karena syarat yang menyertai putusan berbeda. Proposisi pertama berbicara tentang benda yang berwarna putih, sedangkan proposisi kedua berbicara tentang benda yang berwarna hitam.
+
+Dosen menambahkan contoh lain mengenai benda yang memabukkan. Dalam contoh tersebut, kondisi yang menyertai predikat juga memengaruhi putusan. Jadi, apabila الشرط berbeda, kedua proposisi tidak otomatis menjadi kontradiktif.
+
+### G. Kesatuan القوة والفعل
+
+Kesatuan القوة والفعل berarti kedua proposisi harus sama dalam hal apakah suatu sifat dibicarakan sebagai potensi atau sebagai sesuatu yang benar-benar telah terwujud.
+
+Dosen memberikan contoh:
+
+الْخَمْرُ فِي الدَّنِّ مُسْكِرٌ بِالْقُوَّةِ
+
+Artinya: Minuman itu di dalam wadah mempunyai potensi memabukkan.
+
+Kemudian:
+
+الْخَمْرُ فِي الدَّنِّ لَيْسَ بِمُسْكِرٍ بِالْفِعْلِ
+
+Artinya: Minuman itu di dalam wadah belum memabukkan secara aktual.
+
+Kedua proposisi tersebut tidak bertentangan karena yang satu membicarakan القوة, yaitu potensi, sedangkan yang lain membicarakan الفعل, yaitu keadaan aktual.
+
+Sesuatu dapat mempunyai potensi untuk menghasilkan suatu keadaan tanpa keadaan tersebut telah benar-benar terwujud. Karena itu, perbedaan antara potensi dan aktualitas harus diperhatikan.
+
+### H. Kesatuan الكل والجزء
+
+Kesatuan الكل والجزء berarti kedua proposisi harus sama dalam hal apakah putusan diberikan terhadap keseluruhan objek atau hanya sebagian darinya.
+
+Dosen memberikan contoh mengenai kursi:
+
+الْكُرْسِيُّ أَسْوَدُ، أَيْ كُلُّهُ
+
+Artinya: Kursi itu hitam seluruhnya.
+
+Kemudian:
+
+الْكُرْسِيُّ لَيْسَ بِأَسْوَدَ، أَيْ بَعْضُهُ
+
+Artinya: Kursi itu tidak hitam pada sebagian bagiannya.
+
+Kedua proposisi tersebut tidak bertentangan karena yang pertama berbicara tentang keseluruhan kursi, sedangkan yang kedua berbicara tentang sebagian kursi.
+
+Dosen juga menyebutkan contoh mengenai seseorang yang berkulit hitam. Akan tetapi, bagian contoh tersebut dalam rekaman tidak sepenuhnya jelas. Yang dapat dipastikan adalah bahwa contoh itu dimaksudkan untuk menunjukkan perbedaan antara putusan yang berlaku terhadap sebagian objek dan putusan yang berlaku terhadap keseluruhan objek.
+
+Dengan demikian, delapan syarat kesatuan menurut ulama terdahulu adalah kesatuan subjek, predikat, waktu, tempat, relasi, syarat, potensi-aktualitas, dan keseluruhan-bagian.
+
+Dosen sekali lagi menegaskan bahwa kedelapan bentuk tersebut tidak harus dipahami sebagai daftar yang tertutup. Ada bentuk lainnya yang juga dapat memengaruhi kesatuan dua proposisi.
+
+## 18. Mengapa Delapan Syarat Itu Tidak Dapat Dibatasi Hanya pada Delapan?
+
+Setelah menyebutkan delapan bentuk, dosen menjelaskan bahwa para ulama terdahulu tidak bermaksud membatasi seluruh bentuk kesatuan hanya pada delapan unsur tersebut.
+
+Masih ada bentuk-bentuk lain yang dapat menyebabkan dua proposisi tidak benar-benar membicarakan satu hubungan yang sama.
+
+Dosen menyebutkan beberapa contoh tambahan.
+
+Pertama, وحدة الآلة (kesatuan alat). Contohnya:
+
+زَيْدٌ كَاتِبٌ بِالْقَلَمِ الْوَاسِطِيِّ
+
+Zaid menulis dengan pena Wasithi.
+
+Kemudian:
+
+زَيْدٌ لَيْسَ بِكَاتِبٍ بِالْقَلَمِ التُّرْكِيِّ
+
+Zaid tidak menulis dengan pena Turki.
+
+Kedua proposisi itu tidak bertentangan karena alat yang digunakan berbeda. Dosen bahkan menyatakan bahwa dirinya tidak mengetahui secara pasti apa perbedaan kedua pena tersebut. Contoh tersebut hanya digunakan untuk memperlihatkan bahwa وحدة الآلة juga dapat menjadi syarat yang diperhatikan.
+
+Kedua, perbedaan العلة, yaitu sebab atau alasan terjadinya suatu pekerjaan.
+
+Dosen memberikan contoh:
+
+النَّجَّارُ عَامِلٌ لِلسُّلْطَانِ
+
+Seorang tukang kayu bekerja untuk sultan.
+
+Kemudian:
+
+النَّجَّارُ لَيْسَ بِعَامِلٍ لِغَيْرِهِ
+
+Seorang tukang kayu tidak bekerja untuk orang lain.
+
+Kedua proposisi itu tidak bertentangan karena sebab atau hubungan yang melatarbelakangi pekerjaan berbeda. Dosen menjelaskan kepada seorang mahasiswa bahwa علة العمل dalam dua kalimat tersebut tidak sama. Yang pertama berkaitan dengan pekerjaan untuk sultan, sedangkan yang kedua berkaitan dengan pekerjaan untuk pihak lain.
+
+Ketiga, perbedaan المفعول به, yaitu objek yang dikenai pekerjaan.
+
+Dosen menyebutkan contoh:
+
+زَيْدٌ ضَارِبٌ عَمْرًا
+
+Zaid memukul Amr.
+
+Kemudian muncul contoh lain mengenai Zaid yang tidak melakukan pemukulan terhadap objek atau pada waktu yang berbeda. Akan tetapi, susunan akhir contoh ini dalam rekaman tidak sepenuhnya jelas. Maksud yang tampak dari penjelasan dosen adalah bahwa objek yang dikenai perbuatan juga dapat menjadi unsur yang harus disamakan.
+
+Keempat, dosen menyebutkan المميّز, yaitu aspek pembeda yang digunakan dalam suatu pernyataan mengenai jumlah atau sesuatu yang dihitung.
+
+Contohnya:
+
+عِنْدِي عِشْرُونَ دِرْهَمًا
+
+Saya memiliki dua puluh dirham.
+
+Kemudian:
+
+لَيْسَ عِنْدِي عِشْرُونَ دِينَارًا
+
+Saya tidak memiliki dua puluh dinar.
+
+Kedua proposisi tersebut tidak bertentangan karena sesuatu yang dimiliki berbeda. Yang pertama adalah dirham, sedangkan yang kedua adalah dinar.
+
+Melalui contoh-contoh tersebut, dosen menunjukkan bahwa daftar delapan syarat yang disusun ulama terdahulu sebenarnya dapat diperluas. Alat, sebab, objek pekerjaan, dan pembeda jenis benda yang dihitung juga dapat menjadi faktor yang menyebabkan dua proposisi berbeda dalam hubungan yang dibicarakan.
+
+Jadi, angka delapan tidak dimaksudkan sebagai حصر (pembatasan mutlak), melainkan sebagai penyebutan bentuk-bentuk yang paling dikenal.
+
+## 19. Pendapat Kedua: Penyederhanaan Menjadi Dua Kesatuan oleh Ulama Belakangan
+
+Setelah menjelaskan pendapat ulama terdahulu yang menyebutkan delapan bentuk kesatuan, dosen beralih kepada pendapat para ulama متأخرون (muta'akhkhirūn), yaitu ulama yang datang kemudian.
+
+Menurut pendapat ini, delapan bentuk kesatuan tersebut dapat dikembalikan kepada dua kesatuan utama:
+
+وَحْدَةُ الْمَوْضُوع
+
+Kesatuan subjek.
+
+وَحْدَةُ الْمَحْمُول
+
+Kesatuan predikat.
+
+Dosen menjelaskan bahwa berbagai bentuk kesatuan yang telah disebutkan dapat dimasukkan ke dalam salah satu dari dua kelompok tersebut.
+
+Kesatuan الشرط dan kesatuan الكل والجزء dikembalikan kepada وحدة الموضوع. Adapun bentuk kesatuan lainnya dikembalikan kepada وحدة المحمول.
+
+Untuk menjelaskan mengapa الشرط dan الكل والجزء masuk ke dalam وحدة الموضوع, dosen kembali menggunakan contoh kursi dan benda berwarna putih.
+
+Pada contoh kursi:
+
+الْكُرْسِيُّ أَسْوَدُ كُلُّهُ
+
+Kursi itu hitam seluruhnya.
+
+Kata كُلُّهُ menunjukkan keseluruhan kursi. Dosen bertanya kepada mahasiswa: kata ganti pada كُلُّهُ dan بَعْضُهُ kembali kepada apa? Apakah kepada kata أسود atau kepada kursi?
+
+Mahasiswa menjawab bahwa kata ganti tersebut kembali kepada kursi.
+
+Dengan demikian, persoalan keseluruhan dan sebagian sebenarnya berkaitan dengan الموضوع, yaitu objek yang sedang dibicarakan.
+
+Contoh yang sama digunakan untuk menjelaskan syarat:
+
+الْجِسْمُ مُفَرِّقٌ لِلْبَصَرِ بِشَرْطِ كَوْنِهِ أَبْيَضَ
+
+Benda itu memecah penglihatan dengan syarat ia berwarna putih.
+
+Dosen bertanya kepada mahasiswa: kata ganti pada كَوْنِهِ kembali kepada apa? Apakah kepada مفرّق atau kepada الجسم?
+
+Jawabannya adalah kepada الجسم. Karena itu, syarat tersebut dikaitkan dengan subjek atau objek pembicaraan.
+
+Dari dua contoh tersebut, dosen menyimpulkan bahwa وحدة الشرط dan وحدة الكل والجزء dikembalikan kepada وحدة الموضوع.
+
+Adapun وحدة الزمان, وحدة المكان, وحدة الإضافة, serta وحدة القوة والفعل dan bentuk-bentuk lainnya dimasukkan ke dalam وحدة المحمول.
+
+Untuk memperjelasnya, dosen memberikan contoh:
+
+زَيْدٌ قَائِمٌ فِي الْبَيْتِ
+
+Zaid berdiri di rumah.
+
+Dalam contoh ini, ungkapan فِي الْبَيْتِ berkaitan dengan keadaan berdiri, yaitu المحمول, bukan sekadar dengan nama Zaid sebagai subjek.
+
+Demikian pula keterangan waktu seperti kemarin atau hari ini dalam contoh tentang berpuasa berhubungan dengan putusan atau predikat yang diberikan.
+
+Karena itu, bentuk-bentuk kesatuan tersebut dikembalikan kepada وحدة المحمول.
+
+Dengan cara demikian, delapan syarat yang disebutkan ulama terdahulu disederhanakan menjadi dua kesatuan utama: kesatuan subjek dan kesatuan predikat.
+
+## 20. Pendapat Ketiga: Penyatuan Seluruh Syarat Menjadi وحدة النسبة الحكمية
+
+Setelah menyebutkan dua pendapat sebelumnya, dosen menjelaskan pendapat para محققون (muḥaqqiqūn), yaitu para ulama yang dianggap melakukan penelitian dan penelaahan lebih mendalam.
+
+Menurut pendapat ini, syarat-syarat kesatuan tersebut sebenarnya dapat dikembalikan kepada satu prinsip saja, yaitu:
+
+وَحْدَةُ النِّسْبَةِ الْحُكْمِيَّةِ
+
+Kesatuan nisbah hukmiyyah atau kesatuan hubungan putusan.
+
+Dosen menyatakan bahwa gagasan ini disebutkan dalam penjelasan yang dinisbatkan kepada الفارابي (al-Fārābī).
+
+Apa yang dimaksud dengan وحدة النسبة الحكمية?
+
+Yang dimaksud adalah kesatuan hubungan atau nisbah yang menjadi tempat berlakunya penetapan dan penafian dalam suatu proposisi. Dengan kata lain, hubungan itulah yang menjadi dasar ketika suatu proposisi dinilai benar atau salah.
+
+Apabila dua proposisi benar-benar mempunyai النسبة الحكمية yang sama, maka hubungan afirmasi dan negasi dapat diarahkan kepada satu hal yang sama. Dengan demikian, apabila satu proposisi menetapkan sesuatu, proposisi yang lain dapat menafikannya.
+
+Sebaliknya, apabila النسبة الحكمية berbeda, kedua proposisi tidak benar-benar membicarakan satu hubungan putusan yang sama. Akibatnya, perbedaan itu tidak menghasilkan kontradiksi dalam pengertian yang diperlukan.
+
+Dosen menegaskan bahwa kesatuan النسبة الحكمية akan mengharuskan kesatuan berbagai unsur yang telah disebutkan sebelumnya. Kesatuan nisbah tersebut mencakup kesatuan subjek, predikat, waktu, tempat, relasi, syarat, dan unsur lainnya.
+
+Apabila salah satu dari unsur yang diperlukan itu berbeda, maka hubungan putusan tidak lagi sama. Dengan demikian, kesatuan النسبة الحكمية tidak terwujud.
+
+Atas dasar itulah, para muḥaqqiqūn tidak perlu selalu menyebutkan seluruh bentuk kesatuan satu per satu. Cukup dinyatakan bahwa yang harus diperhatikan adalah وحدة النسبة الحكمية.
+
+Dosen memberikan penegasan bahwa prinsip ini lebih mendasar daripada sekadar menghafal daftar delapan atau dua bentuk kesatuan.
+
+Yang paling penting bukanlah menghafal jumlah syarat, melainkan memahami bahwa afirmasi dan negasi harus dikenakan kepada satu hubungan putusan yang sama.
+
+## 21. Rangkuman Perbedaan Tiga Pendapat tentang اتحاد
+
+Dari uraian dosen, terdapat tiga pendekatan mengenai syarat اتحاد.
+
+Pendekatan pertama adalah pendapat ulama terdahulu yang menyebutkan delapan bentuk kesatuan: الموضوع, المحمول, الزمان, المكان, الإضافة, الشرط, القوة والفعل, dan الكل والجزء. Dosen menjelaskan bahwa bentuk-bentuk tersebut merupakan contoh yang paling dikenal, bukan pembatasan mutlak.
+
+Pendekatan kedua adalah pendapat ulama belakangan yang mengembalikan delapan bentuk tersebut kepada dua kesatuan, yaitu وحدة الموضوع dan وحدة المحمول. Kesatuan subjek mencakup kesatuan syarat dan keseluruhan-bagian, sedangkan berbagai bentuk kesatuan lainnya dimasukkan ke dalam kesatuan predikat.
+
+Pendekatan ketiga adalah pendapat para muḥaqqiqūn yang mengembalikan semua bentuk tersebut kepada satu prinsip, yaitu وحدة النسبة الحكمية. Menurut pendekatan ini, yang paling penting adalah kesatuan hubungan putusan yang menjadi tempat berlakunya afirmasi dan negasi.
+
+Dengan demikian, terdapat perkembangan dari delapan bentuk, menjadi dua bentuk, kemudian menjadi satu prinsip yang lebih menyeluruh.
+
+# BAGIAN KEEMPAT
+# أحكام التناقض DALAM JENIS-JENIS PROPOSISI
+
+## 22. Pembagian Proposisi untuk Menentukan Kontradiksinya
+
+Setelah menjelaskan syarat اختلاف dan اتحاد, dosen beralih kepada cara menerapkan hukum التناقض pada berbagai jenis proposisi.
+
+Ia menyatakan bahwa proposisi yang sedang dibahas dapat dibagi menjadi tiga bentuk:
+
+الْقَضِيَّةُ الشَّخْصِيَّةُ (al-qaḍiyyah al-syakhṣiyyah), yaitu proposisi singular atau personal.
+
+الْقَضِيَّةُ الْمَحْصُورَةُ (al-qaḍiyyah al-maḥṣūrah), yaitu proposisi yang menggunakan pembatas kuantitas.
+
+الْقَضِيَّةُ الْمُهْمَلَةُ (al-qaḍiyyah al-muhmalah), yaitu proposisi yang tidak secara eksplisit menyebutkan kuantitas universal atau partikular.
+
+Adapun القضية الطبيعية (al-qaḍiyyah al-ṭabī‘iyyah) disebutkan tidak termasuk bentuk yang sedang diperhitungkan dalam pembahasan ini.
+
+### A. Kontradiksi pada القضية الشخصية
+
+Apabila proposisi berbentuk شخصيّة, maka syarat yang diperlukan adalah perbedaan dalam الكيف, yaitu afirmasi dan negasi.
+
+Contohnya:
+
+زَيْدٌ قَائِمٌ
+
+Zaid berdiri.
+
+Kontradiksinya:
+
+زَيْدٌ لَيْسَ بِقَائِمٍ
+
+Zaid tidak berdiri.
+
+Dalam proposisi personal tidak terdapat pembagian universal dan partikular sebagaimana proposisi yang menggunakan penanda kuantitas. Karena itu, tidak dibutuhkan perbedaan الكم.
+
+Yang diperlukan adalah bahwa kedua proposisi membicarakan subjek dan hubungan putusan yang sama, tetapi salah satunya menetapkan sedangkan yang lain menafikan.
+
+### B. Kontradiksi pada القضية المحصورة
+
+Apabila proposisi berbentuk محصورة, maka harus diperhatikan perbedaan dalam الكم dan الكيف.
+
+Artinya, satu proposisi harus berbeda dalam kuantitas sekaligus dalam kualitas dari proposisi lainnya.
+
+Pola kontradiksi yang disebutkan adalah:
+
+الْكُلِّيَّةُ الْمُوجَبَةُ نَقِيضُهَا الْجُزْئِيَّةُ السَّالِبَةُ
+
+Proposisi universal afirmatif berlawanan secara kontradiktif dengan proposisi partikular negatif.
+
+Demikian pula:
+
+الْكُلِّيَّةُ السَّالِبَةُ نَقِيضُهَا الْجُزْئِيَّةُ الْمُوجَبَةُ
+
+Proposisi universal negatif berlawanan secara kontradiktif dengan proposisi partikular afirmatif.
+
+### C. Kontradiksi pada القضية المهملة
+
+Dosen mengingatkan kembali bahwa القضية المهملة berada dalam قوة الجزئية, yaitu mempunyai kedudukan seperti proposisi partikular.
+
+Karena itu, hukum kontradiksinya mengikuti hukum proposisi partikular.
+
+Dengan demikian, dalam menentukan kontradiksi, mahasiswa harus terlebih dahulu mengetahui apakah proposisi yang sedang dihadapi berbentuk personal, universal atau partikular yang dibatasi, ataukah proposisi مهملة.
+
+## 23. Pentingnya Mengenali ألفاظ atau Penanda Kuantitas
+
+Dosen kemudian menekankan bahwa untuk menerapkan hukum التناقض dengan benar, mahasiswa harus menguasai ألفاظ, yaitu kata-kata atau penanda yang menunjukkan jenis proposisi.
+
+Ia menyebutkan bahwa mahasiswa tidak dapat mengabaikan hafalan terhadap penanda-penanda tersebut. Dosen telah mengingatkan hal ini dalam pertemuan sebelumnya dan akan terus mengulanginya.
+
+Alasannya sederhana: untuk menentukan kontradiksi, mahasiswa harus terlebih dahulu mengenali jenis proposisi. Setelah jenisnya diketahui, barulah hukum kontradiksi dapat diterapkan.
+
+Dosen membagi penanda tersebut menjadi dua kelompok besar, yaitu penanda pada proposisi kategoris dan penanda pada proposisi kondisional.
+
+## 24. Penanda Kuantitas dalam القضية الحملية
+
+Pada proposisi kategoris, terdapat beberapa ungkapan yang menunjukkan bahwa proposisi tersebut universal atau partikular.
+
+### A. ألفاظ الكلية الموجبة
+
+Proposisi universal afirmatif dapat ditandai dengan ungkapan:
+
+كُلّ
+
+جَمِيع
+
+عَامَّة
+
+كَافَّة
+
+قَاطِبَة
+
+Kata-kata tersebut menunjukkan makna keseluruhan atau keumuman.
+
+Misalnya, apabila dikatakan كل إنسان حيوان, maka proposisi tersebut merupakan كلية موجبة karena menetapkan predikat terhadap keseluruhan subjek yang dibicarakan.
+
+### B. ألفاظ الكلية السالبة
+
+Proposisi universal negatif dapat ditandai dengan ungkapan:
+
+لَا
+
+لَا وَاحِدَ
+
+لَا شَيْءَ
+
+لَا فَرْدَ
+
+Dalam bagian rekaman, beberapa ungkapan tersebut terdengar kurang jelas, tetapi dosen menyebutkannya sebagai bentuk-bentuk yang digunakan untuk menunjukkan penafian universal.
+
+### C. ألفاظ الجزئية الموجبة
+
+Proposisi partikular afirmatif dapat ditandai dengan:
+
+بَعْض
+
+dan ungkapan lain yang menunjukkan sebagian, seperti:
+
+مُعْظَم
+
+جُزْء
+
+Dosen menyebut kata-kata tersebut sebagai penanda yang menunjukkan bahwa putusan tidak diberikan kepada keseluruhan objek, melainkan kepada sebagian atau sejumlah bagian yang dibicarakan.
+
+### D. ألفاظ الجزئية السالبة
+
+Dosen menjelaskan bahwa penanda proposisi partikular negatif terbatas pada tiga bentuk yang disebutkan dalam perkuliahan, yaitu:
+
+لَيْسَ بَعْض
+
+لَيْسَ كُلّ
+
+بَعْضٌ لَيْسَ
+
+Ketiga bentuk tersebut harus dikenali oleh mahasiswa karena termasuk penanda yang digunakan untuk menunjukkan proposisi partikular negatif.
+
+Dosen menegaskan bahwa penguasaan penanda ini sangat penting. Apabila mahasiswa tidak mengenali apakah sebuah proposisi termasuk universal afirmatif, universal negatif, partikular afirmatif, atau partikular negatif, mereka akan kesulitan menentukan kontradiksinya.
+
+## 25. Penanda dalam القضية الشرطية
+
+Setelah menjelaskan proposisi kategoris, dosen beralih kepada penanda dalam proposisi kondisional.
+
+Sebagaimana telah dipelajari sebelumnya, proposisi kondisional terbagi menjadi dua:
+
+الْمُتَّصِلَة (al-muttaṣilah).
+
+الْمُنْفَصِلَة (al-munfaṣilah).
+
+Pada kedua jenis tersebut, terdapat penanda yang digunakan untuk menunjukkan kuantitas.
+
+### A. كلية موجبة dalam المتصلة
+
+Untuk menunjukkan proposisi kondisional bersambung universal afirmatif, dosen menyebutkan beberapa ungkapan:
+
+كُلَّمَا
+
+مَتَى
+
+مَهْمَا
+
+Apabila salah satu ungkapan tersebut digunakan dalam susunan yang menunjukkan hubungan bersambung secara universal, proposisi tersebut termasuk كلية موجبة.
+
+Contohnya:
+
+كُلَّمَا كَانَتِ الشَّمْسُ طَالِعَةً كَانَ النَّهَارُ مَوْجُودًا
+
+Setiap kali matahari terbit, siang hari ada.
+
+### B. كلية موجبة dalam المنفصلة
+
+Untuk proposisi disjungtif universal afirmatif, dosen menyebutkan ungkapan:
+
+دَائِمًا
+
+Misalnya:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْجِسْمُ مُتَحَرِّكًا أَوْ سَاكِنًا
+
+Selalu, benda itu pasti bergerak atau diam.
+
+Dalam susunan tersebut, kata دائمًا menunjukkan sifat universal yang sedang dimaksud.
+
+### C. كلية سالبة dalam المتصلة dan المنفصلة
+
+Untuk proposisi universal negatif, baik dalam المتصلة maupun المنفصلة, dosen menyebutkan:
+
+لَيْسَ الْبَتَّةَ
+
+Ungkapan tersebut menunjukkan penafian secara menyeluruh atau penafian yang bersifat mutlak dalam bentuk yang sedang dibahas.
+
+### D. جزئية موجبة dalam المتصلة dan المنفصلة
+
+Untuk proposisi partikular afirmatif, dosen menyebutkan:
+
+قَدْ يَكُونُ
+
+Ungkapan tersebut menunjukkan bahwa sesuatu dapat terjadi atau berlaku dalam sebagian keadaan.
+
+### E. جزئية سالبة dalam المتصلة dan المنفصلة
+
+Untuk proposisi partikular negatif, dosen menyebutkan:
+
+قَدْ لَا يَكُونُ
+
+Ungkapan tersebut menunjukkan bahwa sesuatu mungkin tidak terjadi atau tidak berlaku dalam sebagian keadaan.
+
+Dengan demikian, penanda proposisi kondisional dapat dikenali melalui lima bentuk utama: universal afirmatif, universal negatif, partikular afirmatif, dan partikular negatif, dengan bentuk universal afirmatif dibedakan antara متصلة dan منفصلة sebagaimana diterangkan dosen.
+
+## 26. Cara Praktis Menentukan نقيض dari Suatu Proposisi
+
+Dosen kemudian menekankan prosedur yang harus dilakukan mahasiswa ketika menghadapi sebuah proposisi.
+
+Langkah pertama adalah menentukan jenis proposisi yang sedang dihadapi. Apakah ia merupakan قضية حملية atau قضية شرطية? Apabila ia proposisi kondisional, apakah ia متصلة atau منفصلة?
+
+Langkah kedua adalah menentukan kuantitasnya. Apakah ia كلية atau جزئية? Apakah ia موجبة atau سالبة?
+
+Langkah ketiga adalah menerapkan hukum kontradiksi berdasarkan jenis proposisi tersebut.
+
+Dosen memberikan contoh:
+
+مُحَمَّدٌ قَائِمٌ
+
+Muhammad berdiri.
+
+Ketika ditanya bagaimana نقيض-nya, mahasiswa harus mengenali terlebih dahulu bahwa kalimat itu merupakan proposisi شخصية. Karena itu, kontradiksinya dibuat dengan mengubah kualitasnya dari afirmatif menjadi negatif:
+
+مُحَمَّدٌ لَيْسَ بِقَائِمٍ
+
+Muhammad tidak berdiri.
+
+Dalam contoh berikutnya, dosen menggunakan proposisi:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الْجِسْمُ مُتَحَرِّكًا أَوْ سَاكِنًا
+
+Selalu, benda itu pasti bergerak atau diam.
+
+Dosen menanyakan jenis proposisi tersebut. Mahasiswa menjawab bahwa ia termasuk منفصلة. Kemudian ditentukan kuantitasnya sebagai كلية موجبة karena menggunakan دائمًا.
+
+Karena kontradiksi كلية موجبة adalah جزئية سالبة, maka bentuk kontradiksinya dapat dinyatakan dengan:
+
+قَدْ لَا يَكُونُ
+
+atau dengan ungkapan:
+
+لَيْسَ دَائِمًا
+
+Dosen menyebutkan bahwa kedua bentuk tersebut dapat digunakan dalam konteks yang sedang dibicarakan.
+
+Dengan demikian, proposisi universal afirmatif yang menyatakan bahwa sesuatu selalu berlaku dapat dikontraskan dengan proposisi partikular negatif yang menyatakan bahwa hal tersebut tidak berlaku dalam sebagian keadaan atau tidak selalu terjadi.
+
+Contoh lainnya adalah:
+
+إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Mungkin mahasiswa tersebut Syafi‘i atau Hanafi.
+
+Dosen meminta mahasiswa terlebih dahulu menentukan bahwa proposisi tersebut adalah منفصلة. Setelah itu, dalam percakapan kelas, proposisi tersebut diperlakukan sebagai جزئية سالبة, dan kontradiksinya adalah كلية موجبة.
+
+Bentuk universal afirmatif yang digunakan adalah:
+
+دَائِمًا إِمَّا أَنْ يَكُونَ الطَّالِبُ شَافِعِيًّا أَوْ حَنَفِيًّا
+
+Artinya: Selalu, mahasiswa itu pasti Syafi‘i atau Hanafi.
+
+Contoh tersebut menunjukkan pentingnya memperhatikan penanda kuantitas. Perubahan dari bentuk partikular negatif kepada bentuk universal afirmatif harus dilakukan berdasarkan aturan yang telah disebutkan.
+
+Dosen kemudian memberikan contoh lain:
+
+قَدْ يَكُونُ إِنْ كَانَ زَيْدٌ مُتَعَلِّمًا كَانَ أَزْهَرِيًّا
+
+Artinya kurang lebih: Bisa jadi, jika Zaid terpelajar, maka ia adalah mahasiswa Al-Azhar.
+
+Dosen menanyakan jenis proposisi tersebut. Mahasiswa menjawab bahwa ia merupakan موجبة جزئية, yaitu proposisi partikular afirmatif, karena menggunakan قد يكون.
+
+Nقيض-nya adalah كلية سالبة. Dosen menyebutkan bentuknya:
+
+لَيْسَ الْبَتَّةَ إِنْ كَانَ زَيْدٌ مُتَعَلِّمًا كَانَ أَزْهَرِيًّا
+
+Artinya kurang lebih: Tidak pernah, jika Zaid terpelajar, maka ia adalah mahasiswa Al-Azhar.
+
+Dosen kemudian menegaskan bahwa dua proposisi kontradiktif harus mempunyai hubungan di mana kebenaran salah satunya menyebabkan kesalahan yang lain.
+
+Melalui contoh-contoh tersebut, ia ingin mahasiswa memahami bahwa menentukan kontradiksi tidak cukup dengan mengubah kalimat afirmatif menjadi negatif secara sembarangan. Mahasiswa harus mengenali jenis dan kuantitas proposisinya terlebih dahulu.
+
+## 27. Manṭiq Bukan Sekadar Hafalan, tetapi Membutuhkan Perhatian dan Perhatian terhadap Struktur
+
+Setelah memberikan beberapa latihan, dosen menegaskan bahwa ilmu manṭiq tidak dibangun hanya di atas hafalan.
+
+Ia mengatakan:
+
+الْمَنْطِقُ قَائِمٌ عَلَى التَّأَمُّلِ، لَيْسَ حِفْظًا
+
+Artinya: Manṭiq berdiri di atas perenungan atau pengamatan yang cermat, bukan sekadar hafalan.
+
+Walaupun mahasiswa harus menghafal penanda-penanda kuantitas, hafalan itu bukan tujuan akhir. Mereka harus mampu merenungkan struktur proposisi dan mengenali hubungan yang terdapat di dalamnya.
+
+Oleh sebab itu, dosen selalu mengarahkan mahasiswa untuk melakukan tiga langkah: mengenali jenis proposisi, menentukan kualitas dan kuantitasnya, kemudian menerapkan aturan kontradiksi.
+
+Apabila langkah-langkah tersebut dilakukan dengan benar, menentukan نقيض menjadi jauh lebih mudah.
+
+# BAGIAN KELIMA
+# BENTUK-BENTUK LAIN DARI التقابل بين القضايا
+
+## 28. التناقض sebagai Salah Satu Jenis التقابل
+
+Setelah menjelaskan hukum التناقض dan cara menerapkannya, dosen menyebutkan bahwa terdapat beberapa bentuk lain dari التقابل بين القضايا, yaitu hubungan pertentangan atau oposisi antara proposisi-proposisi.
+
+Ia menyebutkan bahwa terdapat pembagian hubungan pertentangan yang dikenal melalui مربع أرسطو (Murabba‘ Aristū), yaitu persegi oposisi Aristoteles.
+
+Dosen menegaskan bahwa pembahasan mengenai bentuk-bentuk pertentangan lain ini hanya diberikan untuk menyempurnakan pengetahuan mahasiswa. Dalam bab الاستدلال, bentuk pertentangan yang paling penting dan menjadi dasar utama adalah التناقض.
+
+Bentuk-bentuk lainnya hanya diperkenalkan agar mahasiswa mengenal jenis-jenis hubungan antara proposisi.
+
+Dalam penjelasannya, dosen menyebutkan empat hubungan utama:
+
+التناقض (al-tanāquḍ).
+
+التضاد (al-taḍādd).
+
+الدخول تحت التضاد (al-dukhūl taḥta al-taḍādd).
+
+التداخل (al-tadākhul).
+
+Ia kemudian menggambarkan hubungan-hubungan tersebut dengan menggunakan مربع أرسطو.
+
+## 29. Hubungan التناقض dalam مربع أرسطو
+
+Dosen menjelaskan bahwa hubungan التناقض terdapat pada dua pasangan.
+
+Pasangan pertama adalah:
+
+الْكُلِّيَّةُ الْمُوجَبَةُ ↔ الْجُزْئِيَّةُ السَّالِبَةُ
+
+Universal afirmatif berkontradiksi dengan partikular negatif.
+
+Pasangan kedua adalah:
+
+الْكُلِّيَّةُ السَّالِبَةُ ↔ الْجُزْئِيَّةُ الْمُوجَبَةُ
+
+Universal negatif berkontradiksi dengan partikular afirmatif.
+
+Kedua pasangan tersebut merupakan hubungan التناقض yang sebenarnya. Artinya, apabila salah satunya benar, yang lain pasti salah, dan apabila salah satunya salah, yang lain pasti benar.
+
+Inilah hubungan yang paling penting dalam pembuktian karena memiliki konsekuensi kebenaran dan kesalahan yang pasti.
+
+## 30. Hubungan التضاد
+
+Bentuk kedua adalah التضاد, yaitu hubungan antara dua proposisi universal yang berbeda dalam kualitas.
+
+Hubungan tersebut terjadi antara:
+
+الْكُلِّيَّةُ الْمُوجَبَةُ
+
+dan:
+
+الْكُلِّيَّةُ السَّالِبَةُ
+
+Keduanya berbeda dalam الكيف, yaitu yang satu afirmatif dan yang lain negatif, tetapi sama-sama mempunyai kuantitas universal.
+
+Dosen menjelaskan bahwa hubungan ini berbeda dari التناقض. Pada hubungan تضاد, kedua proposisi tidak dapat sama-sama benar. Namun, apabila salah satu proposisi salah, tidak otomatis berarti proposisi lainnya benar.
+
+Dengan kata lain, jika salah satu proposisi benar, proposisi lainnya salah. Akan tetapi, jika salah satu proposisi salah, kebenaran proposisi lainnya belum dapat dipastikan.
+
+Oleh karena itu, hubungan التضاد tidak memenuhi syarat kontradiksi yang menuntut adanya hubungan timbal balik antara kebenaran dan kesalahan.
+
+## 31. Hubungan الدخول تحت التضاد
+
+Bentuk ketiga adalah الدخول تحت التضاد, yang dibahas dalam hubungan antara dua proposisi partikular:
+
+الْجُزْئِيَّةُ الْمُوجَبَةُ
+
+dan:
+
+الْجُزْئِيَّةُ السَّالِبَةُ
+
+Dosen menjelaskan bahwa hubungan ini juga bukan التناقض.
+
+Dalam penjelasannya, kedua proposisi partikular tersebut dapat sama-sama benar, sehingga kebenaran salah satunya tidak otomatis menyebabkan kesalahan yang lainnya.
+
+Dosen juga menyatakan bahwa apabila salah satu proposisi salah, kebenaran proposisi lainnya tidak dapat langsung dipastikan. Ia menjelaskan bahwa keadaan seperti ini berbeda dari kontradiksi yang selalu mengharuskan hubungan benar-salah secara pasti.
+
+Dengan demikian, الدخول تحت التضاد juga tidak memenuhi sifat yang menjadi dasar penggunaan التناقض dalam pembuktian.
+
+## 32. Hubungan التداخل
+
+Bentuk keempat adalah التداخل.
+
+Hubungan ini terjadi antara proposisi universal dan proposisi partikular yang mempunyai kualitas sama.
+
+Pasangan pertama:
+
+الْكُلِّيَّةُ الْمُوجَبَةُ
+
+dan:
+
+الْجُزْئِيَّةُ الْمُوجَبَةُ
+
+Pasangan kedua:
+
+الْكُلِّيَّةُ السَّالِبَةُ
+
+dan:
+
+الْجُزْئِيَّةُ السَّالِبَةُ
+
+Dosen menjelaskan bahwa hubungan ini pada dasarnya termasuk hubungan umum dan khusus, atau الاعم والأخص.
+
+Proposisi universal berada dalam cakupan yang lebih umum, sedangkan proposisi partikular berada dalam cakupan yang lebih khusus.
+
+Karena itu, hubungan keduanya bukan kontradiksi. Keduanya tidak mempunyai hubungan saling meniadakan sebagaimana pasangan proposisi yang berlawanan secara kontradiktif.
+
+Dalam penjelasan dosen, hubungan tersebut hanya diperkenalkan agar mahasiswa mengenali bentuk-bentuk التقابل yang ada dalam مربع أرسطو.
+
+## 33. Mengapa التناقض Lebih Penting dalam باب الاستدلال?
+
+Setelah menjelaskan empat bentuk hubungan, dosen kembali kepada pokok pembahasan dan menegaskan bahwa yang dianggap paling penting dalam باب الاستدلال adalah التناقض.
+
+Alasannya adalah karena hanya التناقض yang secara pasti mengharuskan hubungan bahwa apabila satu proposisi benar, proposisi lainnya pasti salah, dan apabila satu proposisi salah, proposisi lainnya pasti benar.
+
+Adapun dalam التضاد dan الدخول تحت التضاد, hubungan tersebut tidak berlaku secara lengkap sebagaimana dalam التناقض.
+
+Dosen menerangkan bahwa dalam kedua hubungan tersebut, kebenaran satu proposisi tidak selalu menentukan bahwa proposisi lainnya salah. Apabila salah satu proposisi salah, proposisi lainnya juga belum tentu benar.
+
+Karena itu, kedua bentuk tersebut tidak dapat menggantikan fungsi التناقض dalam pembuktian.
+
+Dosen kemudian menyatakan bahwa pembahasan mengenai bentuk-bentuk التقابل selain التناقض hanya diberikan sebagai تتميم الفائدة, yaitu pelengkap pengetahuan. Ia tidak ingin memperluas pembahasannya secara berlebihan karena materi utama yang dibutuhkan mahasiswa dalam konteks ini adalah التناقض.
+
+Dengan demikian, mahasiswa cukup mengenal nama dan gambaran hubungan تضاد, دخول تحت التضاد, dan تداخل, tetapi perhatian utama tetap diarahkan kepada التناقض.
+
+# BAGIAN KEENAM
+# PENUTUP PERKULIAHAN DAN MATERI BERIKUTNYA
+
+## 34. Rangkuman Kembali oleh Dosen
+
+Menjelang akhir perkuliahan, dosen mengulang kembali seluruh pokok pembahasan agar mahasiswa dapat mengingat urutan materi.
+
+Pertama, التناقض merupakan pembahasan yang didahulukan karena hukum-hukum lain terkadang bergantung kepadanya. Selain itu, cakupan التناقض lebih umum daripada pembalikan proposisi karena setiap proposisi mempunyai نقيض, sedangkan tidak semua proposisi mempunyai bentuk pembalikan.
+
+Kedua, definisi التناقض adalah:
+
+اخْتِلَافُ قَضِيَّتَيْنِ بِحَيْثُ يَلْزَمُ مِنْ صِدْقِ كُلٍّ مِنْهُمَا كَذِبُ الْأُخْرَى وَبِالْعَكْسِ لِذَاتِهِ
+
+Artinya: Perbedaan antara dua proposisi yang mengharuskan bahwa kebenaran salah satunya menyebabkan kesalahan yang lain, dan sebaliknya, karena hakikat perbedaan itu sendiri.
+
+Ketiga, التناقض mengandung dua unsur utama, yaitu اختلاف dan اتحاد. Perbedaan harus terjadi dalam aspek yang memang mengharuskan salah satu proposisi benar dan yang lain salah. Adapun kesatuan harus terwujud dalam aspek-aspek lain agar kedua proposisi benar-benar membicarakan hubungan putusan yang sama.
+
+Keempat, perbedaan yang diperlukan mencakup الكم dan الكيف. Dalam proposisi personal, perbedaan terjadi pada kualitas, yaitu afirmasi dan negasi. Dalam proposisi yang dibatasi secara kuantitas, perbedaan terjadi pada kuantitas dan kualitas sekaligus. Dosen juga telah memberikan tambahan mengenai الجهة dalam proposisi modal, meskipun pembahasan itu bukan bagian utama pelajaran saat ini.
+
+Kelima, syarat اتحاد dijelaskan melalui tiga pendapat. Ulama terdahulu menyebutkan delapan kesatuan. Ulama belakangan menyederhanakannya menjadi dua, yaitu kesatuan subjek dan predikat. Adapun para muḥaqqiqūn mengembalikan semuanya kepada وحدة النسبة الحكمية.
+
+Keenam, untuk menerapkan kontradiksi, mahasiswa harus mengenali jenis proposisi terlebih dahulu. Mereka harus membedakan القضية الشخصية, القضية المحصورة, dan القضية المهملة. Setelah itu, mereka menentukan kualitas serta kuantitas proposisi.
+
+Ketujuh, mahasiswa harus menghafal ألفاظ atau penanda yang menunjukkan universal afirmatif, universal negatif, partikular afirmatif, dan partikular negatif, baik pada proposisi kategoris maupun kondisional.
+
+Kedelapan, dosen memperkenalkan مربع أرسطو dan beberapa bentuk التقابل, yaitu التناقض, التضاد, الدخول تحت التضاد, dan التداخل. Namun, ia menekankan bahwa hubungan yang paling penting untuk باب الاستدلال adalah التناقض.
+
+## 35. Materi yang Akan Dibahas pada Pertemuan Berikutnya
+
+Setelah mengakhiri pembahasan التناقض, dosen bertanya kepada mahasiswa apakah waktu yang tersisa cukup untuk mengambil pembahasan العكس المستوي selama beberapa menit atau apakah materi hari itu sudah cukup.
+
+Mahasiswa menjawab bahwa materi yang disampaikan sudah cukup.
+
+Dosen kemudian memutuskan untuk mengakhiri pembahasan pada pertemuan tersebut.
+
+Ia menyampaikan bahwa materi berikutnya adalah:
+
+الْعَكْسُ الْمُسْتَوِي
+
+العَكْسُ النَّقِيضُ الْمُوَافِق
+
+العَكْسُ النَّقِيضُ الْمُخَالِف
+
+Dosen mengatakan bahwa pembahasan العكس المستوي akan menjadi materi berikutnya. Adapun عكس النقيض الموافق dan عكس النقيض المخالف juga akan disebutkan untuk memberikan pengetahuan tambahan.
+
+Namun, ia kembali menegaskan bahwa pembahasan tambahan tersebut bukan materi resmi yang dituntut dalam ujian. Ia hanya akan menyampaikannya untuk memberikan pemahaman lebih luas kepada mahasiswa.
+
+Perkuliahan kemudian ditutup dengan selawat dan salam kepada Nabi Muhammad ﷺ, keluarga, sahabat, dan seluruh orang yang mengikuti petunjuk beliau. Dosen mengucapkan terima kasih kepada para mahasiswa dan mengucapkan salam penutup.
+
+## 36. Percakapan Setelah Perkuliahan
+
+Setelah pelajaran resmi selesai, terdapat percakapan singkat antara dosen dan mahasiswa.
+
+Salah seorang mahasiswa menanyakan keadaan dosen dan kemudian muncul pembicaraan mengenai anak dosen yang sedang sakit. Dosen menyampaikan harapan agar penyakit tersebut terjadi pada masa liburan. Kalimat tersebut merupakan ungkapan ringan dalam percakapan, bukan bagian dari materi manṭiq.
+
+Kemudian seorang mahasiswa meminta agar dosen mengajarkan kitab التهذيب (al-Tahdhīb) dan الشمسيّة (al-Syamsiyyah) pada kesempatan lain. Dosen menyebutkan suatu tempat atau nama yang dalam rekaman terdengar seperti العدوي, kemudian mengatakan bahwa tempat tersebut lebih dekat atau lebih memungkinkan baginya.
+
+Bagian akhir percakapan tidak cukup jelas untuk memastikan seluruh nama tempat dan konteks hubungan antara dosen dan mahasiswa. Karena itu, yang dapat dipastikan hanyalah bahwa terdapat permintaan agar dosen mengajarkan kitab al-Tahdhīb dan al-Syamsiyyah, lalu muncul pembicaraan mengenai lokasi yang dianggap lebih dekat.
+
+# KESIMPULAN MENYELURUH MATERI
+
+Pokok utama perkuliahan ini adalah التناقض sebagai salah satu hukum terpenting dalam أحكام القضايا.
+
+Sebelum memasuki pembahasannya, dosen terlebih dahulu menyelesaikan penjelasan tambahan tentang تركيب القضية الشرطية. Proposisi kondisional pada asalnya tersusun dari dua proposisi, tetapi setelah diberi perangkat اتصال atau انفصال, kedua bagian tersebut menjadi satu proposisi kondisional. Kedua bagian penyusunnya dapat berupa dua proposisi kategoris, dua proposisi bersambung, dua proposisi disjungtif, atau gabungan dari jenis-jenis yang berbeda. Dengan demikian, terdapat enam bentuk penyusunan utama.
+
+Setelah itu, dosen menjelaskan التناقض sebagai perbedaan antara dua proposisi yang mengharuskan kebenaran salah satunya menjadi kesalahan yang lain, dan sebaliknya, karena hakikat perbedaan itu sendiri.
+
+Definisi tersebut mengandung tiga unsur. Pertama, harus ada dua proposisi, bukan dua kata tunggal atau satu kata tunggal dengan satu proposisi. Kedua, perbedaan keduanya harus menyebabkan salah satunya benar dan yang lain salah. Ketiga, hubungan benar-salah tersebut harus muncul karena hakikat perbedaan itu sendiri, bukan karena faktor lain seperti kesetaraan predikat atau خصوص المادة.
+
+Kontradiksi didahulukan karena dibutuhkan dalam beberapa pembahasan lain, khususnya pembuktian العكس المستوي, dan karena cakupannya lebih luas daripada pembalikan proposisi. Tidak semua proposisi mempunyai bentuk pembalikan, tetapi setiap proposisi mempunyai نقيض.
+
+Agar dua proposisi benar-benar kontradiktif, harus terdapat اختلاف dan اتحاد. Keduanya berbeda dalam aspek tertentu, tetapi sama dalam aspek-aspek lain. Perbedaan yang utama adalah perbedaan dalam الكم dan الكيف. Dalam proposisi personal, perbedaan cukup terjadi pada kualitas. Dalam proposisi yang dikuantifikasi, perbedaan harus mencakup kuantitas dan kualitas. Pada proposisi modal, dosen juga memberikan keterangan tambahan mengenai perbedaan الجهة.
+
+Adapun kesatuan dalam dua proposisi dijelaskan melalui tiga pendapat. Ulama terdahulu menyebutkan delapan bentuk kesatuan: subjek, predikat, waktu, tempat, relasi, syarat, potensi-aktualitas, dan keseluruhan-bagian. Ulama belakangan mengembalikannya kepada dua bentuk, yaitu kesatuan subjek dan kesatuan predikat. Para muḥaqqiqūn kemudian mengembalikannya kepada satu prinsip, yaitu وحدة النسبة الحكمية, karena yang terpenting adalah kesatuan hubungan putusan yang menjadi tempat berlakunya afirmasi dan negasi.
+
+Dalam penerapannya, mahasiswa harus terlebih dahulu mengenali jenis proposisi: apakah ia شخصية, محصورة, atau مهملة. Mereka juga harus mengetahui apakah proposisi tersebut حملية atau شرطية, dan apabila شرطية, apakah ia متصلة atau منفصلة. Setelah itu, mahasiswa perlu mengenali kuantitas dan kualitasnya.
+
+Pada proposisi kategoris, universal afirmatif berkontradiksi dengan partikular negatif, sedangkan universal negatif berkontradiksi dengan partikular afirmatif. Pada proposisi personal, kontradiksi terjadi dengan mempertahankan subjek dan mengubah afirmasi menjadi negasi atau sebaliknya. Adapun proposisi مهملة mengikuti hukum proposisi partikular.
+
+Dosen menekankan pentingnya menguasai penanda kuantitas seperti كل، جميع، عامة، كافة، قاطبة، بعض، dan bentuk-bentuk lainnya. Dalam proposisi kondisional, mahasiswa juga harus mengenali penanda seperti كلما، متى، مهما، دائما، ليس البتة، قد يكون، dan قد لا يكون.
+
+Setelah menguasai التناقض, mahasiswa diperkenalkan kepada bentuk-bentuk التقابل lainnya dalam مربع أرسطو, yaitu التضاد، الدخول تحت التضاد، dan التداخل. Namun, dosen menegaskan bahwa hubungan yang paling penting dalam باب الاستدلال adalah التناقض karena hanya kontradiksi yang secara pasti mengharuskan kebenaran salah satu proposisi dan kesalahan proposisi lainnya, serta berlaku pula sebaliknya.
+
+Materi pertemuan berikutnya adalah العكس المستوي, kemudian pengenalan عكس النقيض الموافق dan عكس النقيض المخالف sebagai tambahan di luar materi ujian.
+
+Dengan demikian, alur perkuliahan bergerak dari struktur penyusunan proposisi kondisional, menuju pengertian dan fungsi kontradiksi, kemudian syarat-syarat terjadinya kontradiksi, pendapat para ulama mengenai kesatuan dua proposisi, penerapan kontradiksi pada berbagai jenis proposisi, dan akhirnya pengenalan bentuk-bentuk pertentangan lainnya dalam مربع أرسطو.

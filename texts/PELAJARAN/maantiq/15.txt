@@ -1,0 +1,571 @@
+# Pembahasan Pembagian Qadhiyyah Syarthiyyah Berdasarkan Keadaan Muqaddam
+
+## 1. Pembicaraan Awal: Posisi Materi Manṭiq dan Pembagian Tugas Dosen
+
+Pada awal pertemuan, dosen terlebih dahulu menanyakan materi manṭiq yang telah dipelajari mahasiswa pada pertemuan sebelumnya. Ia bertanya sampai di mana pembahasan mereka, khususnya mengenai *asykāl al-qiyās* (bentuk-bentuk silogisme).
+
+Dari percakapan tersebut, diketahui bahwa pembahasan sebelumnya telah mencakup definisi qiyās, kaidah-kaidah qiyās, dan pembagian qiyās. Setelah itu, pembelajaran beralih kepada *mawādd al-aqyisah* (materi-materi silogisme), sedangkan pembahasan mengenai bentuk-bentuk silogisme akan dilanjutkan kembali. Bagian percakapan mengenai urutan perpindahan materi ini tidak seluruhnya jelas dalam rekaman, tetapi dosen tampaknya sedang memastikan materi apa saja yang sudah dipelajari dan bagian mana yang masih perlu dilanjutkan.
+
+Dosen kemudian menjelaskan bahwa dalam pertemuan ini mereka akan melanjutkan pembahasan mengenai *al-qadhāyā asy-syarṭiyyah* (proposisi-proposisi kondisional). Setelah itu, akan diberikan penjelasan singkat mengenai hukum-hukum proposisi, yaitu *at-tanāquḍ* (kontradiksi) dan *al-‘aks al-mustawī* (konversi sederhana). Dengan demikian, bagian yang menjadi tanggung jawab dosen tersebut pada dasarnya tinggal pembahasan mengenai kontradiksi dan konversi sederhana, disertai penyelesaian pembahasan proposisi kondisional.
+
+Dalam percakapan berikutnya, muncul penjelasan mengenai pembagian tugas antara dosen tersebut dan Dr. Jamil. Keduanya sebelumnya telah menyepakati bahwa dosen yang sedang berbicara bertanggung jawab mengajarkan materi tentang proposisi (*al-qadhāyā*) beserta hukum-hukumnya (*aḥkām al-qadhāyā*). Sementara itu, Dr. Jamil memulai pembahasan mengenai qiyās.
+
+Namun, Dr. Jamil ternyata juga berinisiatif menjelaskan beberapa materi tambahan, termasuk *at-tanāquḍ* dan *al-‘aks al-mustawī*. Dosen mengapresiasi tindakan tersebut. Ia mengatakan bahwa kebaikan tambahan semacam itu patut dihargai, sebagaimana ungkapan Arab:
+
+«ما على المحسنين من سبيل»
+
+Maksudnya, tidak ada celaan atau tuntutan terhadap orang yang melakukan kebaikan tambahan. Akan tetapi, penjelasan dosen tersebut juga menegaskan bahwa materi tambahan yang disampaikan Dr. Jamil bukan bagian dari kewajiban pengajaran yang semula menjadi tanggung jawabnya. Bagian yang wajib ia sampaikan adalah materi tentang proposisi dan hukum-hukumnya. Apabila ia kemudian ingin menambahkan penjelasan lain, hal itu merupakan bentuk sukarela, bukan kewajiban.
+
+Setelah pembicaraan administratif tersebut, dosen berdoa agar Allah memberikan taufik dan ketepatan kepada mereka. Ia kemudian memulai pelajaran dengan basmalah dan hamdalah.
+
+## 2. Pengantar Materi: Pembagian yang Berlaku pada Proposisi Muttashilah dan Munfashilah
+
+Dosen mengawali pembahasan dengan mengingatkan kembali materi yang telah dipelajari pada pertemuan sebelumnya. Mereka telah menyelesaikan pembahasan tentang proposisi-proposisi kondisional (*al-qadhāyā asy-syarṭiyyah*) dan pada pertemuan kali ini akan melanjutkan pembagian yang berlaku bersama pada dua jenis proposisi kondisional, yaitu *al-muttaṣilah* dan *al-munfaṣilah*.
+
+Sebelumnya, dosen telah menjelaskan definisi proposisi kondisional, bagian-bagian yang menyusunnya, serta pembagian proposisi kondisional menjadi dua macam utama: *al-qaḍiyyah asy-syarṭiyyah al-muttaṣilah* dan *al-qaḍiyyah asy-syarṭiyyah al-munfaṣilah*.
+
+Proposisi *muttaṣilah* adalah proposisi kondisional yang hubungan antara kedua bagiannya dinyatakan dalam bentuk keterkaitan atau kesinambungan. Adapun proposisi *munfaṣilah* adalah proposisi kondisional yang kedua bagiannya dihubungkan dalam bentuk pemisahan atau disjungsi.
+
+Proposisi *muttaṣilah* sebelumnya telah dibagi menjadi dua macam, yaitu *luzūmiyyah* dan *ittifāqiyyah*. Sementara itu, proposisi *munfaṣilah* telah dibagi menjadi tiga macam:
+
+Pertama, *māni‘at al-jam‘*, yaitu proposisi disjungtif yang meniadakan kemungkinan kedua bagian berkumpul sekaligus.
+
+Kedua, *māni‘at al-khulū*, yaitu proposisi disjungtif yang meniadakan kemungkinan kedua bagian sama-sama tidak berlaku.
+
+Ketiga, *ḥaqīqiyyah*, yaitu proposisi yang menggabungkan kedua karakteristik tersebut: *māni‘at al-jam‘ wa al-khulū*. Dengan kata lain, kedua bagian tidak mungkin sama-sama benar dan tidak mungkin sama-sama salah.
+
+Dosen juga mengingatkan bahwa dalam pembagian yang telah dipelajari sebelumnya terdapat pembagian menjadi *‘inādiyyah* dan *ittifāqiyyah*. Masing-masing jenis yang dibicarakan juga dapat berbentuk *mūjabah* (afirmatif) atau *sālibah* (negatif).
+
+Setelah mengingatkan seluruh pembagian tersebut, dosen memperkenalkan pembagian baru yang menjadi pokok pembahasan pertemuan ini. Pembagian tersebut berlaku pada proposisi *muttaṣilah* maupun *munfaṣilah*. Dasar pembagiannya bukan lagi jenis hubungan antara kedua bagian proposisi, melainkan keadaan atau posisi bagian pertama yang disebut *al-muqaddam*.
+
+Pembagian ini dianggap penting karena mencakup kedua jenis proposisi kondisional sekaligus.
+
+## 3. Hubungan Pembagian Proposisi Kondisional dengan Pembagian Proposisi Hamliyyah
+
+Untuk memudahkan pemahaman, dosen menghubungkan pembagian proposisi kondisional ini dengan pembagian proposisi kategoris atau *al-qaḍiyyah al-ḥamliyyah* yang telah dipelajari pada awal tahun.
+
+Dalam pembelajaran sebelumnya, proposisi *ḥamliyyah* dibagi menjadi empat macam, yaitu:
+
+- *Maḥṣūrah* (مَحْصُورَة).
+- *Muhmalah* (مُهْمَلَة).
+- *Syakhṣiyyah* (شَخْصِيَّة).
+- *Ṭabī‘iyyah* (طَبِيعِيَّة).
+
+Ketika mengklasifikasikan proposisi *ḥamliyyah*, perhatian diarahkan kepada *mawḍū‘* (subjek) proposisi. Yang diperiksa adalah apakah subjek tersebut disertai keterangan yang menunjukkan cakupan atau kuantitas tertentu, apakah tidak disertai keterangan kuantitas, ataukah menunjuk kepada sesuatu yang tertentu secara individual.
+
+Apabila subjek disertai keterangan yang menunjukkan kuantitas, seperti keseluruhan atau sebagian, proposisi tersebut disebut *maḥṣūrah*. Apabila tidak terdapat keterangan yang menunjukkan kuantitasnya, proposisi tersebut disebut *muhmalah*. Apabila subjek menunjuk kepada sesuatu yang tertentu atau individu tertentu, proposisi tersebut disebut *syakhṣiyyah*.
+
+Dalam pembahasan kali ini, metode pengklasifikasiannya serupa, tetapi objek yang diperhatikan berbeda. Pada proposisi *ḥamliyyah*, perhatian diarahkan kepada *mawḍū‘*. Adapun pada proposisi *syarthiyyah*, perhatian diarahkan kepada *al-muqaddam*.
+
+Dengan demikian, pertanyaan yang diajukan bukan lagi apakah subjek proposisi menunjukkan seluruh individu atau sebagian individu, melainkan apakah hukum yang terdapat dalam proposisi kondisional berlaku pada seluruh keadaan dan kondisi yang mungkin bagi *muqaddam*, hanya pada sebagian keadaan, atau pada keadaan tertentu yang telah ditentukan.
+
+Dosen menjelaskan bahwa pembagian ini memiliki empat kategori utama:
+
+1. *Kulliyyah* (كُلِّيَّة).
+2. *Juz’iyyah* (جُزْئِيَّة).
+3. *Syakhṣiyyah* (شَخْصِيَّة).
+4. *Muhmalah* (مُهْمَلَة).
+
+Masing-masing kategori tersebut dapat berbentuk *muttaṣilah* maupun *munfaṣilah*. Kemudian, setiap bentuk dapat berupa *mūjabah* ataupun *sālibah*. Karena itu, keseluruhan pembagian menghasilkan enam belas macam proposisi kondisional.
+
+Sebelum menjelaskan masing-masing kategori secara terperinci, dosen terlebih dahulu memberikan gambaran umum mengenai maksud setiap kategori melalui contoh-contoh.
+
+## 4. Proposisi Kulliyyah: Hukum Berlaku pada Seluruh Keadaan Muqaddam
+
+Kategori pertama adalah proposisi *kulliyyah*. Maksudnya, hukum dalam proposisi kondisional berlaku terhadap seluruh keadaan, kondisi, atau kemungkinan yang berkaitan dengan *muqaddam*.
+
+Dengan kata lain, tidak ada pembatasan pada keadaan tertentu saja. Selama *muqaddam* terjadi, hukum yang dinyatakan dalam proposisi berlaku, apa pun keadaan atau kondisi yang menyertainya.
+
+Dosen memberikan contoh proposisi:
+
+«كلما جاءني محمد أكرمته»
+
+Artinya: Setiap kali Muhammad datang kepadaku, aku memuliakannya.
+
+Yang ingin ditunjukkan melalui contoh ini adalah bahwa tindakan memuliakan Muhammad berlaku dalam seluruh keadaan kedatangannya. Apakah Muhammad datang dengan berjalan kaki, berkendara, atau dalam keadaan lainnya, semuanya termasuk dalam cakupan proposisi tersebut. Dosen bahkan memberikan ilustrasi secara bercanda bahwa ia tidak mempermasalahkan apakah seseorang datang dengan berjalan kaki, berkendara, atau dengan tangan dan kakinya; yang penting ia datang. Semua keadaan kedatangan itu tercakup dalam hukum yang dinyatakan.
+
+Contoh lainnya adalah:
+
+«كلما ذاكرت نجحت»
+
+Artinya: Setiap kali aku belajar, aku berhasil.
+
+Contoh ini menunjukkan bahwa hukum keberhasilan dikaitkan dengan seluruh keadaan terjadinya kegiatan belajar, bukan hanya satu keadaan tertentu yang ditentukan secara khusus.
+
+Contoh berikutnya:
+
+«كلما كانت الشمس طالعة كان النهار موجودا»
+
+Artinya: Setiap kali matahari terbit atau tampak, siang hari ada.
+
+Contoh-contoh tersebut memperlihatkan bahwa proposisi *kulliyyah* mencakup seluruh keadaan yang mungkin berkaitan dengan *muqaddam*.
+
+Dosen kemudian menghubungkan kategori ini dengan tanda-tanda kuantitas universal pada proposisi *ḥamliyyah*. Dalam proposisi *ḥamliyyah*, makna universal biasanya ditunjukkan oleh kata-kata seperti *kull* (كل), *jamī‘* (جميع), dan ungkapan lain yang menunjukkan keseluruhan.
+
+Dalam proposisi kondisional, terdapat ungkapan-ungkapan yang menunjukkan makna universal pula. Untuk proposisi *muttaṣilah*, dosen menyebutkan tiga ungkapan:
+
+- «كلما» (*kullamā*).
+- «مهما» (*mahmā*).
+- «متى» (*matā*).
+
+Ketiga ungkapan tersebut dapat menunjukkan makna umum atau universal dalam proposisi kondisional yang bersambung.
+
+Adapun dalam proposisi *munfaṣilah*, dosen menyebutkan ungkapan:
+
+«دائما» (*dā’iman*).
+
+Contohnya:
+
+«دائما إما أن يكون العدد زوجا أو فردا»
+
+Artinya: Selalu, suatu bilangan itu pasti genap atau ganjil.
+
+Contoh tersebut digunakan untuk menggambarkan proposisi disjungtif yang hukum atau cakupannya berlaku secara umum.
+
+Pada tahap ini, dosen belum bermaksud menjelaskan seluruh ketentuan teknis mengenai tanda-tanda universal tersebut. Ia hanya ingin memperjelas gambaran umum agar mahasiswa dapat membedakan proposisi universal dari kategori-kategori lainnya sebelum masuk ke pembahasan kitab.
+
+## 5. Proposisi Juz’iyyah: Hukum Hanya Berlaku pada Sebagian Keadaan Muqaddam
+
+Kategori kedua adalah proposisi *juz’iyyah*.
+
+Berbeda dari proposisi *kulliyyah* yang mencakup seluruh keadaan *muqaddam*, proposisi *juz’iyyah* hanya menunjukkan bahwa hukum berlaku pada sebagian keadaan, bukan semuanya.
+
+Dosen memberikan contoh dengan ungkapan:
+
+«قد يكون»
+
+(*qad yakūnu*).
+
+Contoh yang disampaikan adalah:
+
+«قد يكون إن كان هذا حيوانا كان إنسانا»
+
+Maksud contoh tersebut, sebagaimana disampaikan dalam pengajaran, adalah bahwa apabila sesuatu merupakan hewan, bisa jadi ia merupakan manusia.
+
+Dosen juga menyampaikan contoh lain:
+
+«قد يكون إن كان هذا طالبا كان أزهريا»
+
+Artinya kurang lebih: Apabila seseorang merupakan pelajar, bisa jadi ia adalah orang Azhar.
+
+Contoh-contoh ini digunakan untuk menunjukkan bahwa hukum dalam proposisi tersebut tidak dinyatakan berlaku pada seluruh kemungkinan atau keadaan. Hukum itu hanya berlaku pada sebagian keadaan tertentu, tanpa menyebutkan secara terperinci keadaan mana yang dimaksud.
+
+Dosen kemudian menghubungkan *qad yakūnu* dengan ungkapan *ba‘ḍ* (بعض) dalam proposisi *ḥamliyyah*. Dalam proposisi kategoris, kata *ba‘ḍ* menunjukkan makna sebagian. Demikian pula, dalam proposisi kondisional, ungkapan *qad yakūnu* dapat menunjukkan makna sebagian atau partikularitas.
+
+Karena itu, proposisi yang menggunakan penanda tersebut dalam pengertian yang sedang dibahas disebut *juz’iyyah*.
+
+Dosen juga menyebutkan ungkapan:
+
+«قد لا يكون»
+
+(*qad lā yakūnu*).
+
+Ungkapan ini berkaitan dengan bentuk negatif partikular. Jika *qad yakūnu* menunjukkan bentuk positif partikular, *qad lā yakūnu* menunjukkan bentuk negatif partikular.
+
+Jadi, dalam pembagian yang sedang dijelaskan, makna partikular dapat ditunjukkan melalui *qad yakūnu* untuk bentuk afirmatif dan *qad lā yakūnu* untuk bentuk negatif.
+
+## 6. Proposisi Syakhṣiyyah: Muqaddam Dibatasi oleh Keadaan Tertentu
+
+Kategori ketiga adalah proposisi *syakhṣiyyah*.
+
+Pada kategori ini, *muqaddam* tidak dibiarkan mencakup seluruh keadaan dan tidak pula hanya dinyatakan berlaku pada sebagian keadaan secara tidak tertentu. Sebaliknya, *muqaddam* dibatasi atau ditentukan dengan keadaan tertentu.
+
+Dosen menjelaskan bahwa pembatasan tersebut dapat berupa:
+
+- Pembatasan berdasarkan keadaan (*ḥāl*).
+- Pembatasan berdasarkan waktu (*zamān*).
+- Pembatasan berdasarkan tempat (*makān*).
+
+Untuk menjelaskan pembatasan berdasarkan keadaan, dosen memberikan contoh:
+
+«إن جئتني راكبا أكرمك»
+
+Artinya: Jika engkau datang kepadaku dengan berkendara, aku akan memuliakanmu.
+
+Dalam proposisi tersebut, *muqaddam*-nya adalah kedatangan seseorang. Akan tetapi, kedatangan itu tidak disebutkan secara bebas. Kedatangan yang dimaksud dibatasi oleh keadaan tertentu, yaitu datang dengan berkendara.
+
+Karena itu, proposisi tersebut tidak mencakup setiap bentuk kedatangan. Yang dimaksud hanyalah kedatangan dengan keadaan yang telah ditentukan.
+
+Untuk pembatasan berdasarkan waktu, dosen memberikan contoh:
+
+«إن جئتني اليوم أكرمك»
+
+Artinya: Jika engkau datang kepadaku hari ini, aku akan memuliakanmu.
+
+Di sini, kedatangan dibatasi oleh waktu, yaitu hari ini. Jadi, bukan semua waktu yang termasuk dalam cakupan proposisi tersebut, melainkan waktu yang secara khusus disebutkan.
+
+Adapun contoh pembatasan berdasarkan tempat adalah:
+
+«إن جئتني في البيت أكرمك»
+
+Artinya: Jika engkau datang kepadaku di rumah, aku akan memuliakanmu.
+
+Dalam contoh ini, kedatangan dibatasi oleh tempat, yaitu rumah.
+
+Ketiga contoh tersebut menunjukkan bahwa suatu proposisi dapat menjadi *syakhṣiyyah* karena *muqaddam*-nya telah ditentukan berdasarkan keadaan, waktu, atau tempat.
+
+Dosen menegaskan bahwa pembatasan berdasarkan waktu, tempat, dan keadaan sama-sama dapat menjadikan proposisi tersebut bersifat khusus atau tertentu. Oleh sebab itu, proposisi yang *muqaddam*-nya dibatasi oleh salah satu unsur tersebut disebut *syakhṣiyyah*.
+
+Pembagian ini juga berlaku pada proposisi *munfaṣilah*, bukan hanya *muttaṣilah*.
+
+Dosen memberikan contoh proposisi disjungtif:
+
+«إما أن يأتيني زيد راكبا أو ماشيا»
+
+Artinya: Bisa jadi Zaid datang kepadaku dengan berkendara atau berjalan kaki.
+
+Kedua kemungkinan dalam contoh ini berkaitan dengan keadaan kedatangan Zaid. Dengan demikian, keadaan yang dibicarakan sudah ditentukan, yaitu berkendara atau berjalan kaki.
+
+Contoh pembatasan berdasarkan waktu:
+
+«إما أن يأتيني اليوم أو غدا»
+
+Artinya: Bisa jadi ia datang kepadaku hari ini atau besok.
+
+Dalam contoh tersebut, kemungkinan kedatangan dibatasi oleh dua waktu yang telah ditentukan, yaitu hari ini dan besok.
+
+Contoh pembatasan berdasarkan tempat:
+
+«إما أن يأتيني في البيت أو في المسجد»
+
+Artinya: Bisa jadi ia datang kepadaku di rumah atau di masjid.
+
+Kedua kemungkinan tempat yang disebutkan dalam proposisi tersebut sudah ditentukan secara khusus.
+
+Dari contoh-contoh tersebut, dosen ingin menegaskan bahwa pembagian menjadi *syakhṣiyyah* tidak hanya berlaku bagi proposisi *muttaṣilah*, tetapi juga bagi proposisi *munfaṣilah*. Selama *muqaddam* atau kemungkinan yang menjadi bagian awal proposisi telah ditentukan berdasarkan keadaan, waktu, atau tempat tertentu, proposisi tersebut termasuk dalam kategori *syakhṣiyyah*.
+
+Pada bagian ini dosen juga menegaskan bahwa penjelasan yang sedang diberikan masih berupa penggambaran awal. Tujuannya adalah memperjelas bentuk-bentuk proposisi terlebih dahulu, sedangkan uraian lebih terperinci akan diberikan setelahnya.
+
+## 7. Proposisi Muhmalah: Tidak Ada Penentuan Kuantitas atau Pembatasan Tertentu
+
+Kategori keempat adalah proposisi *muhmalah*.
+
+Proposisi *muhmalah* adalah proposisi yang tidak disertai penjelasan mengenai kuantitas atau cakupan keadaan *muqaddam*. Tidak terdapat keterangan yang menunjukkan bahwa hukum berlaku pada seluruh keadaan, hanya pada sebagian keadaan, atau pada keadaan tertentu yang telah ditentukan.
+
+Dengan demikian, proposisi tersebut tidak memiliki penanda yang jelas untuk menunjukkan sifat universal, partikular, ataupun personal.
+
+Dosen memberikan contoh proposisi *muttaṣilah*:
+
+«إن جئتني أكرمك»
+
+Artinya: Jika engkau datang kepadaku, aku akan memuliakanmu.
+
+Dalam contoh ini, kedatangan tidak dibatasi dengan keadaan tertentu. Tidak disebutkan apakah orang tersebut datang dengan berjalan kaki atau berkendara. Tidak disebutkan pula waktu tertentu, seperti hari ini atau besok, maupun tempat tertentu, seperti rumah atau masjid.
+
+Di samping itu, tidak terdapat ungkapan yang menunjukkan bahwa hukum tersebut berlaku pada seluruh keadaan atau hanya pada sebagian keadaan. Karena itu, proposisi tersebut disebut *muhmalah*.
+
+Dosen juga memberikan contoh proposisi *munfaṣilah*:
+
+«العدد إما زوج أو فرد»
+
+Artinya: Bilangan itu bisa berupa genap atau ganjil.
+
+Dalam contoh lainnya, ia menyebutkan:
+
+«إما أن يأتيني أو لا يأتيني»
+
+Artinya: Bisa jadi ia datang kepadaku atau tidak datang kepadaku.
+
+Contoh-contoh tersebut disampaikan untuk menggambarkan proposisi yang tidak disertai penentuan tertentu mengenai kuantitas atau keadaan *muqaddam* sebagaimana yang dimaksud dalam pembagian ini.
+
+Jadi, inti dari kategori *muhmalah* adalah tidak adanya keterangan yang menjelaskan apakah cakupan hukum bersifat universal, partikular, atau dibatasi pada waktu, tempat, maupun keadaan tertentu.
+
+## 8. Keseluruhan Pembagian: Empat Kategori yang Menghasilkan Enam Belas Macam Proposisi
+
+Setelah menjelaskan empat kategori tersebut, dosen menyusun kembali keseluruhan pembagian agar mahasiswa memahami hubungan antara setiap kategori.
+
+Proposisi kondisional berdasarkan keadaan *muqaddam* terbagi menjadi empat:
+
+Pertama, *kulliyyah*, yaitu proposisi yang hukumnya mencakup seluruh keadaan *muqaddam*.
+
+Kedua, *juz’iyyah*, yaitu proposisi yang hukumnya hanya mencakup sebagian keadaan *muqaddam* tanpa penentuan keadaan tertentu secara khusus.
+
+Ketiga, *syakhṣiyyah*, yaitu proposisi yang *muqaddam*-nya dibatasi oleh keadaan, waktu, atau tempat tertentu.
+
+Keempat, *muhmalah*, yaitu proposisi yang tidak disertai keterangan yang menunjukkan kuantitas atau pembatasan tertentu.
+
+Keempat kategori tersebut masing-masing dapat berbentuk *muttaṣilah* atau *munfaṣilah*. Dengan demikian, empat kategori dikalikan dua jenis proposisi menghasilkan delapan bentuk.
+
+Kemudian, masing-masing bentuk dapat berupa *mūjabah* atau *sālibah*. Karena setiap bentuk memiliki dua kemungkinan tersebut, jumlah keseluruhannya menjadi enam belas macam.
+
+Dengan demikian:
+
+Empat kategori berdasarkan keadaan *muqaddam* × dua jenis proposisi (*muttaṣilah* dan *munfaṣilah*) × dua bentuk hukum (*mūjabah* dan *sālibah*) = enam belas macam proposisi.
+
+Dosen menyebutkan angka enam belas tersebut secara eksplisit sebagai hasil keseluruhan pembagian.
+
+Setelah menjelaskan gambaran umum itu, dosen menghapus papan tulis dan mulai membaca uraian dari kitab yang menjadi pegangan pembelajaran.
+
+## 9. Penjelasan Teks Kitab: Hukum Berdasarkan Seluruh Kemungkinan atau Sebagiannya
+
+Dosen kemudian membaca bagian kitab yang menjelaskan pembagian proposisi kondisional berdasarkan cakupan hukum terhadap keadaan dan waktu *muqaddam*.
+
+Teks yang dibacakan berbunyi:
+
+«ثم الحكم باللزوم والعناد وغيرهما في الشرطية المتصلة أو المنفصلة إن كان على جميع التقادير من الأزمنة والأوضاع ثابتا للمقدم فكلي»
+
+Maksudnya, hukum berupa keterkaitan (*luzūm*), pertentangan atau pemisahan (*‘inād*), dan hubungan-hubungan lainnya dalam proposisi kondisional, baik *muttaṣilah* maupun *munfaṣilah*, apabila berlaku pada seluruh kemungkinan waktu dan keadaan yang berkaitan dengan *muqaddam*, maka proposisi tersebut termasuk *kulliyyah*.
+
+Dalam teks tersebut disebutkan istilah *al-luzūm* dan *al-‘inād*. Keduanya berkaitan dengan jenis hubungan dalam proposisi kondisional. *Al-luzūm* digunakan dalam pembahasan hubungan proposisi *muttaṣilah*, sedangkan *al-‘inād* berkaitan dengan proposisi *munfaṣilah*.
+
+Hal yang menjadi perhatian utama dalam uraian kitab ini bukan sekadar jenis hubungan antara kedua bagian proposisi, melainkan cakupan hukum hubungan tersebut. Apakah hukum itu berlaku pada seluruh keadaan yang mungkin, atau hanya pada sebagian keadaan?
+
+Jika hukum berlaku pada seluruh keadaan dan seluruh kemungkinan waktu yang relevan dengan *muqaddam*, proposisi tersebut disebut *kulliyyah*.
+
+Kitab kemudian memberikan contoh:
+
+«كلما كان زيد إنسانا فهو حيوان»
+
+Artinya: Setiap kali Zaid merupakan manusia, maka ia adalah hewan.
+
+Contoh ini digunakan untuk menjelaskan bahwa hukum berupa keberadaan sifat hewan pada manusia berlaku secara menyeluruh dalam seluruh kemungkinan keadaan yang sesuai dengan *muqaddam*.
+
+Dengan kata lain, predikat bahwa manusia merupakan hewan tidak dibatasi hanya pada waktu atau keadaan tertentu. Hukum tersebut berlaku pada seluruh keadaan yang mungkin berkaitan dengan *muqaddam*.
+
+Dalam penjelasan dosen, ungkapan «جميع التقادير من الأزمنة والأوضاع» berarti seluruh kemungkinan yang berkaitan dengan waktu dan keadaan. Yang dimaksud adalah kemungkinan-kemungkinan yang dapat dipertimbangkan bersama *muqaddam*.
+
+Jadi, apabila hukum dalam proposisi kondisional ditetapkan untuk seluruh kemungkinan tersebut, proposisinya bersifat universal atau *kulliyyah*.
+
+## 10. Apabila Hukum Hanya Berlaku pada Sebagian Kemungkinan
+
+Setelah membahas hukum yang mencakup seluruh keadaan, kitab melanjutkan dengan kemungkinan kedua, yaitu apabila hukum tidak berlaku pada seluruh kemungkinan, melainkan hanya pada sebagian.
+
+Teks kitab menyebutkan:
+
+«أو بعضها»
+
+Artinya: Atau hanya sebagian darinya.
+
+Maksudnya, hukum dalam proposisi kondisional tidak ditetapkan terhadap seluruh keadaan dan waktu yang mungkin berkaitan dengan *muqaddam*, tetapi hanya mencakup sebagian keadaan.
+
+Dalam kondisi ini, pembagian masih perlu diperinci. Sebab, hukum yang hanya berlaku pada sebagian keadaan dapat terjadi dalam dua bentuk.
+
+Pertama, hukum berlaku pada sebagian keadaan secara mutlak atau tanpa ditentukan secara khusus keadaan mana yang dimaksud.
+
+Kedua, hukum berlaku pada sebagian keadaan yang telah ditentukan secara khusus.
+
+Pembedaan antara kedua bentuk tersebut menghasilkan kategori *juz’iyyah* dan *syakhṣiyyah*.
+
+### A. Sebagian Keadaan Tanpa Penentuan Khusus: Juz’iyyah
+
+Kitab menyebutkan:
+
+«فإن كان على بعضها مطلقا من غير تعيين فجزئية»
+
+Artinya: Apabila hukum berlaku pada sebagian kemungkinan secara mutlak, tanpa penentuan khusus, maka proposisinya disebut *juz’iyyah*.
+
+Kata *muṭlaqan* di sini menunjukkan bahwa sebagian keadaan itu tidak ditentukan secara khusus. Hukum memang tidak berlaku pada seluruh keadaan, tetapi keadaan mana yang menjadi cakupannya tidak disebutkan secara spesifik.
+
+Contoh yang diberikan dalam kitab adalah:
+
+«قد يكون إن كان الشيء حيوانا كان إنسانا»
+
+Artinya kurang lebih: Bisa jadi, apabila sesuatu adalah hewan, maka ia adalah manusia.
+
+Contoh tersebut digunakan untuk menunjukkan bahwa hukum tidak berlaku pada seluruh kemungkinan yang berkaitan dengan *muqaddam*. Hukum hanya berlaku pada sebagian kemungkinan, tanpa penentuan khusus mengenai sebagian yang dimaksud.
+
+Dengan demikian, karakter utama *juz’iyyah* adalah adanya pembatasan cakupan menjadi sebagian, tetapi tanpa menyebutkan secara spesifik keadaan atau waktu tertentu.
+
+### B. Sebagian Keadaan yang Ditentukan Secara Khusus: Syakhṣiyyah
+
+Kemungkinan kedua adalah hukum hanya berlaku pada sebagian keadaan, tetapi sebagian keadaan itu telah ditentukan secara khusus.
+
+Teks kitab menyebutkan:
+
+«أو على بعضها معينا»
+
+Artinya: Atau hanya pada sebagian kemungkinan yang telah ditentukan.
+
+Apabila cakupan hukum dibatasi pada keadaan atau waktu tertentu, proposisi tersebut disebut *syakhṣiyyah*.
+
+Contoh yang diberikan dalam kitab adalah:
+
+«إن جئتني اليوم أكرمك»
+
+Artinya: Jika engkau datang kepadaku hari ini, aku akan memuliakanmu.
+
+Dalam contoh tersebut, hukum memuliakan seseorang tidak dikaitkan dengan seluruh kemungkinan waktu kedatangan. Hukum itu dibatasi pada kedatangan yang terjadi hari ini.
+
+Oleh karena itu, proposisi tersebut bukan sekadar menunjukkan sebagian waktu secara tidak tertentu, melainkan telah menetapkan waktu tertentu secara jelas.
+
+Dari penjelasan ini dapat dipahami bahwa perbedaan antara *juz’iyyah* dan *syakhṣiyyah* terletak pada apakah sebagian keadaan yang dimaksud disebutkan secara khusus atau tidak.
+
+Dalam *juz’iyyah*, hukum hanya berlaku pada sebagian keadaan tanpa penentuan khusus. Dalam *syakhṣiyyah*, hukum berlaku pada sebagian keadaan yang telah ditentukan, misalnya waktu tertentu, tempat tertentu, atau keadaan tertentu.
+
+## 11. Kedudukan Waktu dan Keadaan dalam Proposisi Syarthiyyah
+
+Setelah menguraikan pembagian tersebut, dosen membaca dan menjelaskan kesimpulan penting dari kitab:
+
+«فعلم أن الأوضاع والأزمان في الشرطية بمنزلة الأفراد في الحملية»
+
+Artinya: Maka diketahui bahwa keadaan-keadaan dan waktu-waktu dalam proposisi kondisional menempati kedudukan seperti individu-individu dalam proposisi kategoris.
+
+Pernyataan ini merupakan penghubung utama antara pembagian proposisi *ḥamliyyah* dan *syarthiyyah* yang telah dijelaskan sejak awal pertemuan.
+
+Dalam proposisi *ḥamliyyah*, cakupan universal atau partikular berkaitan dengan individu-individu yang tercakup dalam subjek. Misalnya, suatu hukum dapat berlaku untuk semua individu atau hanya sebagian individu.
+
+Adapun dalam proposisi *syarthiyyah*, perhatian diarahkan kepada waktu dan keadaan yang berkaitan dengan *muqaddam*. Waktu dan keadaan itulah yang menempati posisi serupa dengan individu-individu dalam proposisi *ḥamliyyah*.
+
+Dengan demikian, apabila hukum dalam proposisi kondisional berlaku pada semua keadaan dan waktu, proposisinya bersifat universal. Apabila hanya berlaku pada sebagian waktu atau keadaan, proposisinya bersifat partikular atau khusus, bergantung pada apakah sebagian tersebut ditentukan secara khusus atau tidak.
+
+Karena itulah, pembagian proposisi kondisional ini dapat dipahami dengan menggunakan analogi pembagian proposisi kategoris yang telah dipelajari sebelumnya.
+
+## 12. Perbedaan antara Syakhṣiyyah, Maḥṣūrah, dan Muhmalah dalam Penjelasan Kitab
+
+Kitab kemudian memperinci hubungan antara penentuan waktu atau keadaan dengan klasifikasi proposisi.
+
+Teks yang dibacakan berbunyi:
+
+«فإن كان الحكم باللزوم والعناد في زمن معين فشخصية ومخصوصة»
+
+Artinya: Apabila hukum *luzūm* atau *‘inād* terjadi pada waktu tertentu, maka proposisinya bersifat *syakhṣiyyah* dan *makhṣūṣah* (khusus).
+
+Maksudnya, apabila hukum dalam proposisi kondisional dikaitkan dengan waktu atau keadaan tertentu yang telah ditentukan, proposisi tersebut termasuk kategori *syakhṣiyyah*. Ia juga disebut khusus karena cakupannya tidak dibiarkan tanpa batasan, melainkan diarahkan pada keadaan atau waktu yang telah ditentukan.
+
+Kemudian, teks melanjutkan:
+
+«وإلا فإن بين كمية الزمان جميعه أو بعضه فمحصورة وإلا فمهملة»
+
+Artinya kurang lebih: Jika tidak demikian, apabila terdapat keterangan mengenai kuantitas waktu, baik seluruhnya maupun sebagiannya, maka proposisinya disebut *maḥṣūrah*. Jika tidak terdapat keterangan semacam itu, proposisinya disebut *muhmalah*.
+
+Bagian ini menekankan pentingnya keberadaan penjelas kuantitas.
+
+Jika proposisi menunjukkan bahwa hukum berlaku pada seluruh waktu atau seluruh keadaan, proposisinya termasuk *kulliyyah*. Jika menunjukkan bahwa hukum hanya berlaku pada sebagian waktu atau keadaan tanpa menyebutkan bagian tertentu secara khusus, proposisinya termasuk *juz’iyyah*. Kedua bentuk ini termasuk proposisi yang cakupan kuantitasnya dijelaskan atau *maḥṣūrah*.
+
+Sebaliknya, jika tidak ada keterangan yang menunjukkan kuantitas cakupan hukum, proposisinya disebut *muhmalah*.
+
+Dengan demikian, *maḥṣūrah* merupakan sebutan bagi proposisi yang kuantitasnya dinyatakan, baik kuantitas tersebut menunjukkan keseluruhan maupun sebagian. Adapun *muhmalah* adalah proposisi yang tidak disertai keterangan kuantitas.
+
+Uraian kitab ini sekaligus memperlihatkan keterkaitan pembagian *kulliyyah*, *juz’iyyah*, *syakhṣiyyah*, dan *muhmalah* dengan pembagian proposisi *ḥamliyyah* yang sudah dipelajari sebelumnya.
+
+## 13. Apa yang Dimaksud dengan Ṣūrah dalam Proposisi Kondisional?
+
+Setelah menjelaskan pembagian tersebut, kitab menyebutkan:
+
+«وما به بيان الكمية يسمى صورة كالصور في الحملية»
+
+Artinya: Sesuatu yang digunakan untuk menjelaskan kuantitas disebut *ṣūrah*, sebagaimana *ṣuwar* yang terdapat dalam proposisi *ḥamliyyah*.
+
+Istilah *ṣūrah* di sini berkaitan dengan ungkapan atau penanda bahasa yang menunjukkan kuantitas suatu proposisi.
+
+Dalam proposisi *ḥamliyyah*, terdapat ungkapan-ungkapan yang menunjukkan apakah proposisi bersifat universal atau partikular, misalnya kata yang menunjukkan keseluruhan atau sebagian.
+
+Demikian pula, dalam proposisi *syarthiyyah*, terdapat ungkapan-ungkapan tertentu yang menunjukkan apakah proposisi bersifat universal, partikular, atau negatif.
+
+Karena itu, dosen kemudian membaca penjelasan kitab mengenai berbagai *ṣuwar* atau penanda kuantitas dalam proposisi kondisional.
+
+## 14. Ṣuwar Proposisi Kulliyyah Mūjabah
+
+Kitab menyebutkan bahwa penanda proposisi universal afirmatif (*al-mūjabah al-kulliyyah*) pada proposisi *muttaṣilah* adalah:
+
+«كلما» (*kullamā*), «مهما» (*mahmā*), dan «متى» (*matā*).
+
+Ketiga ungkapan tersebut menunjukkan makna universal dalam proposisi kondisional yang bersambung.
+
+Adapun pada proposisi *munfaṣilah*, penanda yang disebutkan adalah:
+
+«دائما» (*dā’iman*).
+
+Sebagai contoh, dosen sebelumnya telah menyebutkan:
+
+«دائما إما أن يكون العدد زوجا أو فردا»
+
+Artinya: Selalu, suatu bilangan itu pasti genap atau ganjil.
+
+Dengan demikian, untuk proposisi universal afirmatif, penanda yang disebutkan dalam kitab dibedakan menurut jenis proposisinya. Pada *muttaṣilah* digunakan *kullamā*, *mahmā*, dan *matā*, sedangkan pada *munfaṣilah* digunakan *dā’iman*.
+
+## 15. Ṣuwar Proposisi Kulliyyah Sālibah
+
+Selanjutnya, kitab membahas penanda bagi proposisi universal negatif (*al-sālibah al-kulliyyah*).
+
+Dalam transkrip, bagian ini terbaca kurang stabil sebagai:
+
+«وصور الجزئية السالبة الكلية منهما ليس البته»
+
+Susunan kata pada bagian tersebut tampaknya mengalami kekeliruan dalam pengenalan suara karena terdapat istilah *juz’iyyah*, *sālibah*, dan *kulliyyah* yang muncul secara bertumpuk. Namun, bagian yang dapat dikenali dengan jelas adalah ungkapan:
+
+«ليس البتة»
+
+(*laysa al-battah*).
+
+Ungkapan tersebut disebut sebagai penanda bagi proposisi negatif universal pada kedua jenis proposisi kondisional, yaitu *muttaṣilah* dan *munfaṣilah*.
+
+Karena susunan teks transkrip pada bagian ini tidak sepenuhnya dapat dipastikan, klasifikasi kata-katanya tidak dapat dipastikan secara mutlak. Akan tetapi, penanda yang terdengar jelas dan disebutkan dalam urutan pembahasan adalah «ليس البتة».
+
+## 16. Ṣuwar Proposisi Juz’iyyah Mūjabah dan Juz’iyyah Sālibah
+
+Setelah membahas bentuk universal, kitab berpindah kepada bentuk partikular.
+
+Untuk proposisi partikular afirmatif (*al-mūjabah al-juz’iyyah*), penandanya adalah:
+
+«قد يكون» (*qad yakūnu*).
+
+Ungkapan tersebut telah dijelaskan sebelumnya ketika dosen menggambarkan proposisi *juz’iyyah*. Maknanya menunjukkan bahwa hukum yang dinyatakan tidak berlaku pada seluruh kemungkinan, tetapi hanya pada sebagian kemungkinan.
+
+Adapun untuk proposisi partikular negatif (*al-sālibah al-juz’iyyah*), penandanya adalah:
+
+«قد لا يكون» (*qad lā yakūnu*).
+
+Kedua penanda tersebut berlaku dalam pembahasan proposisi kondisional yang sedang dijelaskan, baik dalam bentuk *muttaṣilah* maupun *munfaṣilah*, sebagaimana ditunjukkan oleh ungkapan kitab «منهما».
+
+Jadi, *qad yakūnu* menjadi penanda bagi bentuk partikular afirmatif, sedangkan *qad lā yakūnu* menjadi penanda bagi bentuk partikular negatif.
+
+## 17. Penanda Proposisi Muhmalah: لو، إن، dan أما
+
+Bagian terakhir dari uraian kitab berkaitan dengan proposisi *muhmalah*.
+
+Teks yang dibacakan berbunyi:
+
+«وإطلاق لفظة لو وإن وأما في الاتصال والانفصال للإهمال»
+
+Artinya kurang lebih: Penggunaan ungkapan *law*, *in*, dan *ammā* secara mutlak dalam bentuk hubungan dan pemisahan menunjukkan pengabaian keterangan kuantitas.
+
+Maksudnya, terdapat ungkapan-ungkapan yang digunakan dalam proposisi kondisional tanpa memberikan penjelasan mengenai kuantitas cakupannya. Apabila ungkapan tersebut digunakan tanpa penanda yang menunjukkan keseluruhan atau sebagian, proposisi yang terbentuk termasuk *muhmalah*.
+
+Dalam proposisi *muttaṣilah*, ungkapan yang disebutkan adalah:
+
+«لو» (*law*) dan «إن» (*in*).
+
+Adapun dalam proposisi *munfaṣilah*, ungkapan yang disebutkan adalah:
+
+«أما» (*ammā*).
+
+Dengan demikian, penggunaan ungkapan-ungkapan tersebut secara mutlak dalam konteks yang dijelaskan kitab tidak dengan sendirinya menunjukkan bahwa hukum mencakup seluruh keadaan atau hanya sebagian keadaan. Karena tidak ada keterangan kuantitas yang diberikan, proposisinya dikategorikan sebagai *muhmalah*.
+
+Hal ini kembali menguatkan perbedaan antara proposisi *maḥṣūrah* dan *muhmalah*. Pada proposisi *maḥṣūrah*, kuantitas cakupan hukum dijelaskan melalui penanda tertentu. Sebaliknya, pada proposisi *muhmalah*, kuantitas tersebut tidak dijelaskan.
+
+Dengan demikian, rangkaian pembahasan mengenai *ṣuwar* berfungsi menjelaskan bagaimana suatu proposisi kondisional dapat dikenali sebagai universal afirmatif, universal negatif, partikular afirmatif, partikular negatif, atau *muhmalah* berdasarkan ungkapan yang digunakan.
+
+## 18. Rangkaian Kesimpulan Pembagian yang Dijelaskan dalam Pertemuan
+
+Seluruh pembahasan dalam pertemuan ini berpusat pada satu dasar klasifikasi, yaitu keadaan *muqaddam* dalam proposisi kondisional.
+
+Pada awalnya, dosen mengingatkan bahwa proposisi kondisional memiliki dua jenis utama, yaitu *muttaṣilah* dan *munfaṣilah*. Setelah menjelaskan pembagian masing-masing jenis, ia memperkenalkan pembagian lain yang berlaku pada keduanya, yakni pembagian berdasarkan cakupan hukum terhadap keadaan dan waktu yang berkaitan dengan *muqaddam*.
+
+Apabila hukum berlaku pada seluruh kemungkinan keadaan dan waktu, proposisinya disebut *kulliyyah*. Penanda yang disebutkan untuk bentuk afirmatif universal adalah *kullamā*, *mahmā*, dan *matā* dalam proposisi *muttaṣilah*, serta *dā’iman* dalam proposisi *munfaṣilah*.
+
+Apabila hukum hanya berlaku pada sebagian kemungkinan tanpa penentuan khusus, proposisinya disebut *juz’iyyah*. Bentuk afirmatifnya ditandai dengan *qad yakūnu*, sedangkan bentuk negatifnya ditandai dengan *qad lā yakūnu*.
+
+Apabila hukum dibatasi pada waktu, tempat, atau keadaan tertentu, proposisinya disebut *syakhṣiyyah*. Contohnya adalah kedatangan seseorang pada hari ini, datang dengan berkendara, atau datang di tempat tertentu.
+
+Sementara itu, apabila tidak terdapat penjelasan mengenai kuantitas maupun pembatasan tertentu, proposisinya disebut *muhmalah*. Dalam teks kitab, ungkapan *law* dan *in* disebutkan untuk konteks *muttaṣilah*, sedangkan *ammā* disebutkan untuk konteks *munfaṣilah*, dalam penggunaan yang tidak memberikan penjelasan kuantitas.
+
+Keempat kategori itu berlaku pada *muttaṣilah* maupun *munfaṣilah*. Karena setiap kategori juga memiliki bentuk afirmatif dan negatif, keseluruhan pembagiannya menghasilkan enam belas macam proposisi kondisional.
+
+Dengan kata lain, inti pembagian tersebut adalah membedakan apakah hukum dalam proposisi kondisional berlaku pada seluruh keadaan *muqaddam*, sebagian keadaan tanpa penentuan khusus, sebagian keadaan yang sudah ditentukan, atau tanpa penjelasan cakupan sama sekali.
+
+## 19. Interupsi Pertemuan karena Urusan Majelis Fakultas
+
+Setelah menyelesaikan penjelasan mengenai penanda-penanda proposisi kondisional, kegiatan belajar terganggu oleh urusan administratif.
+
+Sebelum memulai pelajaran, dosen sebenarnya sudah memperingatkan bahwa sewaktu-waktu ia mungkin dipanggil untuk turun menghadiri rapat *Majlis al-Kulliyyah* (majelis fakultas). Ia menjelaskan bahwa kemungkinan panggilan tersebut dapat datang kapan saja. Karena itu, ia memilih untuk langsung memulai pelajaran agar waktu yang tersedia dapat dimanfaatkan.
+
+Ketika kemudian ada panggilan, dosen memberi tahu mahasiswa bahwa ia harus turun menghadiri pertemuan tersebut. Dalam percakapan itu terdengar bahwa ia bermaksud segera berangkat dan menyebutkan bahwa urusan rapat tersebut tidak akan berlangsung lebih dari sekitar dua puluh menit. Namun, bagian mengenai susunan rencana setelah rapat tidak sepenuhnya jelas dalam transkrip.
+
+Sebelum berangkat, dosen berbicara mengenai barang-barangnya yang tertinggal di ruang kelas. Ia menyebutkan buku dan pena yang akan ditinggalkan, serta mengingatkan agar barang-barang tersebut tidak ikut dibawa. Ia juga mengatakan bahwa tas dan telepon tidak akan ditinggalkan karena apabila ia pergi tanpa membawanya, ia khawatir tidak akan menemukannya kembali.
+
+Dalam suasana bercanda, dosen mengatakan bahwa mahasiswa boleh mengambil buku atau barang yang ditinggalkannya sebagai bentuk *tabarruk* (mencari keberkahan). Ia menegaskan secara bergurau bahwa tindakan tersebut bukan pencurian.
+
+Bagian akhir rekaman memuat percakapan singkat mengenai tas, telepon, buku, dan pena milik dosen. Beberapa kalimat pada bagian tersebut tidak terdengar dengan jelas, sehingga maksud seluruh percakapannya tidak dapat dipastikan. Namun, konteksnya menunjukkan suasana santai sebelum dosen meninggalkan kelas untuk menghadiri rapat fakultas.
+
+Dengan demikian, pembahasan utama pertemuan ini telah sampai pada penjelasan mengenai pembagian proposisi kondisional berdasarkan keadaan *muqaddam*, termasuk empat kategori utamanya, hubungan pembagian tersebut dengan proposisi *ḥamliyyah*, serta tanda-tanda atau *ṣuwar* yang digunakan untuk menunjukkan kuantitas proposisi *syarthiyyah*.
